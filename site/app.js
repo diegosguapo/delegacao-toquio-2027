@@ -96,15 +96,14 @@ const PAGES = {
 
   evento() {
     const ev = DATA.info.event, h = hotel();
-    if (!ev.addr || ev.lat == null) return `${head('Evento', 'FIFAe Finals 2026 · 11 a 17 de janeiro')}<div class="pad">
-      <div class="card"><h3>${esc(ev.name)}</h3><p class="note">${ic('clock', 1)} O endereço do local ainda está sendo confirmado. Assim que tiver, esta página mostra o caminho a pé do hotel.</p></div>
-      <div class="card"><h3>Hotel</h3><p>${esc(DATA.info.hotel.name)}<br><span class="mut small">${esc(DATA.info.hotel.addr)}</span></p><div class="row">${ext(appleRoute(h), ic('navigation-arrow', 1) + ' Como chegar', 'main')}</div></div></div>`;
     return `${head('Evento', 'FIFAe Finals 2026 · 11 a 17 de janeiro')}<div class="pad">
-      <div class="card"><h3>${esc(ev.name)}</h3><p class="small">${esc(ev.addr)}</p>
-        <div class="row">${ext(appleWalk(h, ev), ic('person-simple-walk', 1) + ' Rota a pé no Mapas', 'main')}${ext(apple({ lat: ev.lat, lng: ev.lng, name: ev.name, city: 'Tóquio', approx: false }), ic('map-pin', 1) + ' Ver no mapa')}</div></div>
-      <div class="sec"><h2>Caminho a pé</h2></div>
-      <div class="card"><p class="small"><b>${ev.walkMin ? ev.walkMin + ' min' : 'Pertinho'}</b> do hotel, andando.</p><ol class="steps">${ev.steps.map(s => `<li>${esc(s)}</li>`).join('')}</ol></div>
-      <p class="note">Vão andando todos os dias: saiam com folga e confiram o caminho no mapa antes da primeira vez.</p></div>`;
+      <div class="card"><h3>${esc(ev.name)}</h3><p class="small">${esc(ev.addr)}</p><p class="mut small">${esc(ev.note)}</p>
+        <div class="row">${ext(`https://maps.apple.com/?saddr=${h.lat},${h.lng}&daddr=${encodeURIComponent(ev.query)}&dirflg=w`, ic('person-simple-walk', 1) + ' Rota a pé no Mapas', 'main')}${ext(`https://maps.apple.com/?q=${encodeURIComponent(ev.query)}`, ic('map-pin', 1) + ' Ver no mapa')}</div></div>
+      <div class="sec"><h2>Do hotel ao evento</h2></div>
+      <div class="card"><p class="small">Hotel: <b>${esc(DATA.info.hotel.name)}</b><br><span class="mut small">${esc(DATA.info.hotel.addr)}</span></p>
+        <ol class="steps"><li>Toquem em “Rota a pé no Mapas” para ver o caminho e o tempo de hoje.</li><li>Fica perto: a distância é curta, dá para ir andando todos os dias.</li><li>Confiram a rota antes do primeiro dia e saiam com folga.</li></ol></div>
+      <div class="sec"><h2>Volta</h2></div>
+      <div class="card"><p class="small">Mesmo caminho ao contrário: no Mapas, troquem origem e destino ou usem “Rota a pé” de novo a partir do evento.</p></div></div>`;
   },
 
   clima() {

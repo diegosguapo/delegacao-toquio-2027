@@ -6,7 +6,7 @@ const ic = (n, fill) => `<i class="${fill ? 'ph-fill' : 'ph'} ph-${n}" aria-hidd
 
 const CATS = {
   all: ['Tudo', 'map-pin', '#c13526', '旅'], ponto: ['Pontos turísticos', 'bank', '#c13526', '寺'], parque: ['Parques', 'tree', '#2f7d52', '園'],
-  comida: ['Restaurantes', 'bowl-food', '#c26a12', '食'], carne: ['Wagyu / Kobe', 'cow', '#8c2f2a', '肉'], doce: ['Moti e matcha', 'coffee', '#5d7f22', '茶'],
+  comida: ['Restaurantes', 'bowl-food', '#c26a12', '食'], carne: ['Wagyu', 'cow', '#8c2f2a', '肉'], doce: ['Moti e matcha', 'coffee', '#5d7f22', '茶'],
   brecho: ['Brechós', 'handbag', '#71459c', '古'], compras: ['Compras', 'shopping-bag', '#1f7391', '買'], hotel: ['Hotéis', 'bed', '#26366b', '宿'], transporte: ['Transporte', 'train', '#4d586e', '駅'],
 };
 
@@ -74,8 +74,8 @@ const hotel = () => P[DATA.info.hotel.id];
 const PAGES = {
   inicio() {
     const left = Math.max(0, new Date(DATA.info.depart) - Date.now());
-    const slides = ['fushimi', 'sensoji', 'tokyotower', 'dotonbori', 'kiyomizu', 'shibuyax'].map(i => P[i]?.img).filter(Boolean);
-    const tiles = [['evento', 'trophy', 'Evento', 'Local e caminho a pé', '戦', '#c13526'], ['mapa', 'map-trifold', 'Mapa', `${DATA.places.length} lugares`, '地', '#2f7d52'], ['metro', 'train-simple', 'Metrô', 'Tóquio e Osaka', '駅', '#1d7fb8'], ['restaurantes', 'bowl-steam', 'Restaurantes', 'Por estilo', '食', '#c26a12'], ['compras', 'shopping-bag', 'Compras', 'Eletrônicos, anime, games, carros', '買', '#1f7391'], ['viagem', 'ticket', 'Viagem', 'Voos, hotel e traslados', '旅', '#5468b0'], ['tradutor', 'translate', 'Tradutor', 'Placas e textos', '訳', '#71459c'], ['frases', 'chats-circle', 'Frases', 'Fale japonês', '話', '#b0453c'], ['moeda', 'currency-jpy', 'Conversor', 'Iene → Real', '円', '#a9771b'], ['clima', 'cloud-sun', 'Tempo', 'Previsão da semana', '天', '#1d7fb8']];
+    const slides = ['sensoji', 'tokyotower', 'shibuyax', 'skytree'].map(i => P[i]?.img).filter(Boolean);
+    const tiles = [['evento', 'trophy', 'Evento', 'Local e caminho a pé', '戦', '#c13526'], ['mapa', 'map-trifold', 'Mapa', `${DATA.places.length} lugares`, '地', '#2f7d52'], ['metro', 'train-simple', 'Metrô', 'Tóquio', '駅', '#1d7fb8'], ['restaurantes', 'bowl-steam', 'Restaurantes', 'Por estilo', '食', '#c26a12'], ['compras', 'shopping-bag', 'Compras', 'Eletrônicos, anime, games, carros', '買', '#1f7391'], ['viagem', 'ticket', 'Viagem', 'Voos, hotel e traslados', '旅', '#5468b0'], ['tradutor', 'translate', 'Tradutor', 'Placas e textos', '訳', '#71459c'], ['frases', 'chats-circle', 'Frases', 'Fale japonês', '話', '#b0453c'], ['moeda', 'currency-jpy', 'Conversor', 'Iene → Real', '円', '#a9771b'], ['clima', 'cloud-sun', 'Tempo', 'Previsão da semana', '天', '#1d7fb8']];
     const nextLeg = (ME.flights || [])[0];
     return `<div class="hero"><img class="hlogo" src="logo-white.png" alt="eSeleção">${slides.map((s, i) => `<div class="bg ${i ? '' : 'on'}" style="background-image:url('${esc(s)}')"></div>`).join('')}
         <p class="kana" lang="ja">日本の旅</p><h1>Tóquio<br>2027</h1><p class="hero-sub">FIFAe Finals 2026 · eSeleção</p>
@@ -90,7 +90,7 @@ const PAGES = {
         <div class="sec"><h2>Moti e matcha</h2><a href="#/restaurantes">Ver tudo</a></div>
         <div class="scroll">${['nakatanido', 'suzukien', 'tsujiri', 'matcha_ginza', 'asakusamochi'].map(i => P[i] && poster(P[i])).filter(Boolean).join('')}</div>
         <div class="sec"><h2>Imperdíveis</h2><a href="#/mapa">Todos</a></div>
-        <div class="scroll">${['sensoji', 'shibuyax', 'fushimi', 'dotonbori', 'todaiji', 'skytree', 'teamlab', 'usj'].map(i => P[i] && poster(P[i])).filter(Boolean).join('')}</div>
+        <div class="scroll">${['sensoji', 'shibuyax', 'skytree', 'teamlab'].map(i => P[i] && poster(P[i])).filter(Boolean).join('')}</div>
       </div>`;
   },
 
@@ -118,7 +118,7 @@ const PAGES = {
   },
 
   metro() {
-    return `${head('Metrô', 'Use dois dedos para aproximar', `<div class="seg">${[['tokyo', 'Tóquio'], ['osaka', 'Osaka']].map(([k, t]) => `<button data-metro="${k}" class="${metroCity === k ? 'on' : ''}">${t}</button>`).join('')}</div>`)}
+    return `${head('Metrô', 'Use dois dedos para aproximar', ``)}
       <div class="pad"><div id="metro" role="img" aria-label="Mapa do metrô"></div>
       <div class="card" style="margin-top:14px"><h3>Como se orientar</h3><ul class="steps"><li>Cada linha tem uma cor e uma letra; cada estação, um número (Asakusa = G19).</li><li>Sigam as placas amarelas 出口 para achar a saída e confiram o número antes de subir.</li><li>Encostem o Suica do iPhone na catraca na entrada e na saída.</li><li>JR, Yurikamome e Rinkai não são metrô: têm catracas próprias, mas o Suica funciona.</li></ul></div></div>`;
   },
@@ -200,17 +200,17 @@ function groupPage(title, sub, groups, extra = '') {
 function listHtml(term) {
   const norm = s => s.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase(), t = norm(term);
   const found = DATA.places.filter(p => norm(`${p.name} ${p.desc} ${p.city} ${p.station} ${CATS[p.cat][0]}`).includes(t));
-  return ['Tóquio', 'Osaka', 'Kyoto', 'Nara', 'Kobe', 'Hakone'].map(c => { const l = found.filter(p => p.city === c); return l.length ? `<div class="sec"><h2>${c}</h2></div>${l.map(p => card(p, CATS[p.cat][0])).join('')}` : ''; }).join('') || '<p class="note">Nada encontrado.</p>';
+  return ['Tóquio', 'Hakone'].map(c => { const l = found.filter(p => p.city === c); return l.length ? `<div class="sec"><h2>${c}</h2></div>${l.map(p => card(p, CATS[p.cat][0])).join('')}` : ''; }).join('') || '<p class="note">Nada encontrado.</p>';
 }
 
 /* ---------- tempo: Agência Meteorológica do Japão (semana) + Open-Meteo (agora e horas) ---------- */
 const sky = c => c === 0 ? 'sun' : c < 4 ? 'cloud-sun' : c < 50 ? 'cloud-fog' : c < 70 ? 'cloud-rain' : c < 80 ? 'cloud-snow' : 'cloud-rain';
-const CITIES = [['Tóquio', '130000', 35.68, 139.76], ['Osaka', '270000', 34.69, 135.50]];
+const CITIES = [['Tóquio', '130000', 35.68, 139.76]];
 let wxCity = 0; const wxCache = {};
 const jmaLook = code => { const c = +code, m = Math.floor(c / 100); return m === 1 ? (c === 100 ? ['sun', 'Sol'] : ['cloud-sun', 'Sol com nuvens']) : m === 2 ? ['cloud', 'Nublado'] : m === 3 ? ['cloud-rain', 'Chuva'] : ['cloud-snow', 'Neve']; };
 const omLook = c => [sky(c), c === 0 ? 'Sol' : c < 4 ? 'Sol com nuvens' : c < 50 ? 'Neblina' : c < 70 ? 'Chuva' : c < 80 ? 'Neve' : 'Pancadas'];
 const wear = min => min <= 3 ? 'Muito frio: casaco grosso, segunda pele térmica, gorro e luvas.' : min <= 8 ? 'Frio: casaco, blusa quente e segunda pele.' : min <= 14 ? 'Fresco: casaco leve e camadas.' : 'Agradável: camiseta e um agasalho leve.';
-const weatherHtml = () => ['Tóquio', 'Osaka'].map((n, i) => `<div class="card">${ic(weather ? sky(weather[i].weather_code) : 'thermometer-simple', 1)}<div><b>${weather ? Math.round(weather[i].temperature_2m) + '°' : '–'}</b><span class="mut small">${n} agora</span></div></div>`).join('');
+const weatherHtml = () => ['Tóquio'].map((n, i) => `<div class="card">${ic(weather ? sky(weather[i].weather_code) : 'thermometer-simple', 1)}<div><b>${weather ? Math.round(weather[i].temperature_2m) + '°' : '–'}</b><span class="mut small">${n} agora</span></div></div>`).join('');
 async function loadWeather() {
   try {
     const j = await (await fetch('https://api.open-meteo.com/v1/forecast?latitude=35.68,34.69&longitude=139.76,135.50&current=temperature_2m,weather_code')).json();

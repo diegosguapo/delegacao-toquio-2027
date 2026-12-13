@@ -3,7 +3,6 @@ export const RAW = `
 h_ariake|hotel|Tóquio|DoubleTree by Hilton Tokyo Ariake|ダブルツリーbyヒルトン東京有明;DoubleTree Tokyo Ariake|Ariake / Kokusai-Tenjijo|Yurikamome (U) / Rinkai (R)|Hotel em Tóquio. Base de todos os passeios até 21/01.|
 a_nrt|transporte|Tóquio|Aeroporto de Narita — Terminal 2|成田国際空港第2ターミナル|Airport Terminal 2|Keisei / JR Narita Express|Chegada de voos da delegação.|Narita International Airport
 a_hnd|transporte|Tóquio|Aeroporto de Haneda — Terminal 3|羽田空港第3ターミナル駅|Haneda Terminal 3|Keikyu / Tokyo Monorail|Saída de voos da delegação.|Haneda Airport
-t_shinosaka|transporte|Osaka|Estação Shin-Osaka (Shinkansen)|新大阪駅|Shin-Osaka|JR Kyoto Line / Midosuji (M13)|De JR Osaka são 4 minutos pela JR Kyoto Line.|Shin-Ōsaka Station
 t_tokyo|ponto|Tóquio|Estação de Tóquio|東京駅|Tokyo|JR / Marunouchi (M17)|Fachada de tijolos do lado Marunouchi; Shinkansen do lado Yaesu.|Tokyo Station
 sensoji|ponto|Tóquio|Sensō-ji|浅草寺|Asakusa|Ginza (G19) / Asakusa (A18)|O templo mais antigo de Tóquio. Entre pelo portão Kaminarimon.|Sensō-ji
 nakamise|compras|Tóquio|Rua Nakamise|仲見世通り 浅草|Asakusa|Ginza (G19)|Barracas de doces e lembranças entre o Kaminarimon e o templo.|Nakamise-dōri
@@ -56,7 +55,6 @@ ragtag_s|brecho|Tóquio|RAGTAG Shibuya|RAGTAG 渋谷|Shibuya|JR / Ginza|Brechó 
 second_sh|brecho|Tóquio|2nd Street Shibuya|セカンドストリート 渋谷|Shibuya|JR / Ginza|Segunda mão com bom preço.|
 sunshine|compras|Tóquio|Sunshine City (Aquário, Alpa)|サンシャインシティ|Higashi-Ikebukuro|Yurakucho (Y26) / JR Ikebukuro|Shopping com aquário na cobertura, Pokémon Center Mega Tokyo e lojas infantis.|Sunshine City, Tokyo
 bic_ikebukuro|compras|Tóquio|Bic Camera Ikebukuro|ビックカメラ池袋本店|Ikebukuro|JR (East Exit)|Loja principal da Bic Camera.|
-disneysea|parque|Tóquio|Tokyo DisneySea|東京ディズニーシー|Maihama|JR Keiyo + Disney Resort Line|Parque exclusivo do Japão. Ingresso só on-line, com data.|Tokyo DisneySea
 yanaka|ponto|Tóquio|Yanaka Ginza|谷中銀座|Nippori|JR Yamanote|Rua de comércio antiga, clima de Tóquio tradicional.|Yanaka, Tokyo
 starbucks|doce|Tóquio|Starbucks Reserve Roastery|スターバックス リザーブ ロースタリー 東京|Naka-Meguro|Hibiya (H01) / Tokyu Toyoko|Cafeteria de 4 andares à beira do rio Meguro.|
 meatcheese|comida|Tóquio|Meat & Cheese Forne|ミートアンドチーズ フォルネ;Meat and Cheese Ark Forne|—|—|Restaurante da sua lista. Toque no mapa do iPhone para confirmar a unidade.|
@@ -69,64 +67,18 @@ tempura|comida|Tóquio|Daikokuya Tempura (Asakusa)|大黒家天麩羅 浅草;大
 imahan|carne|Tóquio|Asakusa Imahan (sukiyaki de wagyu)|浅草今半 国際通り本店;浅草今半|Asakusa|Tsukuba Express|Sukiyaki clássico de wagyu. Reserve.|
 asakusamochi|doce|Tóquio|Funawa Asakusa (doces e moti)|舟和本店 浅草;舟和 浅草|Asakusa|Ginza (G19)|Doceria tradicional de wagashi a poucos passos da Nakamise.|
 matcha_ginza|doce|Tóquio|Nakamura Tokichi Ginza (matcha de Uji)|中村藤吉本店 銀座;中村藤吉 銀座|Ginza|Ginza / Marunouchi|Casa de chá de Uji: parfait e gelatina de matcha (GINZA SIX).|
-neighbor|doce|Osaka|my neighbor coffee|my neighbor coffee 大阪|—|—|Café da sua lista. Confirme a unidade no mapa do iPhone.|
-dotonbori|ponto|Osaka|Dōtonbori e Glico Man|道頓堀 戎橋;戎橋|Namba|Midosuji (M20)|Letreiros gigantes; a foto com o Glico é na ponte Ebisubashi.|Dōtonbori
-ohsho|comida|Osaka|Osaka Ohsho (gyoza)|大阪王将 道頓堀|Namba|Midosuji (M20)|Gyoza crocante e barato.|
-daruma|comida|Osaka|Kushikatsu Daruma Dotonbori|串かつだるま 道頓堀|Namba|Midosuji (M20)|Espetinhos empanados. Não molhe duas vezes no molho.|
-wanaka|comida|Osaka|Takoyaki Wanaka|わなか 千日前;たこ焼道楽わなか|Namba|Midosuji / Sennichimae|Takoyaki clássico.|
-mizuno|comida|Osaka|Okonomiyaki Mizuno|美津の 道頓堀;お好み焼き 美津の|Namba|Midosuji (M20)|Okonomiyaki premiado. Fila comum.|
-horai|comida|Osaka|551 Horai (nikuman)|551蓬莱 本店;551蓬莱 戎橋|Namba|Midosuji (M20)|Pãozinho de porco símbolo de Osaka.|
-rikuro|doce|Osaka|Rikuro (cheesecake)|りくろーおじさん なんば本店|Namba|Midosuji (M20)|Cheesecake fofinho saindo do forno.|
-shinsaibashi|compras|Osaka|Shinsaibashi-suji|心斎橋筋商店街|Shinsaibashi|Midosuji (M19)|Galeria coberta de compras até Dotonbori.|Shinsaibashi
-amemura|brecho|Osaka|Amerikamura (brechós)|アメリカ村 三角公園;三角公園 西心斎橋|Shinsaibashi|Midosuji (M19)|Bairro jovem com os melhores brechós de Osaka.|Amerikamura
-kindal_o|brecho|Osaka|KINDAL Shinsaibashi|KINDAL 心斎橋;カインドオル 心斎橋|Shinsaibashi|Midosuji (M19)|Grifes e streetwear usados.|
-komehyo_o|brecho|Osaka|KOMEHYO Shinsaibashi|コメ兵 心斎橋;KOMEHYO 心斎橋|Shinsaibashi|Midosuji (M19)|Luxo usado autenticado.|
-kabuki|carne|Osaka|Kabuki Burger|Kabuki Burger 大阪;カブキバーガー|—|—|Hambúrguer da sua lista. Confirme a unidade no mapa.|
-matsusaka|carne|Osaka|Yakiniku M Hozenji (wagyu)|焼肉M 法善寺;法善寺横丁|Namba|Midosuji (M20)|Wagyu A5 na brasa, na ruela de Hozenji. Reserve.|
-usj|parque|Osaka|Universal Studios Japan|ユニバーサル・スタジオ・ジャパン|Universal City|JR Yumesaki Line|Super Nintendo World pede horário de entrada: veja no app oficial ou compre Express Pass.|Universal Studios Japan
-castle|ponto|Osaka|Castelo de Osaka|大阪城天守閣|Osakajokoen|JR Loop Line|Opcional. Parque e castelo.|Osaka Castle
-fushimi|ponto|Kyoto|Fushimi Inari|伏見稲荷大社|Inari|JR Nara Line|Milhares de torii vermelhos. Chegue antes das 8h.|Fushimi Inari-taisha
-kiyomizu|ponto|Kyoto|Kiyomizu-dera|清水寺 本堂;清水寺 京都|Kiyomizu-Gojo|Keihan|Templo com terraço de madeira sobre a cidade.|Kiyomizu-dera
-sannen|compras|Kyoto|Sannenzaka e Ninenzaka|産寧坂;三年坂 京都|Kiyomizu-Gojo|Keihan|Ladeiras históricas com chá, doces e cerâmica.|Sannenzaka
-gion|ponto|Kyoto|Gion e Hanamikoji|花見小路通|Gion-Shijo|Keihan|Bairro das gueixas. Não fotografe pessoas nem entre em becos privados.|Gion
-tsujiri|doce|Kyoto|Saryo Tsujiri Gion (matcha)|茶寮都路里 祇園本店;祇園辻利|Gion-Shijo|Keihan|O parfait de matcha mais famoso de Kyoto.|
-yudofu|comida|Kyoto|Okutan (yudofu)|総本家ゆどうふ奥丹清水;奥丹清水|Kiyomizu-Gojo|Keihan|Tofu quente, prato de inverno.|
-arashiyama|parque|Kyoto|Arashiyama: Bambuzal e Tenryu-ji|天龍寺|Saga-Arashiyama|JR Sagano|Opcional. Bambuzal, templo e ponte Togetsukyo.|Arashiyama
-kinkaku|ponto|Kyoto|Kinkaku-ji|金閣寺 舎利殿;鹿苑寺|—|Ônibus 205 / táxi|Opcional. O Pavilhão Dourado.|Kinkaku-ji
-narapark|parque|Nara|Parque de Nara (cervos)|奈良公園|Kintetsu-Nara|Kintetsu Nara Line|Cervos soltos; compre o biscoito próprio para eles.|Nara Park
-todaiji|ponto|Nara|Tōdai-ji|東大寺大仏殿|Kintetsu-Nara|Kintetsu Nara Line|O Grande Buda dentro de um enorme salão de madeira.|Tōdai-ji
-kasuga|ponto|Nara|Kasuga Taisha|春日大社|Kintetsu-Nara|Kintetsu Nara Line|Santuário das lanternas.|Kasuga-taisha
-nakatanido|doce|Nara|Nakatanido (moti batido na hora)|中谷堂|Kintetsu-Nara|Kintetsu Nara Line|Famoso pelo moti socado em altíssima velocidade. Imperdível para quem quer moti.|Mochi
-kobe|carne|Kobe|Steakland Kobe (Kobe beef)|ステーキランド 神戸館;ステーキランド神戸|Sannomiya|JR Kobe Line|Opcional: Kobe beef com preço acessível no almoço. Cerca de 25 min de JR Osaka.|Kobe beef
 cosme|compras|Tóquio|@cosme TOKYO (skin care)|@cosme TOKYO;アットコスメトーキョー|Harajuku|JR Yamanote|A maior loja de cosméticos do ranking @cosme: skin care e maquiagem com testadores.|
 loft|compras|Tóquio|Shibuya Loft|渋谷ロフト;LOFT 渋谷|Shibuya|JR / Ginza|Papelaria, cosméticos, itens de casa e presentes em vários andares.|
 gu|compras|Tóquio|GU Shibuya|GU 渋谷|Shibuya|JR / Ginza|A irmã mais barata da Uniqlo.|
 matsukiyo|compras|Tóquio|Matsumoto Kiyoshi Ueno (farmácia)|マツモトキヨシ 上野アメ横;マツモトキヨシ 上野|Ueno|JR Yamanote|Farmácia e drogaria: protetor solar, máscaras, colírios, com tax-free.|
-byodoin|ponto|Kyoto|Byodo-in (Uji)|平等院鳳凰堂;平等院|JR Uji|JR Nara Line|O pavilhão da Fênix, o mesmo da moeda de ¥10. Uji é a terra do matcha.|Byōdō-in
-matcha_uji|doce|Kyoto|Nakamura Tokichi Honten (matcha em Uji)|中村藤吉本店 宇治;中村藤吉本店|JR Uji|JR Nara Line|A casa original, em frente à estação JR Uji. Parfait e soba de matcha.|
 hk_yumoto|transporte|Hakone|Estação Hakone-Yumoto|箱根湯本駅|Hakone-Yumoto|Odakyu Romancecar / Tozan|Porta de entrada de Hakone. O Romancecar vem direto de Shinjuku.|Hakone-Yumoto Station
 hk_owakudani|parque|Hakone|Owakudani|大涌谷駅;大涌谷|Owakudani|Hakone Ropeway|Vale vulcânico com vista para o Fuji em dia limpo. Ovos pretos cozidos na fonte.|Ōwakudani
 hk_togendai|transporte|Hakone|Togendai (barco do Lago Ashi)|桃源台駅;桃源台港|Togendai|Barco turístico do Lago Ashi|Embarque do barco que cruza o lago.|Lake Ashi
 hk_jinja|ponto|Hakone|Santuário de Hakone (torii no lago)|箱根神社|Moto-Hakone (porto)|Barco e ônibus|O torii vermelho dentro do Lago Ashi.|Hakone Shrine
-shinsekai|ponto|Osaka|Shinsekai e Torre Tsutenkaku|通天閣|Shin-Imamiya / Dobutsuen-mae|JR Loop / Midosuji (M22)|Bairro retrô cheio de luminosos, melhor à noite. Terra do kushikatsu.|Shinsekai
-katsuoji|ponto|Osaka|Katsuo-ji (templo dos darumas)|勝尾寺|Minoh-Kayano (+ táxi)|Kita-Osaka Kyuko (segue da Midosuji)|Templo na montanha, em Minoh, coberto de darumas da sorte. Entrada por volta de ¥500; confiram o horário de fechamento.|Katsuō-ji
-yasaka_namba|ponto|Osaka|Namba Yasaka Jinja|難波八阪神社|Namba / Daikokucho|Midosuji (M20 / M21)|O santuário da cabeça de leão gigante. Abre cedo.|Namba Yasaka Shrine
-namba_kt|transporte|Osaka|Estação Osaka-Namba (Kintetsu)|大阪難波駅|Osaka-Namba|Kintetsu Nara Line|Embarque do Aoniyoshi.|
-nara_kt|transporte|Nara|Estação Kintetsu-Nara|近鉄奈良駅|Kintetsu-Nara|Kintetsu Nara Line|Chegada do Aoniyoshi, ao lado do parque.|
-ruru|doce|Kyoto|RURU GION (café)|京都市東山区下弁天町51;安井金比羅宮|Gion-Shijo|Keihan|Café em Gion, ao lado do santuário Yasui Konpira-gu.|
 midori|comida|Tóquio|Sushi no Midori (Shibuya)|渋谷マークシティ|Shibuya|JR / Ginza|Sushi farto a bom preço, no Shibuya Mark City. Fila comum.|
 zanmai|comida|Tóquio|Sushizanmai Honten (Tsukiji)|すしざんまい 本店;築地四丁目|Tsukiji|Hibiya (H11)|Rede famosa pelo atum, com cardápio de fotos.|
 hanamaru|comida|Tóquio|Nemuro Hanamaru (Ginza)|東急プラザ銀座|Ginza|Ginza / Marunouchi|Sushi de esteira com peixe de Hokkaido, no Tokyu Plaza Ginza.|
 tsunahachi|comida|Tóquio|Tsunahachi (tempura, Shinjuku)|つな八 総本店;新宿つな八|Shinjuku|JR / Marunouchi|Casa tradicional de tempura de peixe e camarão.|
 maisen|comida|Tóquio|Tonkatsu Maisen (Aoyama)|まい泉 青山本店;まい泉|Omotesando|Ginza / Chiyoda|Porco empanado macio, ótimo para quem não quer peixe.|
-harukoma|comida|Osaka|Harukoma Sushi (Tenjinbashi)|春駒 天神橋;天神橋筋五丁目|Tenjinbashisuji 6-chome|Tanimachi / Sakaisuji|Sushi de balcão com peixe fresco e preço justo.|
-kanidoraku|comida|Osaka|Kani Doraku (caranguejo)|かに道楽 道頓堀本店;かに道楽|Namba|Midosuji (M20)|O do caranguejo gigante na fachada, em Dotonbori.|
-ajinoya|comida|Osaka|Ajinoya (okonomiyaki)|味乃家 難波;法善寺|Namba|Midosuji (M20)|Okonomiyaki tradicional, alternativa ao Mizuno.|
-izuju|comida|Kyoto|Izuju (sushi de Kyoto)|いづ重;八坂神社西楼門|Gion-Shijo|Keihan|Sushi prensado de cavala, especialidade de Kyoto, em frente ao santuário Yasaka.|
-musashi|comida|Kyoto|Sushi no Musashi (Sanjo)|寿しのむさし;三条河原町|Sanjo|Keihan|Sushi de esteira simples e barato.|
-kaneyo|comida|Kyoto|Kyogoku Kaneyo (enguia)|京極かねよ;かねよ 京都|Kyoto-Kawaramachi|Hankyu|Unagi com omelete por cima. Casa antiga.|
-nishiki|comida|Kyoto|Mercado Nishiki|錦市場|Shijo|Karasuma (K09) / Hankyu|Corredor de barracas: peixe, doces e picles para provar.|Nishiki Market
-hiraso|comida|Nara|Hiraso (kakinoha-zushi)|平宗 奈良;奈良市今御門町|Kintetsu-Nara|Kintetsu Nara Line|Sushi embrulhado em folha de caqui, típico de Nara.|
-shizuka|comida|Nara|Shizuka (kamameshi)|志津香;奈良市登大路町|Kintetsu-Nara|Kintetsu Nara Line|Arroz cozido na panelinha com frutos do mar ou frango. Fila comum.|
 hatsuhana|comida|Hakone|Hatsuhana (soba, Hakone-Yumoto)|はつ花;箱根町湯本635|Hakone-Yumoto|Odakyu / Tozan|Soba artesanal perto da estação.|
 `.trim().split('\n').map(l => { const [id,cat,city,name,q,station,line,desc,wiki] = l.split('|'); return {id,cat,city,name,q,station,line,desc,wiki}; });

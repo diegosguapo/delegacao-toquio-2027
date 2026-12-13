@@ -27,7 +27,7 @@ const encRaw = (key, buf) => { const iv = crypto.randomBytes(12), c = crypto.cre
 const shared = { places, info: { depart: '2027-01-11T00:00:00+09:00', hotel: X.HOTEL, event: X.EVENT }, food: X.FOOD, shop: X.SHOP, transfers: X.TRANSFERS, phrases: X.PHRASES };
 fs.writeFileSync(new URL('../site/data.enc.json', import.meta.url), JSON.stringify({ v: 2, box: encRaw(K, Buffer.from(JSON.stringify(shared))).toString('base64') }));
 
-for (const n of ['tokyo', 'osaka']) fs.writeFileSync(new URL(`../site/metro-${n}.enc`, import.meta.url), encRaw(K, fs.readFileSync(new URL(`../src/metro-${n}.jpg`, import.meta.url))));
+for (const n of ['tokyo']) fs.writeFileSync(new URL(`../site/metro-${n}.enc`, import.meta.url), encRaw(K, fs.readFileSync(new URL(`../src/metro-${n}.jpg`, import.meta.url))));
 
 // acesso: uma entrada por código; a senha abre a sua entrada (PBKDF2 uma vez, depois testa cada entrada)
 const salt = crypto.randomBytes(16), iter = 600000;

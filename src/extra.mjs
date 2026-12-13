@@ -1,12 +1,11 @@
 // Restaurantes por estilo, compras por tipo, hotel, traslados e frases. ids = lugares com pin; chains = redes (busca "perto de mim")
 export const FOOD = [
- {k:'wagyu',t:'Wagyu e Kobe',i:'cow',d:'Carne premium para o grupo',ids:['imahan','gyukatsu','matsusaka','kobe','kabuki'],chains:[]},
+ {k:'wagyu',t:'Wagyu e carnes',i:'cow',d:'Carne premium para o grupo',ids:['imahan','gyukatsu'],chains:[]},
  {k:'ramen',t:'Ramen e tsukemen',i:'bowl-steam',d:'Caldo quente para o inverno',ids:['ichiran','afuri','fuunji'],chains:[]},
- {k:'sushi',t:'Sushi e peixe',i:'fish',d:'Mercado e esteira',ids:['toyosu','tsukiji','midori','zanmai','hanamaru','harukoma','kanidoraku','musashi','izuju','hiraso'],chains:[['Sushiro','スシロー','Sushi de esteira barato, pedido por tablet.'],['Uobei','魚べい','Sushi que chega de "trem" na sua mesa.']]},
- {k:'osaka',t:'Comida de rua de Osaka',i:'fire',d:'Takoyaki, okonomiyaki, kushikatsu',ids:['wanaka','mizuno','daruma','ohsho','horai','ajinoya'],chains:[['Takoyaki Kukuru','たこ家道頓堀くくる','Takoyaki com pedaço grande de polvo.'],['Okonomiyaki Chibo','千房','Okonomiyaki clássico de Osaka.']]},
- {k:'trad',t:'Tradicional japonês',i:'bowl-food',d:'Tempura, enguia, tonkatsu, soba e mercados',ids:['tempura','tsunahachi','maisen','yudofu','kaneyo','nishiki','shizuka','hatsuhana','omoide','meatcheese'],chains:[['Ootoya','大戸屋','Refeição caseira em bandeja, preço justo.'],['Yayoiken','やよい軒','Teishoku com arroz à vontade.']]},
- {k:'moti',t:'Moti e doces',i:'cookie',d:'Doces para levar',ids:['nakatanido','asakusamochi','rikuro','milkbar','flippers'],chains:[]},
- {k:'matcha',t:'Matcha e cafés',i:'coffee',d:'Chá verde e café bom',ids:['suzukien','matcha_ginza','tsujiri','matcha_uji','ruru','starbucks','neighbor'],chains:[]},
+ {k:'sushi',t:'Sushi e peixe',i:'fish',d:'Mercado e esteira',ids:['toyosu','tsukiji','midori','zanmai','hanamaru'],chains:[['Sushiro','スシロー','Sushi de esteira barato, pedido por tablet.'],['Uobei','魚べい','Sushi que chega de "trem" na sua mesa.']]},
+ {k:'trad',t:'Tradicional japonês',i:'bowl-food',d:'Tempura, enguia, tonkatsu, soba e mercados',ids:['tempura','tsunahachi','maisen','hatsuhana','omoide','meatcheese'],chains:[['Ootoya','大戸屋','Refeição caseira em bandeja, preço justo.'],['Yayoiken','やよい軒','Teishoku com arroz à vontade.']]},
+ {k:'moti',t:'Moti e doces',i:'cookie',d:'Doces para levar',ids:['asakusamochi','milkbar','flippers'],chains:[]},
+ {k:'matcha',t:'Matcha e cafés',i:'coffee',d:'Chá verde e café bom',ids:['suzukien','matcha_ginza','starbucks'],chains:[]},
  {k:'konbini',t:'Konbini (conveniência)',i:'storefront',d:'Café da manhã e lanche barato',ids:[],chains:[['7-Eleven','セブンイレブン','Sanduíche de ovo, onigiri e caixas eletrônicos que aceitam cartão estrangeiro.'],['FamilyMart','ファミリーマート','Frango frito (Famichiki) e doces.'],['Lawson','ローソン','Sobremesas e karaage.']]},
 ];
 
@@ -16,9 +15,9 @@ export const SHOP = [
  {k:'carros',t:'Carros e acessórios',i:'car',d:'Autopeças, acessórios e revistas automotivas',ids:[],chains:[['Autobacs','オートバックス','Maior rede de acessórios e peças automotivas.'],['Yellow Hat','イエローハット','Peças, pneus e acessórios de carro.']]},
  {k:'farmacia',t:'Farmácia',i:'first-aid-kit',ids:['matsukiyo'],chains:[['Matsumoto Kiyoshi','マツモトキヨシ','A rede de drogarias mais comum, costuma ter tax-free.'],['Sundrug','サンドラッグ','Preços bons em itens do dia a dia.'],['Welcia','ウエルシア','Muitas lojas, algumas 24h.']]},
  {k:'skin',t:'Skin care e maquiagem',i:'drop',ids:['cosme','loft','donki'],chains:[['Ainz & Tulpe','アインズ&トルペ','Cosméticos japoneses e coreanos.']]},
- {k:'roupas',t:'Roupas',i:'t-shirt',ids:['uniqlo_g','gu','takeshita','omotesando','shinsaibashi'],chains:[['Uniqlo','ユニクロ','Heattech para o frio.'],['GU','ジーユー','Moda barata.']]},
- {k:'brecho',t:'Brechós premium',i:'handbag',ids:['komehyo_g','komehyo_s','ragtag_h','ragtag_s','kindal_h','daikokuya','second_s','second_sh','shimokita','nyjoe','amemura','kindal_o','komehyo_o'],chains:[]},
- {k:'casa',t:'Papelaria, cozinha e presentes',i:'gift',ids:['itoya','kappabashi','nakamise','loft','ameyoko','shimura','sannen'],chains:[['Daiso','ダイソー','Loja de ¥100.'],['3COINS','スリーコインズ','Acessórios fofos a preço fixo.'],['Don Quijote','ドン・キホーテ','De tudo, até tarde.']]},
+ {k:'roupas',t:'Roupas',i:'t-shirt',ids:['uniqlo_g','gu','takeshita','omotesando'],chains:[['Uniqlo','ユニクロ','Heattech para o frio.'],['GU','ジーユー','Moda barata.']]},
+ {k:'brecho',t:'Brechós premium',i:'handbag',ids:['komehyo_g','komehyo_s','ragtag_h','ragtag_s','kindal_h','daikokuya','second_s','second_sh','shimokita','nyjoe'],chains:[]},
+ {k:'casa',t:'Papelaria, cozinha e presentes',i:'gift',ids:['itoya','kappabashi','nakamise','loft','ameyoko','shimura'],chains:[['Daiso','ダイソー','Loja de ¥100.'],['3COINS','スリーコインズ','Acessórios fofos a preço fixo.'],['Don Quijote','ドン・キホーテ','De tudo, até tarde.']]},
 ];
 
 // Hotel da delegação: vale para todos (as datas de cada pessoa estão no cadastro cifrado)

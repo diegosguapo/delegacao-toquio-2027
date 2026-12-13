@@ -1,0 +1,2022 @@
+{
+ "h_ariake": {
+  "lat": 35.634316,
+  "lng": 139.793199,
+  "osm": "ダブルツリーbyヒルトン東京有明, 豊洲有明線, 有明三丁目, 有明",
+  "type": "bicycle_rental",
+  "exits": [
+   {
+    "ref": "",
+    "name": "入り口",
+    "lat": 35.634896,
+    "lng": 139.792995,
+    "m": 67
+   },
+   {
+    "ref": "3",
+    "name": "",
+    "lat": 35.634505,
+    "lng": 139.792097,
+    "m": 102
+   }
+  ]
+ },
+ "h_osaka": {
+  "lat": 34.70209,
+  "lng": 135.49594,
+  "approx": false,
+  "exits": [
+   {
+    "ref": "D-1",
+    "name": "",
+    "lat": 34.702147,
+    "lng": 135.496071,
+    "m": 14
+   },
+   {
+    "ref": "5-10",
+    "name": "",
+    "lat": 34.701975,
+    "lng": 135.495679,
+    "m": 27
+   }
+  ]
+ },
+ "h_haneda": {
+  "lat": 35.543864,
+  "lng": 139.765492,
+  "osm": "羽田エアポートガーデン, 環八通り, 羽田空港, 大田区",
+  "type": "retail",
+  "exits": []
+ },
+ "a_nrt": {
+  "lat": 35.773254,
+  "lng": 140.387588,
+  "osm": "成田国際空港第2ターミナル, 古込, 成田市, 千葉県",
+  "type": "terminal",
+  "img": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Narita_Nemzetk%C3%B6zi_Rep%C3%BCl%C5%91t%C3%A9r.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ "a_hnd": {
+  "lat": 35.543887,
+  "lng": 139.768652,
+  "osm": "羽田空港第3ターミナル, Monorial Way, 羽田空港, 大田区",
+  "type": "station",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/All_haneda.jpg/960px-All_haneda.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+ },
+ "t_shinosaka": {
+  "lat": 34.732877,
+  "lng": 135.498141,
+  "osm": "新大阪駅, 新御堂筋, 西中島五丁目, 淀川区",
+  "type": "bus_stop",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/IBA-Shinosaka-panoramic-view-2020.jpg/960px-IBA-Shinosaka-panoramic-view-2020.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "exits": [
+   {
+    "ref": "6",
+    "name": "",
+    "lat": 34.732666,
+    "lng": 135.498108,
+    "m": 24
+   },
+   {
+    "ref": "4",
+    "name": "",
+    "lat": 34.733332,
+    "lng": 135.49815,
+    "m": 50
+   }
+  ]
+ },
+ "t_tokyo": {
+  "lat": 35.678077,
+  "lng": 139.762879,
+  "osm": "東京駅(改札外), 丸の内三丁目, 丸の内, 千代田区",
+  "type": "footway",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Tokyo-STA_Marunouchi-Entrance_2023.jpg/960px-Tokyo-STA_Marunouchi-Entrance_2023.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "exits": [
+   {
+    "ref": "6",
+    "name": "京葉線口",
+    "lat": 35.677843,
+    "lng": 139.76301,
+    "m": 29
+   },
+   {
+    "ref": "5",
+    "name": "東京駅",
+    "lat": 35.677794,
+    "lng": 139.763788,
+    "m": 88
+   }
+  ]
+ },
+ "sensoji": {
+  "lat": 35.713403,
+  "lng": 139.795526,
+  "osm": "金龍山 浅草寺, 1, 浅草二丁目, 浅草",
+  "type": "place_of_worship",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Sensoji_2023.jpg/960px-Sensoji_2023.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "exits": [
+   {
+    "ref": "A1",
+    "name": "つくばエクスプレス　浅草駅(A1出口)",
+    "lat": 35.713636,
+    "lng": 139.792783,
+    "m": 251
+   },
+   {
+    "ref": "6",
+    "name": "Tokyo Metro",
+    "lat": 35.711669,
+    "lng": 139.797515,
+    "m": 264
+   }
+  ]
+ },
+ "nakamise": {
+  "lat": 35.712521,
+  "lng": 139.796517,
+  "osm": "仲見世通り, 浅草一丁目, 浅草, 台東区",
+  "type": "pedestrian",
+  "exits": [
+   {
+    "ref": "6",
+    "name": "Tokyo Metro",
+    "lat": 35.711669,
+    "lng": 139.797515,
+    "m": 131
+   },
+   {
+    "ref": "7",
+    "name": "",
+    "lat": 35.711365,
+    "lng": 139.797956,
+    "m": 183
+   }
+  ]
+ },
+ "suzukien": {
+  "lat": 35.716379,
+  "lng": 139.796935,
+  "osm": "壽々喜園, 3, 浅草三丁目, 浅草",
+  "type": "confectionery",
+  "exits": [
+   {
+    "ref": "A",
+    "name": "",
+    "lat": 35.715885,
+    "lng": 139.792748,
+    "m": 385
+   }
+  ]
+ },
+ "skytree": {
+  "lat": 35.710054,
+  "lng": 139.810714,
+  "osm": "東京スカイツリー, 2, 押上一丁目, 押上",
+  "type": "attraction",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Tokyo_Skytree_2014_%E2%85%A2.jpg/960px-Tokyo_Skytree_2014_%E2%85%A2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "exits": [
+   {
+    "ref": "2",
+    "name": "",
+    "lat": 35.710449,
+    "lng": 139.809625,
+    "m": 108
+   },
+   {
+    "ref": "1",
+    "name": "",
+    "lat": 35.710267,
+    "lng": 139.808636,
+    "m": 191
+   }
+  ]
+ },
+ "kappabashi": {
+  "lat": 35.713061,
+  "lng": 139.788498,
+  "osm": "犬印鞄製作所 合羽橋道具街, かっぱ橋道具街通り, 西浅草二丁目, 松が谷",
+  "type": "fashion_accessories",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Kappabashi-dori_streetcorner_%28Kitchen_town_-_southern_end%29_Tokyo_Japan.jpg/960px-Kappabashi-dori_streetcorner_%28Kitchen_town_-_southern_end%29_Tokyo_Japan.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "exits": [
+   {
+    "ref": "B",
+    "name": "つくばエクスプレス 浅草",
+    "lat": 35.712736,
+    "lng": 139.792101,
+    "m": 330
+   },
+   {
+    "ref": "A2",
+    "name": "つくばエクスプレス 浅草",
+    "lat": 35.714052,
+    "lng": 139.792284,
+    "m": 362
+   }
+  ]
+ },
+ "milkbar": {
+  "lat": 35.710236,
+  "lng": 139.811065,
+  "osm": "東京ソラマチ, 2, 押上一丁目, 押上",
+  "type": "mall",
+  "exits": [
+   {
+    "ref": "2",
+    "name": "",
+    "lat": 35.710449,
+    "lng": 139.809625,
+    "m": 133
+   },
+   {
+    "ref": "A2",
+    "name": "押上 A2",
+    "lat": 35.709173,
+    "lng": 139.812667,
+    "m": 188
+   }
+  ]
+ },
+ "tnm": {
+  "lat": 35.719045,
+  "lng": 139.775968,
+  "osm": "東京国立博物館, 9, 上野公園, 台東区",
+  "type": "museum",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Tokyo_National_Museum%2C_Honkan_2010.jpg/960px-Tokyo_National_Museum%2C_Honkan_2010.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "exits": []
+ },
+ "uenopark": {
+  "lat": 35.714019,
+  "lng": 139.773929,
+  "osm": "上野公園, 83, 台東区, 東京都",
+  "type": "park",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Ueno_park.jpg/960px-Ueno_park.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "exits": [
+   {
+    "ref": "",
+    "name": "不忍口",
+    "lat": 35.711829,
+    "lng": 139.775034,
+    "m": 263
+   },
+   {
+    "ref": "",
+    "name": "京成上野駅",
+    "lat": 35.711768,
+    "lng": 139.775179,
+    "m": 275
+   }
+  ]
+ },
+ "uenozoo": {
+  "lat": 35.715343,
+  "lng": 139.768896,
+  "osm": "恩賜上野動物園, 上野公園, 台東区, 東京都",
+  "type": "zoo",
+  "exits": [
+   {
+    "ref": "2",
+    "name": "",
+    "lat": 35.716777,
+    "lng": 139.76615,
+    "m": 296
+   }
+  ],
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Ueno_Zoo_2012.JPG/960px-Ueno_Zoo_2012.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+ },
+ "ameyoko": {
+  "lat": 35.710024,
+  "lng": 139.774541,
+  "approx": false,
+  "exits": [
+   {
+    "ref": "",
+    "name": "京成上野駅",
+    "lat": 35.711136,
+    "lng": 139.773914,
+    "m": 136
+   },
+   {
+    "ref": "5b",
+    "name": "5b",
+    "lat": 35.711384,
+    "lng": 139.775832,
+    "m": 191
+   }
+  ],
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Ueno_20241210_133139.jpg/960px-Ueno_20241210_133139.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+ },
+ "shimura": {
+  "lat": 35.710865,
+  "lng": 139.774598,
+  "osm": "志村商店, アメ横通り, 上野六丁目, 上野",
+  "type": "confectionery",
+  "exits": [
+   {
+    "ref": "",
+    "name": "京成上野駅",
+    "lat": 35.711136,
+    "lng": 139.773914,
+    "m": 69
+   },
+   {
+    "ref": "",
+    "name": "京成上野駅",
+    "lat": 35.711768,
+    "lng": 139.775179,
+    "m": 113
+   }
+  ]
+ },
+ "akiba": {
+  "lat": 35.69716,
+  "lng": 139.775159,
+  "osm": "秋葉原駅, 東京メトロ秋葉原駅;5番出入口, 神田佐久間町一丁目, 神田佐久間町",
+  "type": "subway_entrance",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Sotokanda%2C_Akihabara_Electric_Town_at_night_20231114.png/960px-Sotokanda%2C_Akihabara_Electric_Town_at_night_20231114.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "exits": [
+   {
+    "ref": "5",
+    "name": "秋葉原駅",
+    "lat": 35.69716,
+    "lng": 139.775159,
+    "m": 0
+   },
+   {
+    "ref": "4",
+    "name": "秋葉原",
+    "lat": 35.697215,
+    "lng": 139.775753,
+    "m": 54
+   }
+  ]
+ },
+ "yodobashi": {
+  "lat": 35.698784,
+  "lng": 139.774725,
+  "osm": "ヨドバシカメラ マルチメディアAkiba, １一１, ヨドバシカメラ マルチメディアAkiba;1階, 神田花岡町",
+  "type": "mall",
+  "exits": [
+   {
+    "ref": "",
+    "name": "JR秋葉原駅;昭和通り改札",
+    "lat": 35.698244,
+    "lng": 139.774565,
+    "m": 62
+   },
+   {
+    "ref": "2",
+    "name": "秋葉原",
+    "lat": 35.698457,
+    "lng": 139.775322,
+    "m": 65
+   }
+  ]
+ },
+ "superpotato": {
+  "lat": 35.699371,
+  "lng": 139.770741,
+  "approx": false,
+  "exits": [
+   {
+    "ref": "",
+    "name": "JR秋葉原駅;電気街改札",
+    "lat": 35.6984,
+    "lng": 139.772618,
+    "m": 202
+   },
+   {
+    "ref": "",
+    "name": "JR秋葉原駅;中央改札",
+    "lat": 35.698309,
+    "lng": 139.773726,
+    "m": 296
+   }
+  ]
+ },
+ "hitomi": {
+  "lat": 35.7222,
+  "lng": 139.7813,
+  "approx": true
+ },
+ "meiji": {
+  "lat": 35.674842,
+  "lng": 139.699627,
+  "osm": "明治神宮, 1, 代々木神園町, 渋谷区",
+  "type": "place_of_worship",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Meiji_Jingu_2023-3.jpg/960px-Meiji_Jingu_2023-3.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "exits": []
+ },
+ "takeshita": {
+  "lat": 35.671161,
+  "lng": 139.704955,
+  "osm": "竹下通り, 神宮前一丁目, 神宮前, 渋谷区",
+  "type": "pedestrian",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/JRE-Harajuku-Station-07.jpg/960px-JRE-Harajuku-Station-07.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "exits": [
+   {
+    "ref": "",
+    "name": "竹下口",
+    "lat": 35.671645,
+    "lng": 139.702946,
+    "m": 191
+   },
+   {
+    "ref": "3",
+    "name": "明治神宮前〈原宿〉駅",
+    "lat": 35.669699,
+    "lng": 139.703145,
+    "m": 231
+   }
+  ]
+ },
+ "omotesando": {
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Omotesando_Tokyo_spring_2012.JPG/960px-Omotesando_Tokyo_spring_2012.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "lat": 35.667299,
+  "lng": 139.708523,
+  "approx": false,
+  "exits": [
+   {
+    "ref": "A2",
+    "name": "表参道",
+    "lat": 35.666047,
+    "lng": 139.710937,
+    "m": 260
+   },
+   {
+    "ref": "A1",
+    "name": "表参道",
+    "lat": 35.66584,
+    "lng": 139.710831,
+    "m": 265
+   }
+  ]
+ },
+ "ragtag_h": {
+  "lat": 35.666376,
+  "lng": 139.705684,
+  "osm": "RAGTAG 原宿店, 2, 神宮前六丁目, 神宮前",
+  "type": "retail",
+  "exits": [
+   {
+    "ref": "7",
+    "name": "明治神宮前駅",
+    "lat": 35.668008,
+    "lng": 139.704843,
+    "m": 197
+   },
+   {
+    "ref": "EV専用",
+    "name": "明治神宮前駅",
+    "lat": 35.66843,
+    "lng": 139.705802,
+    "m": 228
+   }
+  ]
+ },
+ "kindal_h": {
+  "lat": 35.6689,
+  "lng": 139.7066,
+  "approx": true
+ },
+ "shimokita": {
+  "lat": 35.661266,
+  "lng": 139.666921,
+  "osm": "下北沢駅, 下北沢南口商店街, 北沢二丁目, 北沢",
+  "type": "train_station",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Shimokitazawa_Street_2015.jpg/960px-Shimokitazawa_Street_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "exits": [
+   {
+    "ref": "",
+    "name": "下北沢駅中央口改札(京王側)",
+    "lat": 35.661683,
+    "lng": 139.667467,
+    "m": 68
+   },
+   {
+    "ref": "",
+    "name": "下北沢駅東口改札(小田急側)",
+    "lat": 35.661647,
+    "lng": 139.667507,
+    "m": 68
+   }
+  ]
+ },
+ "nyjoe": {
+  "lat": 35.663947,
+  "lng": 139.668113,
+  "osm": "New York Joe Exchange, 一番街本通り, 北沢三丁目, 北沢",
+  "type": "clothes",
+  "exits": [
+   {
+    "ref": "",
+    "name": "下北沢駅中央口改札(京王側)",
+    "lat": 35.661683,
+    "lng": 139.667467,
+    "m": 258
+   },
+   {
+    "ref": "",
+    "name": "下北沢駅東口改札(小田急側)",
+    "lat": 35.661647,
+    "lng": 139.667507,
+    "m": 261
+   }
+  ]
+ },
+ "metrogov": {
+  "lat": 35.690299,
+  "lng": 139.691546,
+  "osm": "都庁第一本庁舎, 中央通り, 西新宿二丁目, 西新宿",
+  "type": "bus_stop",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Tokyo_Metropolitan_Government_Building_2024.jpg/960px-Tokyo_Metropolitan_Government_Building_2024.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "exits": [
+   {
+    "ref": "A4",
+    "name": "都庁前",
+    "lat": 35.690228,
+    "lng": 139.69173,
+    "m": 19
+   },
+   {
+    "ref": "4",
+    "name": "都庁前",
+    "lat": 35.690132,
+    "lng": 139.691157,
+    "m": 40
+   }
+  ]
+ },
+ "bic_shinjuku": {
+  "lat": 35.692029,
+  "lng": 139.70185,
+  "osm": "ビックカメラ, 10, 新宿三丁目, 新宿",
+  "type": "electronics",
+  "exits": [
+   {
+    "ref": "R’",
+    "name": "新宿ターミナル R’",
+    "lat": 35.692076,
+    "lng": 139.701766,
+    "m": 9
+   },
+   {
+    "ref": "A7",
+    "name": "新宿A7（新宿高野ビル）",
+    "lat": 35.692061,
+    "lng": 139.701938,
+    "m": 9
+   }
+  ]
+ },
+ "omoide": {
+  "lat": 35.693016,
+  "lng": 139.699697,
+  "osm": "思い出横丁, 西新宿一丁目, 西新宿, 新宿区",
+  "type": "residential",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Omoide_Yokocho_%2853146846607%29.jpg/960px-Omoide_Yokocho_%2853146846607%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "exits": [
+   {
+    "ref": "D3",
+    "name": "",
+    "lat": 35.693296,
+    "lng": 139.699274,
+    "m": 50
+   },
+   {
+    "ref": "",
+    "name": "新宿西口駅",
+    "lat": 35.692897,
+    "lng": 139.699098,
+    "m": 56
+   }
+  ]
+ },
+ "goldengai": {
+  "lat": 35.69399,
+  "lng": 139.7047,
+  "osm": "新宿ゴールデン街, 歌舞伎町, 新宿区, 東京都",
+  "type": "retail",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/G2_Street_20090626_2.jpg/960px-G2_Street_20090626_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "exits": [
+   {
+    "ref": "15B",
+    "name": "新宿サブナード 15B",
+    "lat": 35.693438,
+    "lng": 139.703491,
+    "m": 126
+   },
+   {
+    "ref": "E1",
+    "name": "新宿三丁目駅",
+    "lat": 35.693756,
+    "lng": 139.706154,
+    "m": 135
+   }
+  ]
+ },
+ "daikokuya": {
+  "lat": 35.692895,
+  "lng": 139.701127,
+  "osm": "大黒屋, 7, 新宿三丁目, 新宿",
+  "type": "pawnbroker",
+  "exits": [
+   {
+    "ref": "B12a",
+    "name": "新宿ターミナル B12a",
+    "lat": 35.692455,
+    "lng": 139.701488,
+    "m": 59
+   },
+   {
+    "ref": "B12b",
+    "name": "新宿ターミナル B12b",
+    "lat": 35.692772,
+    "lng": 139.701822,
+    "m": 65
+   }
+  ]
+ },
+ "komehyo_s": {
+  "lat": 35.69267,
+  "lng": 139.702885,
+  "osm": "コメ兵, 7, 新宿三丁目, 新宿",
+  "type": "pawnbroker",
+  "exits": [
+   {
+    "ref": "17",
+    "name": "新宿サブナード 17",
+    "lat": 35.692803,
+    "lng": 139.702509,
+    "m": 37
+   },
+   {
+    "ref": "16",
+    "name": "新宿サブナード 16",
+    "lat": 35.69305,
+    "lng": 139.703025,
+    "m": 44
+   }
+  ]
+ },
+ "second_s": {
+  "lat": 35.692,
+  "lng": 139.703,
+  "osm": "セカンドストリート, 越谷川口線, 桜町三丁目, 赤山",
+  "type": "second_hand",
+  "approx": true
+ },
+ "zepp": {
+  "lat": 35.695623,
+  "lng": 139.700741,
+  "osm": "Zepp Shinjuku (Tokyo), 1, 歌舞伎町一丁目, 歌舞伎町",
+  "type": "theatre",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Tokyu_Kabukicho_Tower_2.jpg/960px-Tokyu_Kabukicho_Tower_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "exits": [
+   {
+    "ref": "1",
+    "name": "新宿1",
+    "lat": 35.694053,
+    "lng": 139.700155,
+    "m": 182
+   },
+   {
+    "ref": "2",
+    "name": "新宿サブナード 2",
+    "lat": 35.693933,
+    "lng": 139.700132,
+    "m": 196
+   }
+  ]
+ },
+ "fuunji": {
+  "lat": 35.68689,
+  "lng": 139.696686,
+  "osm": "風雲児, 3, 代々木二丁目, 代々木",
+  "type": "restaurant",
+  "exits": [
+   {
+    "ref": "6",
+    "name": "新宿駅",
+    "lat": 35.687486,
+    "lng": 139.696748,
+    "m": 66
+   },
+   {
+    "ref": "O-1",
+    "name": "ワンデーストリート入口",
+    "lat": 35.68706,
+    "lng": 139.69563,
+    "m": 98
+   }
+  ]
+ },
+ "tsukiji": {
+  "lat": 35.665388,
+  "lng": 139.770473,
+  "osm": "築地場外市場, 築地中通, 築地四丁目, 築地",
+  "type": "marketplace",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/2018_Tsukiji_fish_market.jpg/960px-2018_Tsukiji_fish_market.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "exits": [
+   {
+    "ref": "A1",
+    "name": "築地市場駅A1",
+    "lat": 35.66428,
+    "lng": 139.768281,
+    "m": 234
+   },
+   {
+    "ref": "1",
+    "name": "",
+    "lat": 35.667416,
+    "lng": 139.772037,
+    "m": 266
+   }
+  ]
+ },
+ "teamlab": {
+  "lat": 35.64938,
+  "lng": 139.789728,
+  "approx": false,
+  "exits": []
+ },
+ "ginza": {
+  "lat": 35.67122,
+  "lng": 139.765036,
+  "osm": "銀座四丁目交差点, 銀座, 銀座五丁目, 銀座",
+  "type": "attraction",
+  "exits": [
+   {
+    "ref": "A5",
+    "name": "銀座駅",
+    "lat": 35.670938,
+    "lng": 139.76521,
+    "m": 35
+   },
+   {
+    "ref": "A7",
+    "name": "銀座駅",
+    "lat": 35.67119,
+    "lng": 139.765415,
+    "m": 35
+   }
+  ],
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Ginza-WAKO_at_night.jpg/960px-Ginza-WAKO_at_night.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+ },
+ "uniqlo_g": {
+  "lat": 35.673772,
+  "lng": 139.765138,
+  "osm": "ユニクロ, 銀座マロニエ通り, 銀座三丁目, 銀座",
+  "type": "clothes",
+  "exits": [
+   {
+    "ref": "C9",
+    "name": "銀座駅",
+    "lat": 35.674249,
+    "lng": 139.764466,
+    "m": 81
+   },
+   {
+    "ref": "C8",
+    "name": "銀座駅",
+    "lat": 35.67375,
+    "lng": 139.76415,
+    "m": 90
+   }
+  ]
+ },
+ "itoya": {
+  "lat": 35.672957,
+  "lng": 139.767425,
+  "osm": "伊東屋, 15, 銀座二丁目, 銀座",
+  "type": "stationery",
+  "exits": [
+   {
+    "ref": "8",
+    "name": "銀座一丁目駅",
+    "lat": 35.673535,
+    "lng": 139.767355,
+    "m": 64
+   },
+   {
+    "ref": "9",
+    "name": "銀座一丁目駅",
+    "lat": 35.673561,
+    "lng": 139.767737,
+    "m": 73
+   }
+  ]
+ },
+ "komehyo_g": {
+  "lat": 35.6727,
+  "lng": 139.765,
+  "osm": "買取センター有楽町店, 銀座, 有楽町二丁目, 有楽町",
+  "type": "pawnbroker",
+  "approx": true
+ },
+ "bic_yuraku": {
+  "lat": 35.675502,
+  "lng": 139.763013,
+  "approx": false,
+  "exits": [
+   {
+    "ref": "D4",
+    "name": "有楽町駅",
+    "lat": 35.675698,
+    "lng": 139.762887,
+    "m": 25
+   },
+   {
+    "ref": "D6",
+    "name": "有楽町駅",
+    "lat": 35.6756,
+    "lng": 139.763303,
+    "m": 29
+   }
+  ]
+ },
+ "charstreet": {
+  "lat": 35.681903,
+  "lng": 139.768432,
+  "osm": "東京駅一番街, 1, 丸の内一丁目, 丸の内",
+  "type": "mall",
+  "exits": [
+   {
+    "ref": "",
+    "name": "大手町 B8b",
+    "lat": 35.683072,
+    "lng": 139.769143,
+    "m": 145
+   },
+   {
+    "ref": "",
+    "name": "日本橋口",
+    "lat": 35.683787,
+    "lng": 139.768836,
+    "m": 212
+   }
+  ]
+ },
+ "tokyotower": {
+  "lat": 35.658449,
+  "lng": 139.745536,
+  "osm": "東京タワー, タクシー乗り場, 芝公園四丁目, 芝公園",
+  "type": "tower",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Tokyo_Tower_2023.jpg/960px-Tokyo_Tower_2023.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "exits": [
+   {
+    "ref": "",
+    "name": "中之橋口",
+    "lat": 35.655196,
+    "lng": 139.743458,
+    "m": 408
+   },
+   {
+    "ref": "",
+    "name": "赤羽橋口",
+    "lat": 35.65481,
+    "lng": 139.744645,
+    "m": 412
+   }
+  ]
+ },
+ "gundam": {
+  "lat": 35.625316,
+  "lng": 139.77588,
+  "osm": "ダイバーシティ東京, 10, 青海四丁目, 青海",
+  "type": "mall",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Diver-City_Tokyo.jpg/960px-Diver-City_Tokyo.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "exits": [
+   {
+    "ref": "B",
+    "name": "",
+    "lat": 35.627068,
+    "lng": 139.778383,
+    "m": 299
+   },
+   {
+    "ref": "",
+    "name": "入り口",
+    "lat": 35.626059,
+    "lng": 139.771717,
+    "m": 388
+   }
+  ]
+ },
+ "odaiba": {
+  "lat": 35.631084,
+  "lng": 139.777354,
+  "osm": "お台場海浜公園, 港区, 東京都, 日本",
+  "type": "park",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Odaiba_close_up_-_2025_Jan_14_01-27PM.jpeg/960px-Odaiba_close_up_-_2025_Jan_14_01-27PM.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "exits": [
+   {
+    "ref": "",
+    "name": "入り口",
+    "lat": 35.629762,
+    "lng": 139.77853,
+    "m": 182
+   }
+  ]
+ },
+ "toyosu": {
+  "lat": 35.642148,
+  "lng": 139.782718,
+  "osm": "豊洲市場(7街区), 豊洲有明線, 豊洲六丁目, 豊洲",
+  "type": "marketplace",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Toyosu_Market_Tokyo_2.jpg/960px-Toyosu_Market_Tokyo_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "exits": []
+ },
+ "shibuyax": {
+  "lat": 35.65906,
+  "lng": 139.700628,
+  "osm": "忠犬ハチ公像, 1, 道玄坂一丁目, 道玄坂",
+  "type": "artwork",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Shibuya_Crossing%2C_Aerial.jpg/960px-Shibuya_Crossing%2C_Aerial.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "exits": [
+   {
+    "ref": "A8",
+    "name": "渋谷駅8",
+    "lat": 35.659026,
+    "lng": 139.700928,
+    "m": 28
+   },
+   {
+    "ref": "",
+    "name": "ハチ公口",
+    "lat": 35.659224,
+    "lng": 139.701023,
+    "m": 40
+   }
+  ]
+ },
+ "shibuyasky": {
+  "lat": 35.658286,
+  "lng": 139.702262,
+  "osm": "Shibuya Sky, 12, 渋谷二丁目, 渋谷",
+  "type": "viewpoint",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/SHIBUYA_SCRAMBLE_SQUARE_East_Tower.jpg/960px-SHIBUYA_SCRAMBLE_SQUARE_East_Tower.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "exits": [
+   {
+    "ref": "B6",
+    "name": "渋谷駅",
+    "lat": 35.658423,
+    "lng": 139.702516,
+    "m": 28
+   },
+   {
+    "ref": "C3",
+    "name": "",
+    "lat": 35.658316,
+    "lng": 139.702754,
+    "m": 45
+   }
+  ]
+ },
+ "parco": {
+  "lat": 35.661927,
+  "lng": 139.698749,
+  "osm": "渋谷Parco, 1, 宇田川町, 渋谷区",
+  "type": "mall",
+  "exits": [
+   {
+    "ref": "",
+    "name": "渋谷駅",
+    "lat": 35.659939,
+    "lng": 139.699738,
+    "m": 238
+   },
+   {
+    "ref": "A3",
+    "name": "渋谷駅3",
+    "lat": 35.659718,
+    "lng": 139.699593,
+    "m": 257
+   }
+  ]
+ },
+ "flippers": {
+  "lat": 35.662765,
+  "lng": 139.666984,
+  "osm": "Flipper's, 20, 北沢二丁目, 北沢",
+  "type": "cafe",
+  "exits": [
+   {
+    "ref": "",
+    "name": "下北沢駅中央口改札(京王側)",
+    "lat": 35.661683,
+    "lng": 139.667467,
+    "m": 128
+   },
+   {
+    "ref": "",
+    "name": "下北沢駅東口改札(小田急側)",
+    "lat": 35.661647,
+    "lng": 139.667507,
+    "m": 133
+   }
+  ]
+ },
+ "ragtag_s": {
+  "lat": 35.666356,
+  "lng": 139.705676,
+  "osm": "Ragtag, キャットストリート, 神宮前六丁目, 神宮前",
+  "type": "clothes",
+  "exits": [
+   {
+    "ref": "7",
+    "name": "明治神宮前駅",
+    "lat": 35.668008,
+    "lng": 139.704843,
+    "m": 198
+   },
+   {
+    "ref": "EV専用",
+    "name": "明治神宮前駅",
+    "lat": 35.66843,
+    "lng": 139.705802,
+    "m": 231
+   }
+  ]
+ },
+ "second_sh": {
+  "lat": 35.661048,
+  "lng": 139.698851,
+  "osm": "セカンドストリート, スペイン坂, 宇田川町, 渋谷区",
+  "type": "second_hand",
+  "exits": [
+   {
+    "ref": "",
+    "name": "渋谷駅",
+    "lat": 35.659939,
+    "lng": 139.699738,
+    "m": 147
+   },
+   {
+    "ref": "A3",
+    "name": "渋谷駅3",
+    "lat": 35.659718,
+    "lng": 139.699593,
+    "m": 162
+   }
+  ]
+ },
+ "sunshine": {
+  "lat": 35.728848,
+  "lng": 139.719546,
+  "osm": "サンシャインシティ, 3, 東池袋三丁目, 東池袋",
+  "type": "mall",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Sunshine_City_2012.JPG/960px-Sunshine_City_2012.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "exits": [
+   {
+    "ref": "6;7",
+    "name": "出口7",
+    "lat": 35.726731,
+    "lng": 139.718517,
+    "m": 253
+   },
+   {
+    "ref": "2",
+    "name": "出口2",
+    "lat": 35.726761,
+    "lng": 139.717973,
+    "m": 272
+   }
+  ]
+ },
+ "bic_ikebukuro": {
+  "lat": 35.731602,
+  "lng": 139.712967,
+  "approx": false,
+  "exits": [
+   {
+    "ref": "30",
+    "name": "池袋駅",
+    "lat": 35.730945,
+    "lng": 139.713104,
+    "m": 74
+   },
+   {
+    "ref": "32",
+    "name": "池袋駅32",
+    "lat": 35.730745,
+    "lng": 139.71315,
+    "m": 97
+   }
+  ]
+ },
+ "disneysea": {
+  "lat": 35.627259,
+  "lng": 139.884411,
+  "osm": "東京ディズニーシー, 舞浜, 浦安市, 千葉県",
+  "type": "theme_park",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Tokyo_DisneySea_logo.svg/960px-Tokyo_DisneySea_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "exits": []
+ },
+ "yanaka": {
+  "lat": 35.727669,
+  "lng": 139.765317,
+  "osm": "谷中銀座, 谷中三丁目, 谷中, 台東区",
+  "type": "pedestrian",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Tokyo_-_Yanaka_143.jpg/960px-Tokyo_-_Yanaka_143.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "exits": [
+   {
+    "ref": "2",
+    "name": "千駄木",
+    "lat": 35.726165,
+    "lng": 139.763318,
+    "m": 247
+   },
+   {
+    "ref": "1",
+    "name": "",
+    "lat": 35.724736,
+    "lng": 139.7629,
+    "m": 393
+   }
+  ]
+ },
+ "starbucks": {
+  "lat": 35.6492,
+  "lng": 139.6926,
+  "approx": true
+ },
+ "meatcheese": {
+  "lat": 35.6938,
+  "lng": 139.7005,
+  "approx": true
+ },
+ "nakano": {
+  "lat": 35.709241,
+  "lng": 139.665685,
+  "osm": "中野ブロードウェイ, 15, 中野五丁目, 中野",
+  "type": "commercial",
+  "exits": [
+   {
+    "ref": "",
+    "name": "北口",
+    "lat": 35.706154,
+    "lng": 139.665793,
+    "m": 343
+   }
+  ],
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Nakano_broadway_entrance.JPG/960px-Nakano_broadway_entrance.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+ },
+ "donki": {
+  "lat": 35.660447,
+  "lng": 139.697841,
+  "osm": "MEGAドン・キホーテ, 6, 宇田川町, 渋谷区",
+  "type": "supermarket",
+  "exits": [
+   {
+    "ref": "A0",
+    "name": "渋谷駅 A0",
+    "lat": 35.659367,
+    "lng": 139.698506,
+    "m": 134
+   },
+   {
+    "ref": "A2",
+    "name": "渋谷駅",
+    "lat": 35.659525,
+    "lng": 139.699078,
+    "m": 152
+   }
+  ],
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Don_Quijote_Headquarters_-01.jpg/960px-Don_Quijote_Headquarters_-01.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+ },
+ "gyukatsu": {
+  "lat": 35.659672,
+  "lng": 139.704188,
+  "osm": "牛かつもと村 渋谷分店, 宮益坂, 渋谷二丁目, 渋谷",
+  "type": "restaurant",
+  "exits": [
+   {
+    "ref": "B4",
+    "name": "渋谷駅",
+    "lat": 35.659318,
+    "lng": 139.702664,
+    "m": 144
+   },
+   {
+    "ref": "B3",
+    "name": "渋谷駅",
+    "lat": 35.65995,
+    "lng": 139.702463,
+    "m": 160
+   }
+  ]
+ },
+ "ichiran": {
+  "lat": 35.66096,
+  "lng": 139.6987,
+  "osm": "一蘭, スペイン坂, 宇田川町, 渋谷区",
+  "type": "restaurant",
+  "exits": [
+   {
+    "ref": "",
+    "name": "渋谷駅",
+    "lat": 35.659939,
+    "lng": 139.699738,
+    "m": 148
+   },
+   {
+    "ref": "A3",
+    "name": "渋谷駅3",
+    "lat": 35.659718,
+    "lng": 139.699593,
+    "m": 160
+   }
+  ]
+ },
+ "afuri": {
+  "lat": 35.672992,
+  "lng": 139.703812,
+  "approx": false,
+  "exits": [
+   {
+    "ref": "",
+    "name": "竹下口",
+    "lat": 35.671645,
+    "lng": 139.702946,
+    "m": 169
+   },
+   {
+    "ref": "2",
+    "name": "明治神宮前〈原宿〉駅",
+    "lat": 35.670032,
+    "lng": 139.702662,
+    "m": 345
+   }
+  ]
+ },
+ "tempura": {
+  "lat": 35.712737,
+  "lng": 139.795592,
+  "osm": "大黒家, 浅草中央通り, 浅草一丁目, 浅草",
+  "type": "restaurant",
+  "exits": [
+   {
+    "ref": "6",
+    "name": "Tokyo Metro",
+    "lat": 35.711669,
+    "lng": 139.797515,
+    "m": 211
+   },
+   {
+    "ref": "1",
+    "name": "浅草地下街‧浅草駅",
+    "lat": 35.710929,
+    "lng": 139.797059,
+    "m": 241
+   }
+  ]
+ },
+ "imahan": {
+  "lat": 35.713919,
+  "lng": 139.792224,
+  "osm": "浅草今半, かっぱ橋本通り, 西浅草三丁目, 西浅草",
+  "type": "restaurant",
+  "exits": [
+   {
+    "ref": "A2",
+    "name": "つくばエクスプレス 浅草",
+    "lat": 35.714052,
+    "lng": 139.792284,
+    "m": 16
+   },
+   {
+    "ref": "A1",
+    "name": "つくばエクスプレス　浅草駅(A1出口EV)",
+    "lat": 35.713548,
+    "lng": 139.792573,
+    "m": 52
+   }
+  ]
+ },
+ "asakusamochi": {
+  "lat": 35.711974,
+  "lng": 139.794709,
+  "osm": "舟和, たぬき通り, 浅草一丁目, 浅草",
+  "type": "confectionery",
+  "exits": [
+   {
+    "ref": "1",
+    "name": "浅草地下街‧浅草駅",
+    "lat": 35.710929,
+    "lng": 139.797059,
+    "m": 243
+   },
+   {
+    "ref": "B",
+    "name": "つくばエクスプレス 浅草",
+    "lat": 35.712736,
+    "lng": 139.792101,
+    "m": 252
+   }
+  ]
+ },
+ "matcha_ginza": {
+  "lat": 35.669571,
+  "lng": 139.764069,
+  "approx": false,
+  "exits": [
+   {
+    "ref": "A3",
+    "name": "銀座駅",
+    "lat": 35.670921,
+    "lng": 139.764849,
+    "m": 166
+   },
+   {
+    "ref": "A2",
+    "name": "銀座駅",
+    "lat": 35.671028,
+    "lng": 139.7647,
+    "m": 172
+   }
+  ]
+ },
+ "neighbor": {
+  "lat": 34.68344,
+  "lng": 135.49368,
+  "approx": true
+ },
+ "dotonbori": {
+  "lat": 34.66879,
+  "lng": 135.501151,
+  "osm": "南警察署戎橋交番, 道頓堀, 道頓堀一丁目, 中央区",
+  "type": "police",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Osaka_Dotonbori_Ebisu_Bridge.jpg/960px-Osaka_Dotonbori_Ebisu_Bridge.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "exits": [
+   {
+    "ref": "14",
+    "name": "",
+    "lat": 34.667915,
+    "lng": 135.500521,
+    "m": 113
+   },
+   {
+    "ref": "25",
+    "name": "",
+    "lat": 34.667924,
+    "lng": 135.500146,
+    "m": 133
+   }
+  ]
+ },
+ "ohsho": {
+  "lat": 34.668841,
+  "lng": 135.501998,
+  "osm": "大阪王将, とんぼりリバーウォーク, 道頓堀一丁目, 中央区",
+  "type": "restaurant",
+  "exits": [
+   {
+    "ref": "14",
+    "name": "",
+    "lat": 34.667915,
+    "lng": 135.500521,
+    "m": 169
+   },
+   {
+    "ref": "B16",
+    "name": "",
+    "lat": 34.667289,
+    "lng": 135.50217,
+    "m": 173
+   }
+  ]
+ },
+ "daruma": {
+  "lat": 34.668848,
+  "lng": 135.503075,
+  "osm": "新世界串カツだるま, 1-6-4, 道頓堀, 道頓堀一丁目",
+  "type": "restaurant",
+  "exits": [
+   {
+    "ref": "B20",
+    "name": "",
+    "lat": 34.667273,
+    "lng": 135.50301,
+    "m": 175
+   },
+   {
+    "ref": "B22",
+    "name": "",
+    "lat": 34.667267,
+    "lng": 135.50337,
+    "m": 178
+   }
+  ]
+ },
+ "wanaka": {
+  "lat": 34.66521,
+  "lng": 135.503401,
+  "osm": "たこ焼道楽わなか, ミナミ千日前商店街, 難波千日前, 中央区",
+  "type": "fast_food",
+  "exits": [
+   {
+    "ref": "E5",
+    "name": "",
+    "lat": 34.665111,
+    "lng": 135.50185,
+    "m": 142
+   },
+   {
+    "ref": "E6",
+    "name": "",
+    "lat": 34.664662,
+    "lng": 135.501972,
+    "m": 144
+   }
+  ]
+ },
+ "mizuno": {
+  "lat": 34.668372,
+  "lng": 135.50322,
+  "osm": "美津の, 1-4-15, 道頓堀, 道頓堀一丁目",
+  "type": "restaurant",
+  "exits": [
+   {
+    "ref": "B22",
+    "name": "",
+    "lat": 34.667267,
+    "lng": 135.50337,
+    "m": 123
+   },
+   {
+    "ref": "B20",
+    "name": "",
+    "lat": 34.667273,
+    "lng": 135.50301,
+    "m": 123
+   }
+  ]
+ },
+ "horai": {
+  "lat": 34.666474,
+  "lng": 135.501259,
+  "approx": false,
+  "exits": [
+   {
+    "ref": "B11",
+    "name": "なんばウォーク",
+    "lat": 34.66671,
+    "lng": 135.500871,
+    "m": 44
+   },
+   {
+    "ref": "B13",
+    "name": "",
+    "lat": 34.666935,
+    "lng": 135.501266,
+    "m": 51
+   }
+  ]
+ },
+ "rikuro": {
+  "lat": 34.666142,
+  "lng": 135.501505,
+  "approx": false,
+  "exits": [
+   {
+    "ref": "B11",
+    "name": "なんばウォーク",
+    "lat": 34.66671,
+    "lng": 135.500871,
+    "m": 85
+   },
+   {
+    "ref": "B15",
+    "name": "",
+    "lat": 34.666929,
+    "lng": 135.501486,
+    "m": 87
+   }
+  ]
+ },
+ "shinsaibashi": {
+  "lat": 34.670674,
+  "lng": 135.501326,
+  "osm": "心斎橋筋商店街, 心斎橋筋二丁目, 中央区, 大阪市",
+  "type": "pedestrian",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Shinsaibashi_Osaka_Japan01-r.jpg/960px-Shinsaibashi_Osaka_Japan01-r.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "exits": [
+   {
+    "ref": "6",
+    "name": "6",
+    "lat": 34.673483,
+    "lng": 135.501242,
+    "m": 312
+   },
+   {
+    "ref": "14",
+    "name": "",
+    "lat": 34.667915,
+    "lng": 135.500521,
+    "m": 315
+   }
+  ]
+ },
+ "amemura": {
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Amerikamura.jpg/960px-Amerikamura.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "lat": 34.672076,
+  "lng": 135.497959,
+  "approx": false,
+  "exits": [
+   {
+    "ref": "5",
+    "name": "",
+    "lat": 34.672931,
+    "lng": 135.496796,
+    "m": 142
+   },
+   {
+    "ref": "6",
+    "name": "",
+    "lat": 34.673324,
+    "lng": 135.496559,
+    "m": 188
+   }
+  ]
+ },
+ "kindal_o": {
+  "lat": 34.6725,
+  "lng": 135.4995,
+  "approx": true
+ },
+ "komehyo_o": {
+  "lat": 34.672647,
+  "lng": 135.502223,
+  "osm": "komehyo objets d'occasions, 清水町筋, 心斎橋筋一丁目, 中央区",
+  "type": "clothes",
+  "exits": [
+   {
+    "ref": "6",
+    "name": "6",
+    "lat": 34.673483,
+    "lng": 135.501242,
+    "m": 129
+   },
+   {
+    "ref": "5",
+    "name": "5",
+    "lat": 34.673663,
+    "lng": 135.501335,
+    "m": 139
+   }
+  ]
+ },
+ "kabuki": {
+  "lat": 34.6725,
+  "lng": 135.5012,
+  "approx": true
+ },
+ "matsusaka": {
+  "lat": 34.668185,
+  "lng": 135.50267,
+  "osm": "法善寺横丁, 道頓堀一丁目, 中央区, 大阪市",
+  "type": "pedestrian",
+  "exits": [
+   {
+    "ref": "B18",
+    "name": "",
+    "lat": 34.667283,
+    "lng": 135.502428,
+    "m": 103
+   },
+   {
+    "ref": "B20",
+    "name": "",
+    "lat": 34.667273,
+    "lng": 135.50301,
+    "m": 106
+   }
+  ]
+ },
+ "usj": {
+  "lat": 34.665639,
+  "lng": 135.432453,
+  "osm": "ユニバーサル・スタジオ・ジャパン, 此花区, 大阪市, 大阪府",
+  "type": "commercial",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Universal_Studios_in_Japan.jpg/960px-Universal_Studios_in_Japan.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "exits": []
+ },
+ "castle": {
+  "lat": 34.687183,
+  "lng": 135.525396,
+  "osm": "大阪城, 新鴫野橋, 大阪城, 中央区",
+  "type": "castle",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Osaka_Castle_03bs3200.jpg/960px-Osaka_Castle_03bs3200.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "exits": []
+ },
+ "fushimi": {
+  "lat": 34.967519,
+  "lng": 135.77971,
+  "osm": "伏見稲荷大社, 伏見区, 京都市, 京都府",
+  "type": "religious",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Torii_path_with_lantern_at_Fushimi_Inari_Taisha_Shrine%2C_Kyoto%2C_Japan.jpg/960px-Torii_path_with_lantern_at_Fushimi_Inari_Taisha_Shrine%2C_Kyoto%2C_Japan.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "exits": []
+ },
+ "kiyomizu": {
+  "lat": 34.994303,
+  "lng": 135.784439,
+  "osm": "清水寺, 茶わん坂, 清水一丁目, 辰巳町",
+  "type": "place_of_worship",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Kiyomizu.jpg/960px-Kiyomizu.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "exits": []
+ },
+ "sannen": {
+  "lat": 34.997529,
+  "lng": 135.781062,
+  "osm": "産寧坂, 清水三丁目, 辰巳町, 東山区",
+  "type": "pedestrian",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Sannenzaka_street%2C_Kyoto_%283811257874%29.jpg/960px-Sannenzaka_street%2C_Kyoto_%283811257874%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "exits": []
+ },
+ "gion": {
+  "lat": 35.008015,
+  "lng": 135.775464,
+  "osm": "花見小路通, 三吉町, 辰巳町, 東山区",
+  "type": "tertiary",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/150124_Gion_Kyoto_Japan01s3.jpg/960px-150124_Gion_Kyoto_Japan01s3.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "exits": [
+   {
+    "ref": "",
+    "name": "1",
+    "lat": 35.009383,
+    "lng": 135.774353,
+    "m": 182
+   },
+   {
+    "ref": "",
+    "name": "2",
+    "lat": 35.009087,
+    "lng": 135.773379,
+    "m": 224
+   }
+  ]
+ },
+ "tsujiri": {
+  "lat": 35.003668,
+  "lng": 135.774474,
+  "osm": "祇園辻利, 四条通, 祇園町南側, 辰巳町",
+  "type": "tea",
+  "exits": [
+   {
+    "ref": "7",
+    "name": "",
+    "lat": 35.003935,
+    "lng": 135.772407,
+    "m": 190
+   },
+   {
+    "ref": "6",
+    "name": "",
+    "lat": 35.00372,
+    "lng": 135.772354,
+    "m": 193
+   }
+  ]
+ },
+ "yudofu": {
+  "lat": 34.9961,
+  "lng": 135.7808,
+  "approx": true
+ },
+ "arashiyama": {
+  "lat": 35.016224,
+  "lng": 135.672941,
+  "osm": "天龍寺, 竹林の道, 嵯峨野々宮町, 右京区",
+  "type": "place_of_worship",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Arashiyama%2C_Part_II_-_Arashiyama7534.jpg/960px-Arashiyama%2C_Part_II_-_Arashiyama7534.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "exits": []
+ },
+ "kinkaku": {
+  "lat": 35.039529,
+  "lng": 135.729537,
+  "osm": "金閣寺, 金閣寺町, 馬喰町, 北区",
+  "type": "place_of_worship",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Golden_Pavilion_Kinkaku-ji_water_mirror_2024.jpg/960px-Golden_Pavilion_Kinkaku-ji_water_mirror_2024.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "exits": []
+ },
+ "narapark": {
+  "lat": 34.682901,
+  "lng": 135.854598,
+  "osm": "奈良公園, 奈良市, 奈良県, 日本",
+  "type": "park",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Nara_Park_-_panoramio_%282%29.jpg/960px-Nara_Park_-_panoramio_%282%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "exits": []
+ },
+ "todaiji": {
+  "lat": 34.683491,
+  "lng": 135.840704,
+  "osm": "東大寺大仏殿, 東大寺参道, 水門町, 春日野町",
+  "type": "bus_stop",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/T%C5%8Ddai-ji_Kon-d%C5%8D.jpg/960px-T%C5%8Ddai-ji_Kon-d%C5%8D.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "exits": []
+ },
+ "kasuga": {
+  "lat": 34.680506,
+  "lng": 135.846075,
+  "osm": "春日大社, 春日野町, 奈良市, 奈良県",
+  "type": "place_of_worship",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Kasuga-taisha11bs3200.jpg/960px-Kasuga-taisha11bs3200.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "exits": []
+ },
+ "nakatanido": {
+  "lat": 34.681925,
+  "lng": 135.828857,
+  "osm": "中谷堂, 29, 三条通り, 橋本町",
+  "type": "confectionery",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Mochi_002.jpg/960px-Mochi_002.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "exits": [
+   {
+    "ref": "2",
+    "name": "",
+    "lat": 34.684148,
+    "lng": 135.828664,
+    "m": 247
+   },
+   {
+    "ref": "6",
+    "name": "",
+    "lat": 34.683963,
+    "lng": 135.827017,
+    "m": 281
+   }
+  ]
+ },
+ "kobe": {
+  "lat": 34.692911,
+  "lng": 135.191898,
+  "osm": "ステーキランド神戸館, 生田北９１号線, 北長狭通一丁目, 中央区",
+  "type": "restaurant",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/4_Kobe_Beef%2C_Kobe_Japan.jpg/960px-4_Kobe_Beef%2C_Kobe_Japan.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "exits": [
+   {
+    "ref": "",
+    "name": "三宮",
+    "lat": 34.693192,
+    "lng": 135.191341,
+    "m": 60
+   },
+   {
+    "ref": "",
+    "name": "三宮",
+    "lat": 34.693944,
+    "lng": 135.193685,
+    "m": 199
+   }
+  ]
+ },
+ "cosme": {
+  "lat": 35.670164,
+  "lng": 139.703133,
+  "osm": "@ Cosme Tokyo, 表参道, 神宮前一丁目, 神宮前",
+  "type": "cosmetics"
+ },
+ "loft": {
+  "lat": 35.660925,
+  "lng": 139.699575,
+  "osm": "ロフト, 1, 宇田川町, 渋谷区",
+  "type": "variety_store"
+ },
+ "gu": {
+  "lat": 35.6612,
+  "lng": 139.6987,
+  "osm": "渋谷, 玉川通り, 渋谷二丁目, 渋谷",
+  "type": "train_station",
+  "approx": true,
+  "exits": []
+ },
+ "matsukiyo": {
+  "lat": 35.708094,
+  "lng": 139.773382,
+  "osm": "マツモトキヨシ, Interchanging footway, 上野四丁目, 上野",
+  "type": "pharmacy"
+ },
+ "sylv_sola": {
+  "lat": 35.710174,
+  "lng": 139.810834,
+  "exits": [
+   {
+    "ref": "2",
+    "name": "",
+    "lat": 35.710449,
+    "lng": 139.809625,
+    "m": 108
+   },
+   {
+    "ref": "1",
+    "name": "",
+    "lat": 35.710267,
+    "lng": 139.808636,
+    "m": 191
+   }
+  ]
+ },
+ "sylv_ike": {
+  "lat": 35.728968,
+  "lng": 139.719666,
+  "exits": [
+   {
+    "ref": "6;7",
+    "name": "出口7",
+    "lat": 35.726731,
+    "lng": 139.718517,
+    "m": 253
+   },
+   {
+    "ref": "2",
+    "name": "出口2",
+    "lat": 35.726761,
+    "lng": 139.717973,
+    "m": 272
+   }
+  ]
+ },
+ "sylv_parco": {
+  "lat": 35.662047,
+  "lng": 139.698869,
+  "exits": [
+   {
+    "ref": "",
+    "name": "渋谷駅",
+    "lat": 35.659939,
+    "lng": 139.699738,
+    "m": 238
+   },
+   {
+    "ref": "A3",
+    "name": "渋谷駅3",
+    "lat": 35.659718,
+    "lng": 139.699593,
+    "m": 257
+   }
+  ]
+ },
+ "byodoin": {
+  "lat": 34.889298,
+  "lng": 135.807623,
+  "osm": "鳳凰堂, あじろぎの道, 宇治, 宇治市",
+  "type": "yes",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Phoenix_Hall%2C_Byodo-in%2C_November_2016_-01.jpg/960px-Phoenix_Hall%2C_Byodo-in%2C_November_2016_-01.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+ },
+ "matcha_uji": {
+  "lat": 34.889313,
+  "lng": 135.801516,
+  "osm": "中村藤吉本店, 宇治淀線旧道, 宇治, 宇治市",
+  "type": "board"
+ },
+ "hk_yumoto": {
+  "lat": 35.233195,
+  "lng": 139.103465,
+  "osm": "箱根湯本駅, 国道1号, 塔之澤, 箱根町",
+  "type": "train_station",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Hakone-Yumoto_Station_20180102.jpg/960px-Hakone-Yumoto_Station_20180102.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+ },
+ "hk_owakudani": {
+  "lat": 35.244418,
+  "lng": 139.019576,
+  "osm": "大涌谷駅, ちきゅうの谷, 箱根町, 足柄下郡",
+  "type": "station",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Owakudani_-_Hakone_%2827369344357%29.jpg/960px-Owakudani_-_Hakone_%2827369344357%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+ },
+ "hk_togendai": {
+  "lat": 35.237817,
+  "lng": 138.994976,
+  "osm": "桃源台駅, 湯河原箱根仙石原線, 箱根町, 足柄下郡",
+  "type": "bus_stop",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/260505_Moto-Hakone_Hakone_Japan01s3.jpg/960px-260505_Moto-Hakone_Hakone_Japan01s3.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+ },
+ "hk_jinja": {
+  "lat": 35.203973,
+  "lng": 139.025583,
+  "osm": "箱根神社, 神社通り, 箱根町, 足柄下郡",
+  "type": "place_of_worship",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Hakonejinja_-01.jpg/960px-Hakonejinja_-01.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+ },
+ "shinsekai": {
+  "lat": 34.652539,
+  "lng": 135.50631,
+  "osm": "通天閣, 6, 新世界市場, 恵美須東一丁目",
+  "type": "viewpoint",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Shinsekai_and_Tsutenkaku_at_night_2019-04-12.jpg/960px-Shinsekai_and_Tsutenkaku_at_night_2019-04-12.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+ },
+ "katsuoji": {
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Katsuo-ji2336.jpg/960px-Katsuo-ji2336.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "lat": 34.865162,
+  "lng": 135.492096,
+  "approx": true
+ },
+ "yasaka_namba": {
+  "lat": 34.661482,
+  "lng": 135.496733,
+  "osm": "難波八坂神社, 大国町筋, 元町二丁目, 浪速区",
+  "type": "place_of_worship"
+ },
+ "namba_kt": {
+  "lat": 34.667181,
+  "lng": 135.497776,
+  "osm": "大阪難波, 千日前通, 湊町一丁目, 浪速区",
+  "type": "station"
+ },
+ "nara_kt": {
+  "lat": 34.683727,
+  "lng": 135.828827,
+  "approx": true
+ },
+ "ruru": {
+  "lat": 34.999287,
+  "lng": 135.777069,
+  "approx": true
+ },
+ "midori": {
+  "lat": 35.658258,
+  "lng": 139.69864,
+  "osm": "渋谷マークシティ, 4F, Shibuya Mark City West, 道玄坂一丁目",
+  "type": "bus_station"
+ },
+ "zanmai": {
+  "lat": 35.665955,
+  "lng": 139.770615,
+  "osm": "築地四丁目, 築地, 中央区, 東京都",
+  "type": "administrative",
+  "approx": true
+ },
+ "hanamaru": {
+  "lat": 35.672165,
+  "lng": 139.76244,
+  "osm": "東急プラザ銀座, 1, 銀座五丁目, 銀座",
+  "type": "mall"
+ },
+ "tsunahachi": {
+  "lat": 35.690819,
+  "lng": 139.703369,
+  "approx": true
+ },
+ "maisen": {
+  "lat": 35.667873,
+  "lng": 139.711426,
+  "approx": true
+ },
+ "harukoma": {
+  "lat": 34.706717,
+  "lng": 135.511388,
+  "osm": "春駒, 天神橋筋商店街, 天神橋五丁目, 北区",
+  "type": "restaurant"
+ },
+ "kanidoraku": {
+  "lat": 34.668863,
+  "lng": 135.501502,
+  "osm": "かに道楽, とんぼりリバーウォーク, 道頓堀一丁目, 中央区",
+  "type": "restaurant"
+ },
+ "ajinoya": {
+  "lat": 34.668081,
+  "lng": 135.501029,
+  "osm": "味乃家, 法善寺こいさん通り, 道頓堀一丁目, 中央区",
+  "type": "restaurant"
+ },
+ "izuju": {
+  "lat": 35.00415,
+  "lng": 135.777176,
+  "approx": true
+ },
+ "musashi": {
+  "lat": 35.009235,
+  "lng": 135.768784,
+  "approx": true
+ },
+ "kaneyo": {
+  "lat": 35.007591,
+  "lng": 135.76796,
+  "approx": true
+ },
+ "nishiki": {
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Nishiki_Ichiba_by_matsuyuki.jpg/960px-Nishiki_Ichiba_by_matsuyuki.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "lat": 35.005009,
+  "lng": 135.764557,
+  "approx": true
+ },
+ "hiraso": {
+  "lat": 34.680099,
+  "lng": 135.830322,
+  "osm": "今御門町, 川之上突抜町, 奈良市, 奈良県",
+  "type": "neighbourhood",
+  "approx": true
+ },
+ "shizuka": {
+  "lat": 34.684834,
+  "lng": 135.836563,
+  "osm": "登大路町, 奈良市, 奈良県, 630-8213",
+  "type": "neighbourhood",
+  "approx": true
+ },
+ "hatsuhana": {
+  "lat": 35.231049,
+  "lng": 139.102493,
+  "approx": true
+ }
+}

@@ -63,7 +63,7 @@ const ext = (url, html, cls = '') => `<a class="btn ${cls}" href="${esc(url)}" t
 const photo = (p, cls = '') => `<div class="ph-img ${cls}" style="--c:${CATS[p.cat][2]}"><span lang="ja" aria-hidden="true">${CATS[p.cat][3]}</span>${p.img ? `<img src="${esc(p.img)}" alt="" loading="lazy" onerror="this.remove()">` : ''}</div>`;
 const card = (p, kicker = '') => `<button class="stop" data-id="${p.id}">${photo(p)}<div>${kicker ? `<small>${esc(kicker)}</small>` : ''}<h3>${esc(p.name)}</h3><p>${ic('train-simple')} ${esc(p.station)}${p.exits?.[0]?.ref ? ` · saída ${esc(p.exits[0].ref)}` : ''}</p></div></button>`;
 const poster = p => `<button class="pcard" data-id="${p.id}">${photo(p)}<div><h3>${esc(p.name)}</h3><p class="mut small">${esc(p.city)}</p></div></button>`;
-const head = (title, sub, extra = '', back = true) => `<header class="head"><div class="row1">${back ? `<button class="back" data-back aria-label="Voltar">${ic('caret-left')}</button>` : ''}<h1>${title}</h1></div>${sub ? `<p>${sub}</p>` : ''}${extra}</header>`;
+const head = (title, sub, extra = '', back = true) => `<header class="head"><div class="row1"><img class="hlogo" src="logo-white.png" alt="eSeleção">${back ? `<button class="back" data-back aria-label="Voltar">${ic('caret-left')}</button>` : ''}<h1>${title}</h1></div>${sub ? `<p>${sub}</p>` : ''}${extra}</header>`;
 const groupsChips = gs => `<div class="chips">${gs.map(g => `<button data-jump="g-${g.k}">${ic(g.i)} ${g.t}</button>`).join('')}</div>`;
 
 /* ---------- datas ---------- */
@@ -77,7 +77,7 @@ const PAGES = {
     const slides = ['fushimi', 'sensoji', 'tokyotower', 'dotonbori', 'kiyomizu', 'shibuyax'].map(i => P[i]?.img).filter(Boolean);
     const tiles = [['evento', 'trophy', 'Evento', 'Local e caminho a pé', '戦', '#c13526'], ['mapa', 'map-trifold', 'Mapa', `${DATA.places.length} lugares`, '地', '#2f7d52'], ['metro', 'train-simple', 'Metrô', 'Tóquio e Osaka', '駅', '#1d7fb8'], ['restaurantes', 'bowl-steam', 'Restaurantes', 'Por estilo', '食', '#c26a12'], ['compras', 'shopping-bag', 'Compras', 'Eletrônicos, anime, games, carros', '買', '#1f7391'], ['viagem', 'ticket', 'Viagem', 'Voos, hotel e traslados', '旅', '#5468b0'], ['tradutor', 'translate', 'Tradutor', 'Placas e textos', '訳', '#71459c'], ['frases', 'chats-circle', 'Frases', 'Fale japonês', '話', '#b0453c'], ['moeda', 'currency-jpy', 'Conversor', 'Iene → Real', '円', '#a9771b'], ['clima', 'cloud-sun', 'Tempo', 'Previsão da semana', '天', '#1d7fb8']];
     const nextLeg = (ME.flights || [])[0];
-    return `<div class="hero">${slides.map((s, i) => `<div class="bg ${i ? '' : 'on'}" style="background-image:url('${esc(s)}')"></div>`).join('')}
+    return `<div class="hero"><img class="hlogo" src="logo-white.png" alt="eSeleção">${slides.map((s, i) => `<div class="bg ${i ? '' : 'on'}" style="background-image:url('${esc(s)}')"></div>`).join('')}
         <p class="kana" lang="ja">日本の旅</p><h1>Tóquio<br>2027</h1><p class="hero-sub">FIFAe Finals 2026 · eSeleção</p>
         <div class="count">${left ? `<div><b>${Math.floor(left / 864e5)}</b><small>dias</small></div><div><b>${Math.floor(left / 36e5) % 24}</b><small>horas</small></div><div><b>${Math.floor(left / 6e4) % 60}</b><small>min</small></div>` : '<div style="padding:12px 18px"><b>Boa sorte!</b></div>'}</div></div>
       <div class="pad lift"><div class="card"><h3>Olá, ${esc(ME.name.split(' ')[0])}</h3>

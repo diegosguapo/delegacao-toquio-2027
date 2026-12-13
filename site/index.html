@@ -21,8 +21,8 @@
 </head>
 <body>
 <section id="lock">
+  <img class="lock-logo" src="logo-white.png" alt="eSeleção">
   <form id="lockForm">
-    <img class="logo" src="logo.png" alt="eSeleção" onerror="this.outerHTML='<p class=&quot;wordmark&quot;>eSeleção</p>'">
     <p class="kana" lang="ja">東京 2027</p>
     <h1>Tóquio 2027</h1>
     <p>Viagem da delegação · FIFAe Finals 2026</p>
@@ -31,13 +31,14 @@
     <button>Entrar</button>
     <p id="err" role="alert"></p>
   </form>
+  <p class="credit">Foto: Mount Fuji · Wikimedia Commons (CC BY-SA 3.0)</p>
 </section>
 
 <div id="app" hidden>
   <main id="page" tabindex="-1"></main>
   <div id="mapwrap" hidden>
     <div id="map"></div>
-    <div class="maptop"><div id="cats" class="chips"></div></div>
+    <div class="maptop"><img class="mlogo" src="logo-white.png" alt="eSeleção"><div id="cats" class="chips"></div></div>
     <button id="locate" class="round" aria-label="Minha localização"><i class="ph ph-crosshair"></i></button>
     <div id="rail"></div>
   </div>

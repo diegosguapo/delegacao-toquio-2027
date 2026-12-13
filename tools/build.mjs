@@ -31,7 +31,7 @@ for (const n of ['tokyo', 'osaka']) fs.writeFileSync(new URL(`../site/metro-${n}
 
 // acesso: uma entrada por código; a senha abre a sua entrada (PBKDF2 uma vez, depois testa cada entrada)
 const salt = crypto.randomBytes(16), iter = 600000;
-const everyone = people.map(p => ({ name: p.name, stay: p.stay, flights: p.flights, pendente: p.pendente || null }));
+const everyone = people.map(p => ({ id: p.id, name: p.name, stay: p.stay, flights: p.flights, pendente: p.pendente || null }));
 const entries = people.map(p => {
   const key = crypto.pbkdf2Sync(p.code, salt, iter, 32, 'sha256');
   const payload = { k: K.toString('base64'), id: p.id, name: p.name, role: p.role, stay: p.stay, flights: p.flights, pendente: p.pendente || null, all: p.role === 'staff-all' ? everyone : undefined };

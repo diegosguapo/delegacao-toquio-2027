@@ -11,7 +11,7 @@ const CATS = {
 };
 
 let DATA, P, KEY, ME, map, layer, meMarker, metroMap, heroTimer;
-let tripTab = 'voos', phraseCat = 'basico', cat = 'all', metroCity = 'tokyo';
+let tripTab = 'voos', tripWho = null, phraseCat = 'basico', cat = 'all', metroCity = 'tokyo';
 let rate = JSON.parse(store.get('rate') || 'null'), weather = null;
 
 /* ---------- acesso: cada código abre a própria entrada ---------- */
@@ -125,14 +125,19 @@ const PAGES = {
 
   viagem() {
     const tabs = [['voos', 'Voos'], ['hoteis', 'Hotel'], ['transfers', 'Traslados'], ['docs', 'Documentos']];
-    const seg = (s, label) => `<article class="pass"><div class="top"><b>${esc(s.no)}</b><span>${esc(label)}</span></div>
+    const seg = (s, label, mine) => `<article class="pass${mine ? ' mine' : ''}"><div class="top"><b>${esc(s.no)}</b><span>${esc(label)}</span></div>
       <div class="route"><div><strong>${esc(s.from)}</strong><b>${s.dep}</b><small>${s.dd} · ${esc(s.fc)}</small></div>
       <div class="mid">${ic('airplane-in-flight', 1)}</div>
       <div><strong>${esc(s.to)}</strong><b>${s.arr}</b><small>${s.ad} · ${esc(s.tc)}</small></div></div>
       <div class="stub"><span>Companhia<b>${esc(s.op)}</b></span></div>${s.conferir ? '<p class="note">Confiram este horário no bilhete.</p>' : ''}</article>`;
     let body = '';
     if (tripTab === 'voos') {
-      if (ME.all) body = ME.all.map(x => `<div class="sec"><h2>${esc(x.name)}</h2></div>${x.flights.length ? x.flights.map(s => seg(s, 'Voo')).join('') : `<p class="note">${esc(x.pendente || 'Sem passagem cadastrada.')}</p>`}`).join('');
+      if (ME.all) {
+        const who = tripWho || ME.id, x = ME.all.find(a => a.id === who) || ME.all[0], mine = x.id === ME.id;
+        body = `<div class="who">${ME.all.map(a => `<button data-who="${esc(a.id)}" class="${a.id === x.id ? 'on' : ''}${a.id === ME.id ? ' mine' : ''}">${esc(a.name)}${a.id === ME.id ? ' (você)' : ''}</button>`).join('')}</div>`
+          + `<div class="sec"><h2>${esc(x.name)}${mine ? ' · sua passagem' : ''}</h2></div>`
+          + (x.flights.length ? x.flights.map(s => seg(s, mine ? 'Sua passagem' : 'Voo', mine)).join('') : `<p class="note">${esc(x.pendente || 'Sem passagem cadastrada.')}</p>`);
+      }
       else body = ME.flights.length ? ME.flights.map(s => seg(s, 'Seu voo')).join('') : `<p class="note">${esc(ME.pendente || 'Sem passagem cadastrada.')}</p>`;
       body += `<p class="note">Bagagem conforme o bilhete. Confiram terminal e portão no app da companhia no dia.</p>`;
     }
@@ -411,6 +416,7 @@ document.addEventListener('click', e => {
   else if (d.wx !== undefined) { wxCity = +d.wx; render(); }
   else if (d.metro) { metroCity = d.metro; render(true); }
   else if (d.trip) { tripTab = d.trip; render(); }
+  else if (d.who) { tripWho = d.who; render(); }
   else if (d.ph) { phraseCat = d.ph; render(); }
   else if (d.c) { cat = d.c; renderMap(); }
   else if (d.say) say(d.say);

@@ -202,3 +202,6 @@ dialog::backdrop{background:rgba(8,10,20,.6);backdrop-filter:blur(3px)}
 .logo{display:block;width:180px;max-width:70%;margin:0 auto 14px}
 .wordmark{font-size:34px;font-weight:800;color:#f2c230;text-align:center;margin:0 0 14px}
 .hero-sub{font-size:14px;letter-spacing:.06em;opacity:.9;margin:6px 0 14px}
+
+/* Logo em cartão branco; cores da família */
+.logo{background:#fff;border-radius:28px;padding:14px 16px;width:150px;max-width:55%;box-shadow:0 10px 40px rgba(0,0,0,.45)}

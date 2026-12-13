@@ -430,4 +430,4 @@ document.addEventListener('input', e => {
 document.addEventListener('change', e => {
   if (e.target.id === 'shot' && e.target.files[0]) { const i = $('#shotImg'); i.src = URL.createObjectURL(e.target.files[0]); i.hidden = false; }
 });
-if ('serviceWorker' in navigator && location.protocol === 'https:') navigator.serviceWorker.register('sw.js');
+if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === '127.0.0.1' || location.hostname === 'localhost')) navigator.serviceWorker.register('sw.js').catch(() => {});

@@ -25,6 +25,7 @@ export const SHOP = [
 export const HOTEL = {
  id:'h_ariake', name:'DoubleTree by Hilton Tokyo Ariake', jp:'ダブルツリーbyヒルトン東京有明',
  addr:'3-7-3 Ariake, Koto-ku, Tokyo 135-0063', tel:'+81364260390',
+ meals:'Café da manhã, almoço e janta: todas as refeições são no hotel.',
  notes:['Estações perto: Ariake (Yurikamome) e Kokusai-Tenjijo (Rinkai).','Check-in a partir das 15h; check-out ao meio-dia.','Guardem o cartão do quarto e o endereço em japonês para o táxi.'],
 };
 

@@ -87,8 +87,10 @@ const PAGES = {
         <a class="weather" id="weather" href="#/clima" aria-label="Ver previsão da semana">${weatherHtml()}</a>
         <div class="sec"><h2>Explorar</h2></div>
         <div class="tiles">${tiles.map(t => `<a class="tile" href="#/${t[0]}" data-k="${t[4]}" style="--c:${t[5]}"><span class="ic">${ic(t[1], 1)}</span><span><b>${t[2]}</b><small>${t[3]}</small></span></a>`).join('')}</div>
-        <div class="sec"><h2>Moti e matcha</h2><a href="#/restaurantes">Ver tudo</a></div>
-        <div class="scroll">${['nakatanido', 'suzukien', 'tsujiri', 'matcha_ginza', 'asakusamochi'].map(i => P[i] && poster(P[i])).filter(Boolean).join('')}</div>
+        <div class="sec"><h2>Games, animes e carros</h2><a href="#/compras">Ver tudo</a></div>
+        <div class="scroll">${['gundam', 'parco', 'akiba', 'nakano', 'superpotato', 'yodobashi'].map(i => P[i] && poster(P[i])).filter(Boolean).join('')}</div>
+        <div class="sec"><h2>Experiências</h2><a href="#/lugares">Ver tudo</a></div>
+        <div class="scroll">${['teamlab', 'skytree', 'ginza', 'yanaka'].map(i => P[i] && poster(P[i])).filter(Boolean).join('')}</div>
         <div class="sec"><h2>Imperdíveis</h2><a href="#/mapa">Todos</a></div>
         <div class="scroll">${['sensoji', 'shibuyax', 'skytree', 'teamlab'].map(i => P[i] && poster(P[i])).filter(Boolean).join('')}</div>
       </div>`;

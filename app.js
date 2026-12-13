@@ -63,7 +63,7 @@ const ext = (url, html, cls = '') => `<a class="btn ${cls}" href="${esc(url)}" t
 const photo = (p, cls = '') => `<div class="ph-img ${cls}" style="--c:${CATS[p.cat][2]}"><span lang="ja" aria-hidden="true">${CATS[p.cat][3]}</span>${p.img ? `<img src="${esc(p.img)}" alt="" loading="lazy" onerror="this.remove()">` : ''}</div>`;
 const card = (p, kicker = '') => `<button class="stop" data-id="${p.id}">${photo(p)}<div>${kicker ? `<small>${esc(kicker)}</small>` : ''}<h3>${esc(p.name)}</h3><p>${ic('train-simple')} ${esc(p.station)}${p.exits?.[0]?.ref ? ` · saída ${esc(p.exits[0].ref)}` : ''}</p></div></button>`;
 const poster = p => `<button class="pcard" data-id="${p.id}">${photo(p)}<div><h3>${esc(p.name)}</h3><p class="mut small">${esc(p.city)}</p></div></button>`;
-const head = (title, sub, extra = '', back = true) => `<header class="head"><div class="row1"><img class="hlogo" src="logo-white.png" alt="eSeleção">${back ? `<button class="back" data-back aria-label="Voltar">${ic('caret-left')}</button>` : ''}<h1>${title}</h1></div>${sub ? `<p>${sub}</p>` : ''}${extra}</header>`;
+const head = (title, sub, extra = '', back = true) => `<header class="head"><div class="row1">${back ? `<button class="back" data-back aria-label="Voltar">${ic('caret-left')}</button>` : ''}<h1>${title}</h1><img class="hlogo" src="logo-white.png" alt="eSeleção"></div>${sub ? `<p>${sub}</p>` : ''}${extra}</header>`;
 const groupsChips = gs => `<div class="chips">${gs.map(g => `<button data-jump="g-${g.k}">${ic(g.i)} ${g.t}</button>`).join('')}</div>`;
 
 /* ---------- datas ---------- */

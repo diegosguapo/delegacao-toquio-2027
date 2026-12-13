@@ -208,10 +208,10 @@ dialog::backdrop{background:rgba(8,10,20,.6);backdrop-filter:blur(3px)}
 
 /* Logo branco no canto superior esquerdo + foto do Fuji na entrada */
 #lock{position:relative;background:linear-gradient(180deg,rgba(8,12,24,.30),rgba(8,12,24,.55) 45%,rgba(8,12,24,.92)),url('fuji.jpg') center 42%/cover no-repeat,#10162b}
-.lock-logo{position:absolute;top:calc(var(--top) + 14px);left:18px;height:56px;width:auto}
+.lock-logo{position:absolute;top:calc(var(--top) + 14px);right:18px;height:56px;width:auto}
 #lock .credit{position:absolute;left:0;right:0;bottom:12px;text-align:center;font-size:11px;color:rgba(255,255,255,.72)}
-.hlogo{height:40px;width:auto;flex:0 0 auto;display:block}
-.hero .hlogo{position:absolute;top:calc(var(--top) + 14px);left:18px;height:46px;z-index:2}
+.hlogo{height:40px;width:auto;flex:0 0 auto;display:block;margin-left:auto}
+.hero .hlogo{position:absolute;top:calc(var(--top) + 14px);right:18px;height:46px;z-index:2}
 .maptop{display:flex;align-items:center;gap:6px}
-.mlogo{height:38px;width:auto;margin-left:12px;flex:0 0 auto;pointer-events:none;background:rgba(18,26,45,.92);border-radius:14px;padding:7px 9px;box-sizing:content-box;box-shadow:var(--shadow)}
+.mlogo{height:38px;width:auto;margin-right:12px;flex:0 0 auto;pointer-events:none;background:rgba(18,26,45,.92);border-radius:14px;padding:7px 9px;box-sizing:content-box;box-shadow:var(--shadow)}
 .maptop .chips{flex:1;min-width:0}

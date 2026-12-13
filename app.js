@@ -82,7 +82,7 @@ const PAGES = {
         <div class="count">${left ? `<div><b>${Math.floor(left / 864e5)}</b><small>dias</small></div><div><b>${Math.floor(left / 36e5) % 24}</b><small>horas</small></div><div><b>${Math.floor(left / 6e4) % 60}</b><small>min</small></div>` : '<div style="padding:12px 18px"><b>Boa sorte!</b></div>'}</div></div>
       <div class="pad lift"><div class="card"><h3>Olá, ${esc(ME.name.split(' ')[0])}</h3>
         ${nextLeg ? `<p class="small">Seu primeiro voo: <b>${esc(nextLeg.no)}</b> · ${esc(nextLeg.fc)} → ${esc(nextLeg.tc)}, ${nextLeg.dd} às ${nextLeg.dep}</p>` : `<p class="small">${esc(ME.pendente || 'Passagem em confirmação com a comissão.')}</p>`}
-        ${ME.stay ? `<p class="small">Hotel: ${ME.stay.in} a ${ME.stay.out} · ${esc(DATA.info.hotel.name)}</p>` : ''}
+        <p class="small">Refeições: café, almoço e janta são no hotel.</p>${ME.stay ? `<p class="small">Hotel: ${ME.stay.in} a ${ME.stay.out} · ${esc(DATA.info.hotel.name)}</p>` : ''}
         <div class="row"><a class="btn" href="#/viagem">${ic('ticket', 1)} Minha viagem</a><a class="btn" href="#/evento">${ic('trophy', 1)} Ir ao evento</a></div></div>
         <a class="weather" id="weather" href="#/clima" aria-label="Ver previsão da semana">${weatherHtml()}</a>
         <div class="sec"><h2>Explorar</h2></div>
@@ -140,6 +140,7 @@ const PAGES = {
       const h = DATA.info.hotel, p = hotel();
       body = `<article class="card" style="margin-top:14px"><h3>${esc(h.name)}</h3><p class="mut small">${esc(h.addr)}</p>
         ${ME.stay ? `<div class="stub" style="margin:12px -16px 0;padding:14px 16px 6px"><span>Check-in<b>${ME.stay.in}</b></span><span>Check-out<b>${ME.stay.out}</b></span></div>` : `<p class="note">Sem hospedagem cadastrada para você.</p>`}
+        <div class="sec"><h2>Alimentação</h2></div><p class="small"><b>${esc(h.meals)}</b></p>
         <ul class="steps">${h.notes.map(n => `<li>${esc(n)}</li>`).join('')}</ul>
         <div class="jpcard" lang="ja">このホテルまでお願いします<br>${esc(h.jp)}<br>${esc(h.addr)}</div><p class="mut small">Mostrem ao taxista: “Para este hotel, por favor”.</p>
         <div class="row">${ext(appleRoute(p), ic('navigation-arrow', 1) + ' Como chegar', 'main')}<a class="btn" href="tel:${h.tel}">${ic('phone', 1)} Ligar</a></div></article>`;

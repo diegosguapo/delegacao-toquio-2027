@@ -11,7 +11,7 @@ const CATS = {
 };
 
 let DATA, P, KEY, ME, map, layer, meMarker, metroMap, heroTimer;
-let compTab = 'rl', tripTab = 'voos', tripWho = null, phraseCat = 'basico', cat = 'all', metroCity = 'tokyo';
+let compTab = 'rl', compSec = 'agenda', tripTab = 'voos', tripWho = null, phraseCat = 'basico', cat = 'all', metroCity = 'tokyo';
 let rate = JSON.parse(store.get('rate') || 'null'), weather = null;
 
 /* ---------- acesso: cada código abre a própria entrada ---------- */
@@ -161,22 +161,28 @@ const PAGES = {
   },
 
   competicao() {
-    const CN = { rl: 'Rocket League', console: 'eFootball Console', mobile: 'eFootball Mobile' };
-    const keys = ME.comp || [], cur = keys.includes(compTab) ? compTab : keys[0];
-    const tabs = keys.length > 1 ? `<div class="chips" style="margin:0 -18px -12px">${keys.map(k => `<button data-cgame="${k}" class="${cur === k ? 'on' : ''}">${CN[k]}</button>`).join('')}</div>` : '';
-    const g = DATA.comp.games[cur], names = (ME.equipes?.[cur] || []);
-    const row = (a, b, c) => `<div class="crow"><b>${a}</b><span>${b}</span><small>${c}</small></div>`;
-    const body = `<p class="note" style="margin-top:14px">${esc(DATA.comp.tz)}</p>
-      <article class="card" style="margin-top:10px"><p class="mut small">${esc(g.date)} · ${esc(g.group)}</p><h3>${esc(g.name)}</h3>
-      <p class="small"><b>Brasil</b> · ${esc(g.teams.filter(t => t !== 'Brasil').join(', '))}</p>
-      <div class="sec"><h2>Jogos do Brasil</h2></div>
-      ${g.games.map(m => row(`Rodada ${m.r}`, `vs ${esc(m.opp)}`, `${m.jst} Tóquio · ${m.brt} Brasília`)).join('')}
-      <div class="sec"><h2>Mata-mata (se avançar)</h2></div>
-      ${g.knockout.map(m => row(esc(m.what), m.d, `${m.jst} Tóquio · ${m.brt} Brasília`)).join('')}
-      <div class="sec"><h2>Formato</h2></div><ul class="steps">${g.format.map(f => `<li>${esc(f)}</li>`).join('')}</ul>
-      <div class="sec"><h2>Jogadores</h2></div><p class="small">${names.length ? names.map(esc).join(' · ') : 'Sem jogadores cadastrados.'}</p>
-      <div class="sec"><h2>Regras</h2></div><ul class="steps">${g.rules.map(r => `<li>${esc(r)}</li>`).join('')}</ul></article>`;
-    return `${head('Competição', 'FIFAe Finals 2026 · Brasil em Tóquio', tabs)}<div class="pad">${body}</div>`;
+    const keys = ME.comp || [], cur = keys.includes(compTab) ? compTab : keys[0], g = DATA.comp.games[cur];
+    const secs = [['agenda', 'calendar-blank', 'Agenda'], ['jogos', 'trophy', 'Brasil'], ['premios', 'medal', 'Prêmios'], ['regras', 'list-checks', 'Regras']];
+    if (g.maps) secs.push(['mapas', 'map-trifold', 'Mapas']);
+    secs.push(['elencos', 'users-three', 'Elencos']);
+    const sec = secs.some(x => x[0] === compSec) ? compSec : 'agenda';
+    const mods = keys.length > 1 ? `<div class="mods">${keys.map(k => { const x = DATA.comp.games[k]; return `<button class="mod ${cur === k ? 'on' : ''}" data-cgame="${k}" style="--m:${x.color};--mi:${x.ink}"><b>${x.name}</b><small>${x.dates}</small></button>`; }).join('')}</div>` : '';
+    const tabs = `<nav class="csecs">${secs.map(([k, i, t]) => `<button data-csec="${k}" class="${sec === k ? 'on' : ''}">${ic(i, 1)}<span>${t}</span></button>`).join('')}</nav>`;
+    const ev = e => e.length === 3 ? `<div class="ev"><b>${e[0]}</b>${ic(e[1], 1)}<span>${esc(e[2])}</span></div>` : `<div class="ev">${ic(e[1], 1)}<span>${esc(e[0])}</span></div>`;
+    let body = '';
+    if (sec === 'agenda') body = g.agenda.map(d => `<section class="day ${d.jogo ? 'jogo' : ''}"><div class="dd"><b>${d.d.slice(0, 2)}</b><small>${d.dia}</small></div><div class="evs">${d.ev.map(ev).join('')}</div></section>`).join('') + `<p class="note">Horários em Tóquio (JST).</p>`;
+    if (sec === 'jogos') {
+      const names = ME.equipes?.[cur] || [];
+      body = `<div class="pl">${names.length ? names.map(n => `<span>${esc(n)}</span>`).join('') : ''}</div>`
+        + `<div class="gms">${g.games.map(m => `<div class="gm"><span class="rd">R${m.r}</span><div><small>vs</small><b>${esc(m.opp)}</b></div><div class="tm"><b>${m.jst}</b><small>Brasília ${m.brt}</small></div></div>`).join('')}</div>`
+        + `<div class="sec"><h2>Se avançar</h2></div><div class="kos">${g.knockout.map(k => `<div class="ko"><b>${esc(k.what)}</b><span>${k.jst}</span><small>${k.d} · Brasília ${k.brt}</small></div>`).join('')}</div>`
+        + `<div class="sec"><h2>Formato</h2></div><div class="fl">${g.format.map(f => `<span>${esc(f)}</span>`).join('')}</div>`;
+    }
+    if (sec === 'premios') body = `<div class="pz">${g.prizes.items.map(([pos, lab, val, n]) => `<div class="pr ${pos === '1º' ? 'gold' : pos === '2º' ? 'silver' : ''}"><b>${pos}</b><span>${esc(lab)}</span><strong>US$ ${val.toLocaleString('pt-BR')}</strong>${pos === '1º' || pos === '2º' ? '' : '<small>cada</small>'}</div>`).join('')}</div><p class="note">${esc(g.prizes.total)}</p>`;
+    if (sec === 'regras') body = `<div class="rules">${g.rules.map(([t, s, i]) => `<div class="rule"><i class="ph ph-${i}"></i><b>${esc(t)}</b><span>${esc(s)}</span></div>`).join('')}</div>`;
+    if (sec === 'mapas') body = `<div class="sec"><h2>Grupos</h2></div><div class="maps">${g.maps.grupos.map(m => `<div class="map"><em>G</em><b>${esc(m)}</b></div>`).join('')}</div><div class="sec"><h2>Mata-mata</h2></div><div class="maps">${g.maps.mata.map((m, i) => `<div class="map"><em>${i + 1}</em><b>${esc(m)}</b></div>`).join('')}</div>`;
+    if (sec === 'elencos') body = g.elenco ? g.elenco.map(t => `<div class="card"><h3>${esc(t.name)}</h3><div class="pl">${t.players.map(p => `<span>${esc(p)}</span>`).join('')}</div></div>`).join('') : `<div class="soon">${ic('users-three', 1)}<b>Elencos chegam esta semana</b><small>Cada time com os jogadores.</small></div>`;
+    return `${head('Competição', 'FIFAe Finals 2026 · Brasil em Tóquio', mods + tabs)}<div class="pad cwrap" style="--m:${g.color};--mi:${g.ink}"><p class="note" style="margin-top:4px">${esc(g.name)} · ${esc(g.group)} · Brasil</p>${body}</div>`;
   },
 
   tradutor() {
@@ -437,7 +443,8 @@ document.addEventListener('click', e => {
   else if (d.jump) document.getElementById(d.jump).scrollIntoView({ behavior: 'smooth' });
   else if (d.wx !== undefined) { wxCity = +d.wx; render(); }
   else if (d.metro) { metroCity = d.metro; render(true); }
-  else if (d.cgame) { compTab = d.cgame; render(); }
+  else if (d.cgame) { compTab = d.cgame; render(true); }
+  else if (d.csec) { compSec = d.csec; render(true); }
   else if (d.trip) { tripTab = d.trip; render(); }
   else if (d.who) { tripWho = d.who; render(); }
   else if (d.ph) { phraseCat = d.ph; render(); }

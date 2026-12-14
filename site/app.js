@@ -164,6 +164,7 @@ const PAGES = {
     const keys = ME.comp || [], cur = keys.includes(compTab) ? compTab : keys[0], g = DATA.comp.games[cur];
     const secs = [['agenda', 'calendar-blank', 'Agenda'], ['jogos', 'trophy', 'Brasil'], ['premios', 'medal', 'Prêmios'], ['regras', 'list-checks', 'Regras']];
     if (g.maps) secs.push(['mapas', 'map-trifold', 'Mapas']);
+    secs.push(['hino', 'music-notes', 'Hino']);
     if (cur !== 'rl') secs.push(['elencos', 'users-three', 'Elencos']);
     const sec = secs.some(x => x[0] === compSec) ? compSec : 'agenda';
     const mods = keys.length > 1 ? `<div class="mods">${keys.map(k => { const x = DATA.comp.games[k]; return `<button class="mod ${cur === k ? 'on' : ''}" data-cgame="${k}" style="--m:${x.color};--mi:${x.ink}"><b>${x.name}</b><small>${x.dates}</small></button>`; }).join('')}</div>` : '';
@@ -187,6 +188,7 @@ const PAGES = {
     if (sec === 'premios') body = `<div class="pz">${g.prizes.items.map(([pos, lab, val, n]) => `<div class="pr ${pos === '1º' ? 'gold' : pos === '2º' ? 'silver' : ''}"><b>${pos}</b><span>${esc(lab)}</span><strong>US$ ${val.toLocaleString('pt-BR')}</strong>${pos === '1º' || pos === '2º' ? '' : '<small>cada</small>'}</div>`).join('')}</div><p class="note">${esc(g.prizes.total)}</p>`;
     if (sec === 'regras') body = `<div class="rules">${g.rules.map(([t, s, i]) => `<div class="rule"><i class="ph ph-${i}"></i><b>${esc(t)}</b><span>${esc(s)}</span></div>`).join('')}</div>`;
     if (sec === 'mapas') body = `<div class="sec"><h2>Grupos</h2></div><div class="maps">${g.maps.grupos.map(([n, img]) => `<div class="map" style="background-image:url('${img}')"><em>G</em><b>${esc(n)}</b></div>`).join('')}</div><div class="sec"><h2>Mata-mata · rotação</h2></div><div class="maps">${g.maps.mata.map(([n, img], i) => `<div class="map" style="background-image:url('${img}')"><em>${i + 1}</em><b>${esc(n)}</b></div>`).join('')}</div>`;
+    if (sec === 'hino') body = `<div class="hino">${DATA.comp.hino.map(st => `<div class="${st.r ? 'rf' : 'est'}">${st.l.map(esc).join('<br>')}</div>`).join('')}</div><p class="note">Letra em domínio público.</p>`;
     if (sec === 'elencos') body = g.elenco ? g.elenco.map(t => `<div class="card"><h3>${esc(t.name)}</h3><div class="pl">${t.players.map(p => `<span>${esc(p)}</span>`).join('')}</div></div>`).join('') : `<div class="soon">${ic('users-three', 1)}<b>Elencos chegam esta semana</b><small>Cada time com os jogadores.</small></div>`;
     return `${head('Competição', 'FIFAe Finals 2026 · Brasil em Tóquio', mods + tabs)}<div class="pad cwrap" style="--m:${g.color};--mi:${g.ink}"><p class="note" style="margin-top:4px">${esc(g.name)} · ${esc(g.group)} · Brasil</p>${body}</div>`;
   },

@@ -5,6 +5,7 @@
 import fs from 'node:fs'; import crypto from 'node:crypto';
 import { RAW } from '../src/places.mjs';
 import * as X from '../src/extra.mjs';
+import { COMP } from '../src/competicao.mjs';
 
 const PEOPLE = process.env.PEOPLE; if (!PEOPLE) throw new Error('defina PEOPLE=caminho/people.json (fora do repositório)');
 const people = JSON.parse(fs.readFileSync(PEOPLE, 'utf8'));
@@ -24,7 +25,7 @@ const K = crypto.randomBytes(32);                          // chave do conteúdo
 const encRaw = (key, buf) => { const iv = crypto.randomBytes(12), c = crypto.createCipheriv('aes-256-gcm', key, iv);
   return Buffer.concat([iv, c.update(buf), c.final(), c.getAuthTag()]); };  // iv(12) + cifrado + tag
 
-const shared = { places, info: { depart: '2027-01-11T00:00:00+09:00', hotel: X.HOTEL, event: X.EVENT }, food: X.FOOD, shop: X.SHOP, transfers: X.TRANSFERS, phrases: X.PHRASES };
+const shared = { places, info: { depart: '2027-01-11T00:00:00+09:00', hotel: X.HOTEL, event: X.EVENT }, food: X.FOOD, shop: X.SHOP, transfers: X.TRANSFERS, phrases: X.PHRASES, comp: COMP };
 fs.writeFileSync(new URL('../site/data.enc.json', import.meta.url), JSON.stringify({ v: 2, box: encRaw(K, Buffer.from(JSON.stringify(shared))).toString('base64') }));
 
 for (const n of ['tokyo']) fs.writeFileSync(new URL(`../site/metro-${n}.enc`, import.meta.url), encRaw(K, fs.readFileSync(new URL(`../src/metro-${n}.jpg`, import.meta.url))));
@@ -34,7 +35,9 @@ const salt = crypto.randomBytes(16), iter = 600000;
 const everyone = people.map(p => ({ id: p.id, name: p.name, stay: p.stay, flights: p.flights, pendente: p.pendente || null }));
 const entries = people.map(p => {
   const key = crypto.pbkdf2Sync(p.code, salt, iter, 32, 'sha256');
-  const payload = { k: K.toString('base64'), id: p.id, name: p.name, role: p.role, stay: p.stay, flights: p.flights, pendente: p.pendente || null, all: p.role === 'staff-all' ? everyone : undefined };
+  const staff = p.role.startsWith('staff'), keys = staff ? ['rl', 'console', 'mobile'] : p.comp;
+  const equipes = Object.fromEntries(keys.map(k => [k, people.filter(q => !q.role.startsWith('staff') && q.comp.includes(k)).map(q => q.name)]));
+  const payload = { k: K.toString('base64'), id: p.id, name: p.name, role: p.role, stay: p.stay, flights: p.flights, pendente: p.pendente || null, all: p.role === 'staff-all' ? everyone : undefined, comp: keys, equipes };
   return encRaw(key, Buffer.from(JSON.stringify(payload))).toString('base64');
 });
 // ordem embaralhada: a lista pública não revela quem é quem

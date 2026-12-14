@@ -11,7 +11,7 @@ const CATS = {
 };
 
 let DATA, P, KEY, ME, map, layer, meMarker, metroMap, heroTimer;
-let tripTab = 'voos', tripWho = null, phraseCat = 'basico', cat = 'all', metroCity = 'tokyo';
+let compTab = 'rl', tripTab = 'voos', tripWho = null, phraseCat = 'basico', cat = 'all', metroCity = 'tokyo';
 let rate = JSON.parse(store.get('rate') || 'null'), weather = null;
 
 /* ---------- acesso: cada código abre a própria entrada ---------- */
@@ -84,6 +84,7 @@ const PAGES = {
         ${nextLeg ? `<p class="small">Seu primeiro voo: <b>${esc(nextLeg.no)}</b> · ${esc(nextLeg.fc)} → ${esc(nextLeg.tc)}, ${nextLeg.dd} às ${nextLeg.dep}</p>` : `<p class="small">${esc(ME.pendente || 'Passagem em confirmação com a comissão.')}</p>`}
         <p class="small">Refeições: café, almoço e janta são no hotel.</p>${ME.stay ? `<p class="small">Hotel: ${ME.stay.in} a ${ME.stay.out} · ${esc(DATA.info.hotel.name)}</p>` : ''}
         <div class="row"><a class="btn" href="#/viagem">${ic('ticket', 1)} Minha viagem</a><a class="btn" href="#/evento">${ic('trophy', 1)} Ir ao evento</a></div></div>
+        <a class="card comp-hero" href="#/competicao"><p class="kana" lang="ja">競技</p><h3>Competição</h3>${(ME.comp || []).map(k => { const g = DATA.comp.games[k], m = g.games[0]; return `<p class="small"><b>${esc(g.name)}</b> · ${esc(g.date)}: 1º jogo vs ${esc(m.opp)} às ${m.jst} (Tóquio) · ${m.brt} (Brasília)</p>`; }).join('')}<span class="btn main">${ic('medal', 1)} Ver calendário e formato</span></a>
         <a class="weather" id="weather" href="#/clima" aria-label="Ver previsão da semana">${weatherHtml()}</a>
         <div class="sec"><h2>Explorar</h2></div>
         <div class="tiles">${tiles.map(t => `<a class="tile" href="#/${t[0]}" data-k="${t[4]}" style="--c:${t[5]}"><span class="ic">${ic(t[1], 1)}</span><span><b>${t[2]}</b><small>${t[3]}</small></span></a>`).join('')}</div>
@@ -157,6 +158,25 @@ const PAGES = {
         <div class="card"><h3>Emergência</h3><div class="row"><a class="btn main" href="tel:110">${ic('siren', 1)} Polícia 110</a><a class="btn main" href="tel:119">${ic('first-aid', 1)} Ambulância 119</a></div></div>
         <div class="card"><h3>No iPhone</h3><p class="small">No Safari: Compartilhar → “Adicionar à Tela de Início”.</p><div class="row"><button class="btn" data-logout>Sair deste aparelho</button></div></div>`;
     return `${head('Viagem', ME.name, `<div class="chips" style="margin:0 -18px -12px">${tabs.map(([k, t]) => `<button data-trip="${k}" class="${tripTab === k ? 'on' : ''}">${t}</button>`).join('')}</div>`)}<div class="pad">${body}</div>`;
+  },
+
+  competicao() {
+    const CN = { rl: 'Rocket League', console: 'eFootball Console', mobile: 'eFootball Mobile' };
+    const keys = ME.comp || [], cur = keys.includes(compTab) ? compTab : keys[0];
+    const tabs = keys.length > 1 ? `<div class="chips" style="margin:0 -18px -12px">${keys.map(k => `<button data-cgame="${k}" class="${cur === k ? 'on' : ''}">${CN[k]}</button>`).join('')}</div>` : '';
+    const g = DATA.comp.games[cur], names = (ME.equipes?.[cur] || []);
+    const row = (a, b, c) => `<div class="crow"><b>${a}</b><span>${b}</span><small>${c}</small></div>`;
+    const body = `<p class="note" style="margin-top:14px">${esc(DATA.comp.tz)}</p>
+      <article class="card" style="margin-top:10px"><p class="mut small">${esc(g.date)} · ${esc(g.group)}</p><h3>${esc(g.name)}</h3>
+      <p class="small"><b>Brasil</b> · ${esc(g.teams.filter(t => t !== 'Brasil').join(', '))}</p>
+      <div class="sec"><h2>Jogos do Brasil</h2></div>
+      ${g.games.map(m => row(`Rodada ${m.r}`, `vs ${esc(m.opp)}`, `${m.jst} Tóquio · ${m.brt} Brasília`)).join('')}
+      <div class="sec"><h2>Mata-mata (se avançar)</h2></div>
+      ${g.knockout.map(m => row(esc(m.what), m.d, `${m.jst} Tóquio · ${m.brt} Brasília`)).join('')}
+      <div class="sec"><h2>Formato</h2></div><ul class="steps">${g.format.map(f => `<li>${esc(f)}</li>`).join('')}</ul>
+      <div class="sec"><h2>Jogadores</h2></div><p class="small">${names.length ? names.map(esc).join(' · ') : 'Sem jogadores cadastrados.'}</p>
+      <div class="sec"><h2>Regras</h2></div><ul class="steps">${g.rules.map(r => `<li>${esc(r)}</li>`).join('')}</ul></article>`;
+    return `${head('Competição', 'FIFAe Finals 2026 · Brasil em Tóquio', tabs)}<div class="pad">${body}</div>`;
   },
 
   tradutor() {
@@ -378,7 +398,7 @@ function sheet(id) {
     </div>`);
 }
 function menu() {
-  const items = [['inicio', 'house', 'Início'], ['evento', 'trophy', 'Evento'], ['viagem', 'ticket', 'Viagem'], ['mapa', 'map-trifold', 'Mapa'], ['metro', 'train-simple', 'Metrô'], ['restaurantes', 'bowl-steam', 'Restaurantes'], ['compras', 'shopping-bag', 'Compras'], ['tradutor', 'translate', 'Tradutor'], ['frases', 'chats-circle', 'Frases'], ['moeda', 'currency-jpy', 'Conversor'], ['clima', 'cloud-sun', 'Tempo'], ['lugares', 'magnifying-glass', 'Buscar']];
+  const items = [['competicao', 'medal', 'Competição'], ['inicio', 'house', 'Início'], ['evento', 'trophy', 'Evento'], ['viagem', 'ticket', 'Viagem'], ['mapa', 'map-trifold', 'Mapa'], ['metro', 'train-simple', 'Metrô'], ['restaurantes', 'bowl-steam', 'Restaurantes'], ['compras', 'shopping-bag', 'Compras'], ['tradutor', 'translate', 'Tradutor'], ['frases', 'chats-circle', 'Frases'], ['moeda', 'currency-jpy', 'Conversor'], ['clima', 'cloud-sun', 'Tempo'], ['lugares', 'magnifying-glass', 'Buscar']];
   show(`<div class="body"><h2>Menu</h2><nav class="menu">${items.map(([r, i, t]) => `<a href="#/${r}" data-close><span class="ic">${ic(i, 1)}</span>${t}</a>`).join('')}</nav><div class="row"><button class="btn full" data-close>Fechar</button></div></div>`);
 }
 
@@ -389,7 +409,7 @@ function render(keepScroll) {
   clearInterval(heroTimer); metroMap?.remove(); metroMap = null;
   $('#page').hidden = r === 'mapa'; $('#mapwrap').hidden = r !== 'mapa';
   $$('#tabs a').forEach(a => { const on = a.hash === '#/' + r; a.classList.toggle('on', on); on ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current'); });
-  $('#menuBtn').classList.toggle('on', !['inicio', 'evento', 'mapa', 'metro'].includes(r));
+  $('#menuBtn').classList.toggle('on', !['inicio', 'competicao', 'evento', 'mapa'].includes(r));
   if (r === 'mapa') { $('#page').innerHTML = ''; return renderMap(); }
   $('#page').innerHTML = `<div class="${keepScroll ? '' : 'in'}">${PAGES[r]()}</div>`;
   scrollTo(0, keepScroll ? y : 0);
@@ -417,6 +437,7 @@ document.addEventListener('click', e => {
   else if (d.jump) document.getElementById(d.jump).scrollIntoView({ behavior: 'smooth' });
   else if (d.wx !== undefined) { wxCity = +d.wx; render(); }
   else if (d.metro) { metroCity = d.metro; render(true); }
+  else if (d.cgame) { compTab = d.cgame; render(); }
   else if (d.trip) { tripTab = d.trip; render(); }
   else if (d.who) { tripWho = d.who; render(); }
   else if (d.ph) { phraseCat = d.ph; render(); }

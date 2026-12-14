@@ -312,3 +312,7 @@ dialog::backdrop{background:rgba(8,10,20,.6);backdrop-filter:blur(3px)}
 .bl span i{opacity:.55;flex:none}
 .bl b{font-size:16px;font-variant-numeric:tabular-nums}
 .bl small{font-size:11px;opacity:.7}
+
+.hino{margin-top:12px}
+.hino .est{font-size:17px;line-height:1.6;margin:0 0 18px;font-weight:500}
+.hino .rf{font-size:18px;line-height:1.6;margin:0 0 18px;font-weight:800;background:var(--card);border-radius:18px;padding:14px 16px;box-shadow:var(--shadow);border-left:5px solid var(--m)}

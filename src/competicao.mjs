@@ -1,6 +1,7 @@
 // Competição do Brasil (FIFAe Finals 2026). Fontes: briefing oficial (horários em Tóquio, JST) e fifa.gg (jogos da fase de grupos, em horário de Brasília = JST − 12 h).
 // Sem nomes de jogadores aqui: os nomes ficam no acesso de cada pessoa (tools/build.mjs). Elencos de eFootball entram depois, em `elenco`.
 export const COMP = {
+  flags: {'Brasil': '🇧🇷', 'EUA': '🇺🇸', 'Alemanha': '🇩🇪', 'Omã': '🇴🇲', 'Holanda': '🇳🇱', 'Tchéquia': '🇨🇿', 'Jordânia': '🇯🇴', 'África do Sul': '🇿🇦', 'México': '🇲🇽', 'Madagascar': '🇲🇬', 'Türkiye': '🇹🇷', 'Japão': '🇯🇵', 'Arábia Saudita': '🇸🇦', 'Geórgia': '🇬🇪', 'Egito': '🇪🇬'},
   tz: 'Horários em Tóquio (JST). Brasília é 12 horas a menos.',
   games: {
     rl: {
@@ -31,7 +32,8 @@ export const COMP = {
       ],
       format: ['8 times · melhor de 2', 'Top 2 → quartas', '3º a 6º → playoff', 'Mata-mata melhor de 7'],
       prizes: { total: 'US$ 250.000 · 16 times', items: [['1º', 'Campeão', 50000], ['2º', 'Vice', 30000], ['3º e 4º', 'Semifinalistas (2)', 25000, 2], ['5º a 8º', 'Quartas (4)', 15000, 4], ['9º a 12º', 'Perdedores do playoff (4)', 9000, 4], ['7º do grupo', '2 times', 6500, 2], ['8º do grupo', '2 times', 5500, 2]] },
-      maps: { grupos: ['DFH Stadium (10th Anniversary)', 'Neo Tokyo'], mata: ['Mannfield (Dusk)', 'Forbidden Temple', 'Futura Garden (Night)', 'Utopia Coliseum (Dusk)', 'Sovereign Heights', 'Neo Tokyo', 'Champions Field'] },
+      maps: { grupos: [['DFH Stadium (10th Anniversary)', 'maps/dfh.jpg'], ['Neo Tokyo', 'maps/neo-tokyo.jpg']],
+        mata: [['Mannfield (Dusk)', 'maps/mannfield.jpg'], ['Forbidden Temple', 'maps/forbidden-temple.jpg'], ['Futura Garden (Night)', 'maps/futura-garden.jpg'], ['Utopia Coliseum (Dusk)', 'maps/utopia.jpg'], ['Sovereign Heights', 'maps/sovereign.jpg'], ['Neo Tokyo', 'maps/neo-tokyo.jpg'], ['Champions Field', 'maps/champions.jpg']] },
       rules: [['Contas', 'Steam ou Epic próprias', 'user'], ['Controle', 'Só com aprovação da FIFAe', 'game-controller'], ['Itens', 'Decalques da eSeleção. Nada de clubes', 'paint-brush'], ['Partidas', 'Árbitro e servidor LAN', 'shield-check'], ['Escalação', 'Não pode trocar', 'lock'], ['Tempo técnico', '1 por time no mata-mata (2 min)', 'timer']],
       elenco: null,
     },

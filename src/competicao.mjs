@@ -8,8 +8,8 @@ export const COMP = {
       name: 'Rocket League', short: 'RL', dates: '8 a 13 jan', group: 'Grupo B', color: '#ff7a00', ink: '#fff',
       teams: ['Brasil', 'EUA', 'Alemanha', 'Omã', 'Holanda', 'Tchéquia', 'Jordânia', 'África do Sul'],
       agenda: [
-        { d: '08/01', dia: 'Sex', ev: [['Chegada', 'plane']] },
-        { d: '09/01', dia: 'Sáb', ev: [['Chegada', 'plane'], ['Aquecimento e conteúdo', 'video-camera']] },
+        { d: '08/01', dia: 'Sex', ev: [['Chegada', 'airplane-in-flight']] },
+        { d: '09/01', dia: 'Sáb', ev: [['Chegada', 'airplane-in-flight'], ['Aquecimento e conteúdo', 'video-camera']] },
         { d: '10/01', dia: 'Dom', ev: [['Aquecimento e conteúdo', 'video-camera'], ['15:00', 'megaphone', 'Briefing dos jogadores'], ['16:00–18:00', 'game-controller', 'Aquecimento de palco · A'], ['19:00–21:00', 'game-controller', 'Aquecimento de palco · B']] },
         { d: '11/01', dia: 'Seg', jogo: true, ev: [['13:00', 'trophy', 'Fase de grupos · Grupo A'], ['18:00', 'trophy', 'Fase de grupos · Grupo B · Brasil'], ['22:00', 'flag-checkered', 'Fim do dia']] },
         { d: '12/01', dia: 'Ter', jogo: true, ev: [['13:00', 'sword', 'Playoff'], ['14:30 · 16:00', 'sword', 'Quartas de final'], ['17:30 · 19:00', 'sword', 'Semifinais'], ['20:30', 'crown', 'Final'], ['21:30', 'flag-checkered', 'Fim']] },
@@ -47,12 +47,13 @@ export const COMP = {
       name: 'eFootball Console', short: 'CON', dates: '12 a 17 jan', group: 'Grupo B', color: '#3fc31a', ink: '#fff',
       teams: ['Brasil', 'México', 'Madagascar', 'Jordânia', 'Türkiye', 'Japão'],
       agenda: [
-        { d: '12/01', dia: 'Ter', ev: [['Chegada', 'plane']] },
+        { d: '12/01', dia: 'Ter', ev: [['Chegada', 'airplane-in-flight']] },
         { d: '13/01', dia: 'Qua', ev: [['Aquecimento e conteúdo', 'video-camera'], ['16:30', 'megaphone', 'Briefing dos jogadores']] },
         { d: '14/01', dia: 'Qui', ev: [['Aquecimento e conteúdo', 'video-camera'], ['20:00–21:00', 'game-controller', 'Aquecimento de palco · A'], ['21:00–22:00', 'game-controller', 'Aquecimento de palco · B']] },
         { d: '15/01', dia: 'Sex', jogo: true, ev: [['14:00–16:45', 'trophy', 'Fase de grupos · Grupo A'], ['18:00–20:45', 'trophy', 'Fase de grupos · Grupo B · Brasil'], ['21:30', 'sword', 'Playoff'], ['23:10', 'flag-checkered', 'Fim do dia']] },
         { d: '16/01', dia: 'Sáb', ev: [['Aquecimento', 'game-controller']] },
         { d: '17/01', dia: 'Dom', jogo: true, ev: [['18:30', 'sword', 'Quartas de final'], ['20:00', 'sword', 'Semifinais'], ['21:30', 'crown', 'Final'], ['23:00', 'flag-checkered', 'Fim']] },
+        { d: '18/01', dia: 'Seg', ev: [['Saída', 'airplane-takeoff']] },
       ],
       games: [
         { r: 1, opp: 'Japão', jst: '18:00', brt: '06:00' },
@@ -83,11 +84,13 @@ export const COMP = {
       name: 'eFootball Mobile', short: 'MOB', dates: '13 a 17 jan', group: 'Grupo A', color: '#e6d22a', ink: '#1a1a1a',
       teams: ['Brasil', 'Arábia Saudita', 'México', 'Japão', 'Geórgia', 'Egito'],
       agenda: [
+        { d: '12/01', dia: 'Ter', ev: [['Chegada', 'airplane-in-flight']] },
         { d: '13/01', dia: 'Qua', ev: [['Aquecimento e conteúdo', 'video-camera'], ['16:30', 'megaphone', 'Briefing dos jogadores']] },
         { d: '14/01', dia: 'Qui', ev: [['Aquecimento e conteúdo', 'video-camera'], ['17:00–18:00', 'game-controller', 'Aquecimento de palco · A'], ['18:15–19:15', 'game-controller', 'Aquecimento de palco · B']] },
         { d: '15/01', dia: 'Sex', ev: [['Aquecimento', 'game-controller']] },
         { d: '16/01', dia: 'Sáb', jogo: true, ev: [['14:00–16:20', 'trophy', 'Fase de grupos · Grupo A · Brasil'], ['17:30–19:50', 'trophy', 'Fase de grupos · Grupo B'], ['21:00', 'sword', 'Playoff'], ['22:00', 'flag-checkered', 'Fim do dia']] },
         { d: '17/01', dia: 'Dom', jogo: true, ev: [['14:30', 'sword', 'Quartas de final'], ['15:30', 'sword', 'Semifinais'], ['16:30', 'crown', 'Final']] },
+        { d: '18/01', dia: 'Seg', ev: [['Saída', 'airplane-takeoff']] },
       ],
       games: [
         { r: 1, opp: 'Japão', jst: '14:00', brt: '02:00' },

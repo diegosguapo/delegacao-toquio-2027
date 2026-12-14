@@ -133,15 +133,17 @@ const PAGES = {
       <div class="mid">${ic('airplane-in-flight', 1)}</div>
       <div><strong>${esc(s.to)}</strong><b>${s.arr}</b><small>${s.ad} · ${esc(s.tc)}</small></div></div>
       <div class="stub"><span>Companhia<b>${esc(s.op)}</b></span></div>${s.conferir ? '<p class="note">Confiram este horário no bilhete.</p>' : ''}</article>`;
+    const pn = (arr) => (arr || []).map(h => `<div class="stub" style="margin:12px 0 0"><span>Pernoite em ${esc(h.cidade)}<b>${esc(h.hotel)}</b></span><span>Check-in<b>${h.in}</b></span><span>Check-out<b>${h.out}</b></span></div>`).join('');
     let body = '';
     if (tripTab === 'voos') {
       if (ME.all) {
         const who = tripWho || ME.id, x = ME.all.find(a => a.id === who) || ME.all[0], mine = x.id === ME.id;
         body = `<div class="who">${ME.all.map(a => `<button data-who="${esc(a.id)}" class="${a.id === x.id ? 'on' : ''}${a.id === ME.id ? ' mine' : ''}">${esc(a.name)}${a.id === ME.id ? ' (você)' : ''}</button>`).join('')}</div>`
           + `<div class="sec"><h2>${esc(x.name)}${mine ? ' · sua passagem' : ''}</h2></div>`
-          + (x.flights.length ? x.flights.map(s => seg(s, mine ? 'Sua passagem' : 'Voo', mine)).join('') : `<p class="note">${esc(x.pendente || 'Sem passagem cadastrada.')}</p>`);
+          + (x.flights.length ? x.flights.map(s => seg(s, mine ? 'Sua passagem' : 'Voo', mine)).join('') : `<p class="note">${esc(x.pendente || 'Sem passagem cadastrada.')}</p>`) + pn(x.paradas);
       }
       else body = ME.flights.length ? ME.flights.map(s => seg(s, 'Seu voo')).join('') : `<p class="note">${esc(ME.pendente || 'Sem passagem cadastrada.')}</p>`;
+      if (!ME.all) body += pn(ME.paradas);
       body += `<p class="note">Bagagem conforme o bilhete. Confiram terminal e portão no app da companhia no dia.</p>`;
     }
     if (tripTab === 'hoteis') {

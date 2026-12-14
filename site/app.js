@@ -180,7 +180,8 @@ const PAGES = {
       body = `<div class="pl">${names.length ? names.map(n => `<span>${esc(n)}</span>`).join('') : ''}</div>`
         + `<div class="sec"><h2>Classificação</h2></div>${stand}`
         + `<div class="sec"><h2>Jogos do Brasil</h2></div>${mts}`
-        + `<div class="sec"><h2>Se avançar</h2></div><div class="kos">${g.knockout.map(k => `<div class="ko"><b>${esc(k.what)}</b><span>${k.jst}</span><small>${k.d} · Brasília ${k.brt}</small></div>`).join('')}</div>`
+        + (g.bracket ? `<div class="sec"><h2>Knockouts</h2></div><div class="brk">${g.bracket.map(([nm, ms]) => `<div class="bcol"><h4>${nm}</h4>${ms.map(([x, y, jst, brt]) => `<div class="bm ${nm === 'Final' ? 'fin' : ''}"><div class="bl"><span>${ic('shield', 1)} ${x}</span><b>${jst}</b></div><div class="bl"><span>${ic('shield', 1)} ${y}</span><small>Brasília ${brt}</small></div></div>`).join('')}</div>`).join('')}</div><p class="note">A1 = 1º do Grupo A · WPO = vencedor do playoff · WQF = vencedor das quartas · WSF = vencedor das semis. Horário em Tóquio (grande) e Brasília (pequeno).</p>`
+        : '')
         + `<div class="sec"><h2>Formato</h2></div><div class="fl">${g.format.map(f => `<span>${esc(f)}</span>`).join('')}</div>`;
     }
     if (sec === 'premios') body = `<div class="pz">${g.prizes.items.map(([pos, lab, val, n]) => `<div class="pr ${pos === '1º' ? 'gold' : pos === '2º' ? 'silver' : ''}"><b>${pos}</b><span>${esc(lab)}</span><strong>US$ ${val.toLocaleString('pt-BR')}</strong>${pos === '1º' || pos === '2º' ? '' : '<small>cada</small>'}</div>`).join('')}</div><p class="note">${esc(g.prizes.total)}</p>`;

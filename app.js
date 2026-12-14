@@ -164,23 +164,28 @@ const PAGES = {
     const keys = ME.comp || [], cur = keys.includes(compTab) ? compTab : keys[0], g = DATA.comp.games[cur];
     const secs = [['agenda', 'calendar-blank', 'Agenda'], ['jogos', 'trophy', 'Brasil'], ['premios', 'medal', 'Prêmios'], ['regras', 'list-checks', 'Regras']];
     if (g.maps) secs.push(['mapas', 'map-trifold', 'Mapas']);
-    secs.push(['elencos', 'users-three', 'Elencos']);
+    if (cur !== 'rl') secs.push(['elencos', 'users-three', 'Elencos']);
     const sec = secs.some(x => x[0] === compSec) ? compSec : 'agenda';
     const mods = keys.length > 1 ? `<div class="mods">${keys.map(k => { const x = DATA.comp.games[k]; return `<button class="mod ${cur === k ? 'on' : ''}" data-cgame="${k}" style="--m:${x.color};--mi:${x.ink}"><b>${x.name}</b><small>${x.dates}</small></button>`; }).join('')}</div>` : '';
     const tabs = `<nav class="csecs">${secs.map(([k, i, t]) => `<button data-csec="${k}" class="${sec === k ? 'on' : ''}">${ic(i, 1)}<span>${t}</span></button>`).join('')}</nav>`;
-    const ev = e => e.length === 3 ? `<div class="ev"><b>${e[0]}</b>${ic(e[1], 1)}<span>${esc(e[2])}</span></div>` : `<div class="ev">${ic(e[1], 1)}<span>${esc(e[0])}</span></div>`;
+    const ev = e => e.length === 3 ? `<div class="ev">${ic(e[1], 1)}<div><b>${e[0]}</b><span>${esc(e[2])}</span></div></div>` : `<div class="ev">${ic(e[1], 1)}<div><span>${esc(e[0])}</span></div></div>`;
+    const fl = t => DATA.comp.flags?.[t] || '';
     let body = '';
     if (sec === 'agenda') body = g.agenda.map(d => `<section class="day ${d.jogo ? 'jogo' : ''}"><div class="dd"><b>${d.d.slice(0, 2)}</b><small>${d.dia}</small></div><div class="evs">${d.ev.map(ev).join('')}</div></section>`).join('') + `<p class="note">Horários em Tóquio (JST).</p>`;
     if (sec === 'jogos') {
       const names = ME.equipes?.[cur] || [];
+      const stand = `<div class="stand"><div class="shd"><span>#</span><span>Seleção</span><span>J</span><span>V-E-D</span><span>Pts</span></div>${g.teams.map((x, i) => `<div class="srw ${i < 2 ? 'q' : i < 6 ? 'p' : 'o'}"><span>${i + 1}</span><span>${fl(x)} ${esc(x)}</span><span>0</span><span>0-0-0</span><span>0</span></div>`).join('')}</div>`
+        + `<div class="legend"><span><i class="lq"></i>Quartas</span><span><i class="lp"></i>Playoff</span>${g.maps ? '<span><i class="lo"></i>Eliminado</span>' : ''}</div>`;
+      const mts = g.games.map(m => `<div class="mt"><div class="mh"><span>Rodada ${m.r}</span><div><b>${m.jst}</b><small>Brasília ${m.brt}</small></div></div><div class="mtr"><div class="tm2"><span class="fg">${fl('Brasil')}</span>Brasil</div><em>x</em><div class="tm2"><span class="fg">${fl(m.opp)}</span>${esc(m.opp)}</div></div></div>`).join('');
       body = `<div class="pl">${names.length ? names.map(n => `<span>${esc(n)}</span>`).join('') : ''}</div>`
-        + `<div class="gms">${g.games.map(m => `<div class="gm"><span class="rd">R${m.r}</span><div><small>vs</small><b>${esc(m.opp)}</b></div><div class="tm"><b>${m.jst}</b><small>Brasília ${m.brt}</small></div></div>`).join('')}</div>`
+        + `<div class="sec"><h2>Classificação</h2></div>${stand}`
+        + `<div class="sec"><h2>Jogos do Brasil</h2></div>${mts}`
         + `<div class="sec"><h2>Se avançar</h2></div><div class="kos">${g.knockout.map(k => `<div class="ko"><b>${esc(k.what)}</b><span>${k.jst}</span><small>${k.d} · Brasília ${k.brt}</small></div>`).join('')}</div>`
         + `<div class="sec"><h2>Formato</h2></div><div class="fl">${g.format.map(f => `<span>${esc(f)}</span>`).join('')}</div>`;
     }
     if (sec === 'premios') body = `<div class="pz">${g.prizes.items.map(([pos, lab, val, n]) => `<div class="pr ${pos === '1º' ? 'gold' : pos === '2º' ? 'silver' : ''}"><b>${pos}</b><span>${esc(lab)}</span><strong>US$ ${val.toLocaleString('pt-BR')}</strong>${pos === '1º' || pos === '2º' ? '' : '<small>cada</small>'}</div>`).join('')}</div><p class="note">${esc(g.prizes.total)}</p>`;
     if (sec === 'regras') body = `<div class="rules">${g.rules.map(([t, s, i]) => `<div class="rule"><i class="ph ph-${i}"></i><b>${esc(t)}</b><span>${esc(s)}</span></div>`).join('')}</div>`;
-    if (sec === 'mapas') body = `<div class="sec"><h2>Grupos</h2></div><div class="maps">${g.maps.grupos.map(m => `<div class="map"><em>G</em><b>${esc(m)}</b></div>`).join('')}</div><div class="sec"><h2>Mata-mata</h2></div><div class="maps">${g.maps.mata.map((m, i) => `<div class="map"><em>${i + 1}</em><b>${esc(m)}</b></div>`).join('')}</div>`;
+    if (sec === 'mapas') body = `<div class="sec"><h2>Grupos</h2></div><div class="maps">${g.maps.grupos.map(([n, img]) => `<div class="map" style="background-image:url('${img}')"><em>G</em><b>${esc(n)}</b></div>`).join('')}</div><div class="sec"><h2>Mata-mata · rotação</h2></div><div class="maps">${g.maps.mata.map(([n, img], i) => `<div class="map" style="background-image:url('${img}')"><em>${i + 1}</em><b>${esc(n)}</b></div>`).join('')}</div>`;
     if (sec === 'elencos') body = g.elenco ? g.elenco.map(t => `<div class="card"><h3>${esc(t.name)}</h3><div class="pl">${t.players.map(p => `<span>${esc(p)}</span>`).join('')}</div></div>`).join('') : `<div class="soon">${ic('users-three', 1)}<b>Elencos chegam esta semana</b><small>Cada time com os jogadores.</small></div>`;
     return `${head('Competição', 'FIFAe Finals 2026 · Brasil em Tóquio', mods + tabs)}<div class="pad cwrap" style="--m:${g.color};--mi:${g.ink}"><p class="note" style="margin-top:4px">${esc(g.name)} · ${esc(g.group)} · Brasil</p>${body}</div>`;
   },

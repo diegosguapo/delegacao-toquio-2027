@@ -216,6 +216,24 @@ const PAGES = {
       <div class="pad" style="padding-top:14px">${g.l.map(([pt, ja, ro]) => `<div class="phrase"><button class="txt" data-big="${esc(ja)}" data-pt="${esc(pt)}"><b>${esc(pt)}</b><span class="ja" lang="ja">${esc(ja)}</span><small>${esc(ro)}</small></button><button class="say" data-say="${esc(ja)}" aria-label="Ouvir ${esc(pt)}">${ic('speaker-high', 1)}</button></div>`).join('')}</div>`;
   },
 
+  visitjapan() {
+    const passos = [
+      ['Abra o site oficial', 'Use só o endereço oficial do governo japonês. Cuidado com sites parecidos que cobram taxa.'],
+      ['Crie sua conta', 'Com seu e-mail e uma senha só sua. Não use a senha de ninguém.'],
+      ['Escolha a entrada planejada', 'Procure "Registrar entrada/retorno planejado" e depois "Novo registro".'],
+      ['Dados do passaporte e pessoais', 'Digite exatamente como está no passaporte (nome, número, validade e data de nascimento).'],
+      ['Voo e chegada', 'Informe o voo de chegada no Japão (11/01, Haneda) e o local de hospedagem: DoubleTree by Hilton Tokyo Ariake.'],
+      ['Declaração alfandegária', 'Responda as perguntas sobre bens e produtos que você está levando. Na dúvida, marque "sim" e confira com a equipe.'],
+      ['Envie os documentos pedidos', 'Se o site pedir foto do passaporte ou do rosto, envie com boa luz e sem reflexo.'],
+      ['Salve os QR codes', 'Ao final aparecem os QR codes de imigração e alfândega. Tire print e deixe salvo no celular: na chegada, a internet pode falhar.']
+    ];
+    return `${head('Visit Japan Web', 'Cadastro de entrada no Japão, online e grátis')}<div class="pad">
+      <div class="card" style="margin-top:14px;text-align:center;padding:18px 16px"><p style="margin:0 0 14px">Faça o cadastro antes do embarque, pelo site oficial. Na chegada, a fila fica mais rápida com os QR codes prontos.</p>
+      <a class="btn" href="https://vjw.digital.go.jp/" target="_blank" rel="noopener">${ic('qr-code')} Abrir o Visit Japan Web</a></div>
+      <div class="sec"><h2>Passo a passo</h2></div>
+      ${passos.map(([t, d], i) => `<div class="card" style="margin-bottom:10px;display:flex;gap:12px;align-items:flex-start"><b style="font-size:20px;min-width:26px">${i + 1}</b><div><b>${t}</b><p class="small" style="margin:4px 0 0">${d}</p></div></div>`).join('')}
+      <p class="note">Confira os detalhes no próprio site: ele pode mudar. Em caso de dúvida, fale com o Diego.</p></div>`;
+  },
   seguro() {
     if (!ME.sk) return `${head('Seguro viagem', 'Seu seguro ainda não está cadastrado.')}<div class="pad"><p class="note" style="margin-top:14px">Quando o seguro chegar, ele aparece aqui. Se tiver dúvida, fale com o Diego.</p></div>`;
     return `${head('Seguro viagem', 'Seu seguro, só para você')}<div class="pad"><div class="card" style="margin-top:14px;text-align:center;padding:22px 16px"><p style="margin:0 0 14px">Abra o PDF do seu seguro e salve no celular para ter sempre à mão no Japão.</p><button class="btn" data-seg>${ic('file-pdf')} Abrir seguro (PDF)</button><p class="mut small" id="segMsg"></p></div></div>`;
@@ -418,7 +436,7 @@ function sheet(id) {
     </div>`);
 }
 function menu() {
-  const items = [['competicao', 'medal', 'Competição'], ['inicio', 'house', 'Início'], ['evento', 'trophy', 'Evento'], ['viagem', 'ticket', 'Viagem'], ['seguro', 'shield-check', 'Seguro viagem'], ['mapa', 'map-trifold', 'Mapa'], ['metro', 'train-simple', 'Metrô'], ['restaurantes', 'bowl-steam', 'Restaurantes'], ['compras', 'shopping-bag', 'Compras'], ['tradutor', 'translate', 'Tradutor'], ['frases', 'chats-circle', 'Frases'], ['moeda', 'currency-jpy', 'Conversor'], ['clima', 'cloud-sun', 'Tempo'], ['lugares', 'magnifying-glass', 'Buscar']];
+  const items = [['competicao', 'medal', 'Competição'], ['inicio', 'house', 'Início'], ['evento', 'trophy', 'Evento'], ['viagem', 'ticket', 'Viagem'], ['seguro', 'shield-check', 'Seguro viagem'], ['visitjapan', 'qr-code', 'Visit Japan Web'], ['mapa', 'map-trifold', 'Mapa'], ['metro', 'train-simple', 'Metrô'], ['restaurantes', 'bowl-steam', 'Restaurantes'], ['compras', 'shopping-bag', 'Compras'], ['tradutor', 'translate', 'Tradutor'], ['frases', 'chats-circle', 'Frases'], ['moeda', 'currency-jpy', 'Conversor'], ['clima', 'cloud-sun', 'Tempo'], ['lugares', 'magnifying-glass', 'Buscar']];
   show(`<div class="body"><h2>Menu</h2><nav class="menu">${items.map(([r, i, t]) => `<a href="#/${r}" data-close><span class="ic">${ic(i, 1)}</span>${t}</a>`).join('')}</nav><div class="row"><button class="btn full" data-close>Fechar</button></div></div>`);
 }
 

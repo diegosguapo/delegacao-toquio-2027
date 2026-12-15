@@ -229,7 +229,7 @@ const PAGES = {
     ];
     return `${head('Visit Japan Web', 'Cadastro de entrada no Japão, online e grátis')}<div class="pad">
       <div class="card" style="margin-top:14px;text-align:center;padding:18px 16px"><p style="margin:0 0 14px">Faça o cadastro antes do embarque, pelo site oficial. Na chegada, a fila fica mais rápida com os QR codes prontos.</p>
-      <a class="btn" href="https://vjw.digital.go.jp/" target="_blank" rel="noopener">${ic('qr-code')} Abrir o Visit Japan Web</a></div>
+      <a class="btn" href="https://www.digital.go.jp/en/news/680a7c43-eea5-40e2-84b6-a883818bfdea" target="_blank" rel="noopener">${ic('qr-code')} Página oficial do Visit Japan Web</a><p class="small mut" style="margin:10px 0 0">Esta página oficial tem o link de cadastro. Abra e siga o link de lá.</p></div>
       <div class="sec"><h2>Passo a passo</h2></div>
       ${passos.map(([t, d], i) => `<div class="card" style="margin-bottom:10px;display:flex;gap:12px;align-items:flex-start"><b style="font-size:20px;min-width:26px">${i + 1}</b><div><b>${t}</b><p class="small" style="margin:4px 0 0">${d}</p></div></div>`).join('')}
       <p class="note">Confira os detalhes no próprio site: ele pode mudar. Em caso de dúvida, fale com o Diego.</p></div>`;

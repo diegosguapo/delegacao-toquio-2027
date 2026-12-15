@@ -33,11 +33,19 @@ for (const n of ['tokyo']) fs.writeFileSync(new URL(`../site/metro-${n}.enc`, im
 // acesso: uma entrada por código; a senha abre a sua entrada (PBKDF2 uma vez, depois testa cada entrada)
 const salt = crypto.randomBytes(16), iter = 600000;
 const everyone = people.map(p => ({ id: p.id, name: p.name, stay: p.stay, flights: p.flights, paradas: p.paradas || [], pendente: p.pendente || null }));
+// seguro viagem: um PDF por pessoa, cifrado com uma chave própria (sk) que só sai de dentro do código dela
+fs.rmSync(new URL('../site/seguro/', import.meta.url), { recursive: true, force: true });
+const segKeys = {};
+for (const p of people) if (p.seguro) {
+  const sk = crypto.randomBytes(32); segKeys[p.id] = sk;
+  fs.mkdirSync(new URL('../site/seguro/', import.meta.url), { recursive: true });
+  fs.writeFileSync(new URL(`../site/seguro/${p.id}.enc`, import.meta.url), encRaw(sk, fs.readFileSync(p.seguro)));
+}
 const entries = people.map(p => {
   const key = crypto.pbkdf2Sync(p.code, salt, iter, 32, 'sha256');
   const staff = p.role.startsWith('staff'), keys = staff ? ['rl', 'console', 'mobile'] : p.comp;
   const equipes = Object.fromEntries(keys.map(k => [k, people.filter(q => !q.role.startsWith('staff') && q.comp.includes(k)).map(q => q.name)]));
-  const payload = { k: K.toString('base64'), id: p.id, name: p.name, role: p.role, stay: p.stay, flights: p.flights, paradas: p.paradas || [], pendente: p.pendente || null, all: p.role === 'staff-all' ? everyone : undefined, comp: keys, equipes };
+  const payload = { k: K.toString('base64'), sk: segKeys[p.id] ? segKeys[p.id].toString('base64') : null, id: p.id, name: p.name, role: p.role, stay: p.stay, flights: p.flights, paradas: p.paradas || [], pendente: p.pendente || null, all: p.role === 'staff-all' ? everyone : undefined, comp: keys, equipes };
   return encRaw(key, Buffer.from(JSON.stringify(payload))).toString('base64');
 });
 // ordem embaralhada: a lista pública não revela quem é quem

@@ -216,6 +216,10 @@ const PAGES = {
       <div class="pad" style="padding-top:14px">${g.l.map(([pt, ja, ro]) => `<div class="phrase"><button class="txt" data-big="${esc(ja)}" data-pt="${esc(pt)}"><b>${esc(pt)}</b><span class="ja" lang="ja">${esc(ja)}</span><small>${esc(ro)}</small></button><button class="say" data-say="${esc(ja)}" aria-label="Ouvir ${esc(pt)}">${ic('speaker-high', 1)}</button></div>`).join('')}</div>`;
   },
 
+  seguro() {
+    if (!ME.sk) return `${head('Seguro viagem', 'Seu seguro ainda não está cadastrado.')}<div class="pad"><p class="note" style="margin-top:14px">Quando o seguro chegar, ele aparece aqui. Se tiver dúvida, fale com o Diego.</p></div>`;
+    return `${head('Seguro viagem', 'Seu seguro, só para você')}<div class="pad"><div class="card" style="margin-top:14px;text-align:center;padding:22px 16px"><p style="margin:0 0 14px">Abra o PDF do seu seguro e salve no celular para ter sempre à mão no Japão.</p><button class="btn" data-seg>${ic('file-pdf')} Abrir seguro (PDF)</button><p class="mut small" id="segMsg"></p></div></div>`;
+  },
   moeda() {
     return `${head('Conversor', '<span id="rateInfo">Buscando cotação…</span>')}<div class="pad">
       <div class="card money" style="margin-top:14px"><div class="seg" style="margin:0 0 12px"><button data-money="jpy" class="on">Iene → Real</button><button data-money="brl">Real → Iene</button></div>
@@ -414,7 +418,7 @@ function sheet(id) {
     </div>`);
 }
 function menu() {
-  const items = [['competicao', 'medal', 'Competição'], ['inicio', 'house', 'Início'], ['evento', 'trophy', 'Evento'], ['viagem', 'ticket', 'Viagem'], ['mapa', 'map-trifold', 'Mapa'], ['metro', 'train-simple', 'Metrô'], ['restaurantes', 'bowl-steam', 'Restaurantes'], ['compras', 'shopping-bag', 'Compras'], ['tradutor', 'translate', 'Tradutor'], ['frases', 'chats-circle', 'Frases'], ['moeda', 'currency-jpy', 'Conversor'], ['clima', 'cloud-sun', 'Tempo'], ['lugares', 'magnifying-glass', 'Buscar']];
+  const items = [['competicao', 'medal', 'Competição'], ['inicio', 'house', 'Início'], ['evento', 'trophy', 'Evento'], ['viagem', 'ticket', 'Viagem'], ['seguro', 'shield-check', 'Seguro viagem'], ['mapa', 'map-trifold', 'Mapa'], ['metro', 'train-simple', 'Metrô'], ['restaurantes', 'bowl-steam', 'Restaurantes'], ['compras', 'shopping-bag', 'Compras'], ['tradutor', 'translate', 'Tradutor'], ['frases', 'chats-circle', 'Frases'], ['moeda', 'currency-jpy', 'Conversor'], ['clima', 'cloud-sun', 'Tempo'], ['lugares', 'magnifying-glass', 'Buscar']];
   show(`<div class="body"><h2>Menu</h2><nav class="menu">${items.map(([r, i, t]) => `<a href="#/${r}" data-close><span class="ic">${ic(i, 1)}</span>${t}</a>`).join('')}</nav><div class="row"><button class="btn full" data-close>Fechar</button></div></div>`);
 }
 
@@ -441,7 +445,7 @@ function start(data) {
   render(); loadWeather(); loadRate();
 }
 
-document.addEventListener('click', e => {
+document.addEventListener('click', async e => {
   if (e.target === $('#sheet')) return $('#sheet').close();
   const t = e.target.closest('button, a'); if (!t || !DATA) return;
   const d = t.dataset;
@@ -453,6 +457,18 @@ document.addEventListener('click', e => {
   else if (d.jump) document.getElementById(d.jump).scrollIntoView({ behavior: 'smooth' });
   else if (d.wx !== undefined) { wxCity = +d.wx; render(); }
   else if (d.metro) { metroCity = d.metro; render(true); }
+  else if (d.seg !== undefined) {
+    // abre a janela antes (evita bloqueio de pop-up) e carrega o PDF cifrado depois
+    const w = window.open('', '_blank'), msg = $('#segMsg');
+    try {
+      if (!ME.sk) throw new Error('sem seguro');
+      const sk = await crypto.subtle.importKey('raw', b64(ME.sk), 'AES-GCM', false, ['decrypt']);
+      const buf = await (await fetch(`seguro/${ME.id}.enc`)).arrayBuffer();
+      const plain = await crypto.subtle.decrypt({ name: 'AES-GCM', iv: buf.slice(0, 12) }, sk, buf.slice(12));
+      const url = URL.createObjectURL(new Blob([plain], { type: 'application/pdf' }));
+      if (w) w.location.href = url; else location.href = url;
+    } catch { if (w) w.close(); if (msg) msg.textContent = 'Não foi possível abrir o seguro. Conecte-se à internet e tente de novo.'; }
+  }
   else if (d.cgame) { compTab = d.cgame; render(true); }
   else if (d.csec) { compSec = d.csec; render(true); }
   else if (d.trip) { tripTab = d.trip; render(); }

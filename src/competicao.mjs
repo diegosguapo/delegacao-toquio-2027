@@ -150,6 +150,15 @@ export const COMP = {
       name: 'eFootball Console', short: 'CON', dates: '12 a 18 jan', group: 'Grupo B', color: '#3fc31a', ink: '#fff',
       teams: ['Brasil', 'México', 'Madagascar', 'Jordânia', 'Turquia', 'Japão'],
       grupos: [['Grupo A', ['Arábia Saudita', 'Polônia', 'Indonésia', 'Marrocos', 'Peru', 'Itália']], ['Grupo B', ['Brasil', 'Japão', 'Turquia', 'Jordânia', 'Madagascar', 'México']]],
+      // Nomes enviados pelo Diego (Grupo B). Os demais slots continuam "Jogador em breve".
+      jogadores: {
+        'Brasil': ['Alessandro Nesta', 'Patrick Vieira', 'Ruud Gullit'],
+        'México': ['Jan Koller', 'Alessandro Nesta', 'Patrick Vieira'],
+        'Turquia': ['Ruud Gullit', 'Frank Rijkaard', 'Alessandro Nesta'],
+        'Madagascar': ['Alessandro Nesta', 'Patrick Vieira', 'Jan Koller'],
+        'Japão': ['Patrick Vieira', 'Erling Haaland', 'Ruud Gullit'],
+        'Jordânia': ['Alessandro Nesta', 'Ruud Gullit', 'Cristiano Ronaldo'],
+      },
       agenda: [
         { d: '12/01', dia: 'Ter', ev: [['Chegada', 'airplane-in-flight', 'Conforme a passagem de cada pessoa']] },
         { d: '13/01', dia: 'Qua', ev: [['Aquecimento e conteúdo', 'video-camera'], ['16:30', 'megaphone', 'Briefing dos jogadores']] },

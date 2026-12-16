@@ -102,7 +102,7 @@ const PAGES = {
     return `${head('Evento', 'FIFAe Finals 2026 · 11 a 17 de janeiro')}<div class="pad">
       <div class="card"><h3>${esc(ev.name)}</h3><p class="small">${esc(ev.addr)}</p><p class="mut small">${esc(ev.note)}</p>
         <div class="row">${ext(`https://maps.apple.com/?saddr=${h.lat},${h.lng}&daddr=${encodeURIComponent(ev.query)}&dirflg=w`, ic('person-simple-walk', 1) + ' Rota a pé no Mapas', 'main')}${ext(`https://maps.apple.com/?q=${encodeURIComponent(ev.query)}`, ic('map-pin', 1) + ' Ver no mapa')}</div></div>
-      <div class="sec"><h2>Do hotel ao evento</h2></div>
+      <div class="card"><img src="maps/ariake.jpg" alt="Mapa de Ariake, Tóquio" style="width:100%;border-radius:12px;display:block"><p class="mut small" style="margin:8px 0 0">Mapa © OpenStreetMap contributors · local do estúdio: a confirmar</p></div><div class="sec"><h2>Do hotel ao evento</h2></div>
       <div class="card"><p class="small">Hotel: <b>${esc(DATA.info.hotel.name)}</b><br><span class="mut small">${esc(DATA.info.hotel.addr)}</span></p>
         <ol class="steps"><li>Toquem em “Rota a pé no Mapas” para ver o caminho e o tempo de hoje.</li><li>Fica perto: a distância é curta, dá para ir andando todos os dias.</li><li>Confiram a rota antes do primeiro dia e saiam com folga.</li></ol></div>
       <div class="sec"><h2>Volta</h2></div>
@@ -167,7 +167,7 @@ const PAGES = {
     const secs = [['agenda', 'calendar-blank', 'Agenda'], ['jogos', 'trophy', 'Brasil'], ['premios', 'medal', 'Prêmios'], ['regras', 'list-checks', 'Regras']];
     if (g.maps) secs.push(['mapas', 'map-trifold', 'Mapas']);
     secs.push(['hino', 'music-notes', 'Hino']);
-    if (cur !== 'rl') secs.push(['elencos', 'users-three', 'Elencos']);
+    if (g.equipe?.length) secs.push(['elencos', 'users-three', 'Equipe']); else if (cur !== 'rl') secs.push(['elencos', 'users-three', 'Elencos']);
     const sec = secs.some(x => x[0] === compSec) ? compSec : 'agenda';
     const mods = keys.length > 1 ? `<div class="mods">${keys.map(k => { const x = DATA.comp.games[k]; return `<button class="mod ${cur === k ? 'on' : ''}" data-cgame="${k}" style="--m:${x.color};--mi:${x.ink}"><b>${x.name}</b><small>${x.dates}</small></button>`; }).join('')}</div>` : '';
     const tabs = `<nav class="csecs">${secs.map(([k, i, t]) => `<button data-csec="${k}" class="${sec === k ? 'on' : ''}">${ic(i, 1)}<span>${t}</span></button>`).join('')}</nav>`;
@@ -191,7 +191,7 @@ const PAGES = {
     if (sec === 'regras') body = `<div class="rules">${g.rules.map(([t, s, i]) => `<div class="rule"><i class="ph ph-${i}"></i><b>${esc(t)}</b><span>${esc(s)}</span></div>`).join('')}</div>`;
     if (sec === 'mapas') body = `<div class="sec"><h2>Grupos</h2></div><div class="maps">${g.maps.grupos.map(([n, img]) => `<div class="map" style="background-image:url('${img}')"><em>G</em><b>${esc(n)}</b></div>`).join('')}</div><div class="sec"><h2>Mata-mata · rotação</h2></div><div class="maps">${g.maps.mata.map(([n, img], i) => `<div class="map" style="background-image:url('${img}')"><em>${i + 1}</em><b>${esc(n)}</b></div>`).join('')}</div>`;
     if (sec === 'hino') body = `<div class="hino">${DATA.comp.hino.map(st => `<div class="${st.r ? 'rf' : 'est'}">${st.l.map(esc).join('<br>')}</div>`).join('')}</div><p class="note">Letra em domínio público.</p>`;
-    if (sec === 'elencos') body = g.elenco ? g.elenco.map(t => `<div class="card"><h3>${esc(t.name)}</h3><div class="pl">${t.players.map(p => `<span>${esc(p)}</span>`).join('')}</div></div>`).join('') : `<div class="soon">${ic('users-three', 1)}<b>Elencos chegam esta semana</b><small>Cada time com os jogadores.</small></div>`;
+    if (sec === 'elencos') body = g.equipe?.length ? `<div class="eq">${g.equipe.map(p => `<figure class="pc"><img src="${p.img}" alt="" loading="lazy"><figcaption><b>${esc(p.n)}</b><small>${esc(g.name)}</small></figcaption></figure>`).join('')}</div>` : g.elenco ? g.elenco.map(t => `<div class="card"><h3>${esc(t.name)}</h3><div class="pl">${t.players.map(p => `<span>${esc(p)}</span>`).join('')}</div></div>`).join('') : `<div class="soon">${ic('users-three', 1)}<b>Elencos chegam esta semana</b><small>Cada time com os jogadores.</small></div>`;
     return `${head('Competição', 'FIFAe Finals 2026 · Brasil em Tóquio', mods + tabs)}<div class="pad cwrap" style="--m:${g.color};--mi:${g.ink}"><p class="note" style="margin-top:4px">${esc(g.name)} · ${esc(g.group)} · Brasil</p>${body}</div>`;
   },
 

@@ -1,7 +1,7 @@
 // Competição do Brasil (FIFAe Finals 2026). Fontes: briefing oficial (horários em Tóquio, JST) e fifa.gg (jogos da fase de grupos, em horário de Brasília = JST − 12 h).
 // Sem nomes de jogadores aqui: os nomes ficam no acesso de cada pessoa (tools/build.mjs). Elencos de eFootball entram depois, em `elenco`.
 export const COMP = {
-  flags: {'Brasil': '🇧🇷', 'EUA': '🇺🇸', 'Alemanha': '🇩🇪', 'Omã': '🇴🇲', 'Holanda': '🇳🇱', 'Tchéquia': '🇨🇿', 'Jordânia': '🇯🇴', 'África do Sul': '🇿🇦', 'México': '🇲🇽', 'Madagascar': '🇲🇬', 'Türkiye': '🇹🇷', 'Japão': '🇯🇵', 'Arábia Saudita': '🇸🇦', 'Geórgia': '🇬🇪', 'Egito': '🇪🇬'},
+  flags: {'Brasil': 'br', 'EUA': 'us', 'Alemanha': 'de', 'Omã': 'om', 'Holanda': 'nl', 'Tchéquia': 'cz', 'Jordânia': 'jo', 'África do Sul': 'za', 'México': 'mx', 'Madagascar': 'mg', 'Turquia': 'tr', 'Japão': 'jp', 'Arábia Saudita': 'sa', 'Geórgia': 'ge', 'Egito': 'eg', 'Polônia': 'pl', 'Indonésia': 'id', 'Marrocos': 'ma', 'Peru': 'pe', 'Itália': 'it', 'Índia': 'in', 'Tunísia': 'tn', 'Argentina': 'ar', 'Tailândia': 'th'},
   tz: 'Horários em Tóquio (JST). Brasília é 12 horas a menos.',
   hino: [
    {
@@ -132,7 +132,7 @@ export const COMP = {
         { what: 'Semifinais', d: '12/01', jst: '17:30', brt: '05:30 (12/01)' },
         { what: 'Final', d: '12/01', jst: '20:30', brt: '08:30 (12/01)' },
       ],
-      format: ['8 times · melhor de 2', 'Top 2 → quartas', '3º a 6º → playoff', 'Mata-mata melhor de 7'],
+      format: [['Fase de grupos', '8 times por grupo'], ['Grupos', 'MD2'], ['Top 2', 'Quartas de final'], ['Top 3 a 6', 'Playoffs'], ['Mata-mata', 'MD7']],
       prizes: { total: 'US$ 250.000 · 16 times', items: [['1º', 'Campeão', 50000], ['2º', 'Vice', 30000], ['3º e 4º', 'Semifinalistas (2)', 25000, 2], ['5º a 8º', 'Quartas (4)', 15000, 4], ['9º a 12º', 'Perdedores do playoff (4)', 9000, 4], ['7º do grupo', '2 times', 6500, 2], ['8º do grupo', '2 times', 5500, 2]] },
       bracket: [
         ['Playoff · 12/01', [['B4', 'A5', '13:00', '01:00'], ['A3', 'B6', '13:00', '01:00'], ['A4', 'B5', '13:00', '01:00'], ['B3', 'A6', '13:00', '01:00']]],
@@ -144,11 +144,12 @@ export const COMP = {
         mata: [['Mannfield (Dusk)', 'maps/mannfield.jpg'], ['Forbidden Temple', 'maps/forbidden-temple.jpg'], ['Futura Garden (Night)', 'maps/futura-garden.jpg'], ['Utopia Coliseum (Dusk)', 'maps/utopia.jpg'], ['Sovereign Heights', 'maps/sovereign.jpg'], ['Neo Tokyo', 'maps/neo-tokyo.jpg'], ['Champions Field', 'maps/champions.jpg']] },
       rules: [['Contas', 'Steam ou Epic próprias', 'user'], ['Controle', 'Só com aprovação da FIFAe', 'game-controller'], ['Itens', 'Decalques da eSeleção. Nada de clubes', 'paint-brush'], ['Partidas', 'Árbitro e servidor LAN', 'shield-check'], ['Escalação', 'Não pode trocar', 'lock'], ['Tempo técnico', '1 por time no mata-mata (2 min)', 'timer']],
       elenco: null,
-      equipe: [{n:'Brunovisqui',img:'equipe/rl-brunovisqui.jpg'}, {n:'Diaz',img:'equipe/rl-diaz.jpg'}, {n:'yANXNZ',img:'equipe/rl-yanxnz.jpg'}, {n:'Swiftt',img:'equipe/rl-swiftt.jpg'}],
+      equipe: [{n:'Diaz',img:'equipe/rl-diaz.jpg'}, {n:'yANXNZ',img:'equipe/rl-yanxnz.jpg'}, {n:'Swiftt',img:'equipe/rl-swiftt.jpg'}, {n:'Brunovisqui',img:'equipe/rl-brunovisqui.jpg',coach:true}],
     },
     console: {
       name: 'eFootball Console', short: 'CON', dates: '12 a 18 jan', group: 'Grupo B', color: '#3fc31a', ink: '#fff',
-      teams: ['Brasil', 'México', 'Madagascar', 'Jordânia', 'Türkiye', 'Japão'],
+      teams: ['Brasil', 'México', 'Madagascar', 'Jordânia', 'Turquia', 'Japão'],
+      grupos: [['Grupo A', ['Arábia Saudita', 'Polônia', 'Indonésia', 'Marrocos', 'Peru', 'Itália']], ['Grupo B', ['Brasil', 'Japão', 'Turquia', 'Jordânia', 'Madagascar', 'México']]],
       agenda: [
         { d: '12/01', dia: 'Ter', ev: [['Chegada', 'airplane-in-flight', 'Conforme a passagem de cada pessoa']] },
         { d: '13/01', dia: 'Qua', ev: [['Aquecimento e conteúdo', 'video-camera'], ['16:30', 'megaphone', 'Briefing dos jogadores']] },
@@ -160,7 +161,7 @@ export const COMP = {
       ],
       games: [
         { r: 1, opp: 'Japão', jst: '18:00', brt: '06:00' },
-        { r: 2, opp: 'Türkiye', jst: '18:30', brt: '06:30' },
+        { r: 2, opp: 'Turquia', jst: '18:30', brt: '06:30' },
         { r: 3, opp: 'Jordânia', jst: '19:00', brt: '07:00' },
         { r: 4, opp: 'Madagascar', jst: '19:45', brt: '07:45' },
         { r: 5, opp: 'México', jst: '20:15', brt: '08:15' },
@@ -171,7 +172,7 @@ export const COMP = {
         { what: 'Semifinais', d: '17/01', jst: '20:00', brt: '08:00 (17/01)' },
         { what: 'Final', d: '17/01', jst: '21:30', brt: '09:30 (17/01)' },
       ],
-      format: ['6 times · jogo único', 'Top 2 → quartas', '3º a 6º → playoff', 'Mata-mata com gol de ouro'],
+      format: [['Fase de grupos', '6 times por grupo'], ['Grupos', 'Jogo único'], ['Top 2', 'Quartas de final'], ['Top 3 a 6', 'Playoffs'], ['Mata-mata', 'Gol de ouro']],
       prizes: { total: 'US$ 150.000 · 12 times', items: [['1º', 'Campeão', 45000], ['2º', 'Vice', 27000], ['3º e 4º', 'Semifinalistas (2)', 13500, 2], ['5º a 8º', 'Quartas (4)', 9000, 4], ['9º a 12º', 'Perdedores do playoff (4)', 3750, 4]] },
       bracket: [
         ['Playoff · 15/01', [['B4', 'A5', '21:30', '09:30'], ['A3', 'B6', '21:30', '09:30'], ['A4', 'B5', '21:30', '09:30'], ['B3', 'A6', '21:30', '09:30']]],
@@ -182,11 +183,12 @@ export const COMP = {
       maps: null,
       rules: [['Contas', 'As que a FIFAe fornece', 'user'], ['Draft', '3 chave + 12 ao vivo + 8 do pool = 23', 'users-three'], ['Convocação', 'Quem não foi sorteado = derrota e advertência', 'warning'], ['Partidas', 'Lobby criado pelo árbitro', 'shield-check'], ['Roupa', 'Só a aprovada, no palco e na sala', 'tshirt']],
       elenco: null,
-      equipe: [{n:'Thiago Avaré',img:'equipe/efb-avare.jpg'}, {n:'Henrykinho',img:'equipe/efb-henrykinho.jpg'}, {n:'João Victor',img:'equipe/efb-joaovictor.jpg'}],
+      equipe: [{n:'Henrykinho',img:'equipe/efb-henrykinho.jpg'}, {n:'João Victor',img:'equipe/efb-joaovictor.jpg'}, {n:'Thiago Avaré',img:'equipe/efb-avare.jpg',coach:true}],
     },
     mobile: {
       name: 'eFootball Mobile', short: 'MOB', dates: '12 a 18 jan', group: 'Grupo A', color: '#e6d22a', ink: '#1a1a1a',
       teams: ['Brasil', 'Arábia Saudita', 'México', 'Japão', 'Geórgia', 'Egito'],
+      grupos: [['Grupo A', ['Brasil', 'Japão', 'México', 'Geórgia', 'Arábia Saudita', 'Egito']], ['Grupo B', ['Índia', 'Tunísia', 'Turquia', 'Argentina', 'Jordânia', 'Tailândia']]],
       agenda: [
         { d: '12/01', dia: 'Ter', ev: [['Chegada', 'airplane-in-flight', 'Conforme a passagem de cada pessoa']] },
         { d: '13/01', dia: 'Qua', ev: [['Aquecimento e conteúdo', 'video-camera'], ['16:30', 'megaphone', 'Briefing dos jogadores']] },
@@ -209,7 +211,7 @@ export const COMP = {
         { what: 'Semifinais', d: '17/01', jst: '15:30', brt: '03:30 (17/01)' },
         { what: 'Final', d: '17/01', jst: '16:30', brt: '04:30 (17/01)' },
       ],
-      format: ['6 times · jogo único', 'Top 2 → quartas', '3º a 6º → playoff', 'Mata-mata com gol de ouro'],
+      format: [['Fase de grupos', '6 times por grupo'], ['Grupos', 'Jogo único'], ['Top 2', 'Quartas de final'], ['Top 3 a 6', 'Playoffs'], ['Mata-mata', 'Gol de ouro']],
       prizes: { total: 'US$ 150.000 · 12 times', items: [['1º', 'Campeão', 45000], ['2º', 'Vice', 27000], ['3º e 4º', 'Semifinalistas (2)', 13500, 2], ['5º a 8º', 'Quartas (4)', 9000, 4], ['9º a 12º', 'Perdedores do playoff (4)', 3750, 4]] },
       bracket: [
         ['Playoff · 16/01', [['B4', 'A5', '21:00', '09:00'], ['A3', 'B6', '21:00', '09:00'], ['A4', 'B5', '21:00', '09:00'], ['B3', 'A6', '21:00', '09:00']]],
@@ -220,7 +222,7 @@ export const COMP = {
       maps: null,
       rules: [['Celular', 'Fornecido pela FIFAe', 'device-mobile'], ['Contas', 'As que a FIFAe fornece', 'user'], ['Draft', '3 chave + 12 ao vivo + 8 do pool = 23', 'users-three'], ['Convocação', 'Quem não foi sorteado = derrota e advertência', 'warning'], ['Roupa', 'Só a aprovada, no palco e na sala', 'tshirt']],
       elenco: null,
-      equipe: [{n:'Thiago Avaré',img:'equipe/efb-avare.jpg'}, {n:'Rentão',img:'equipe/mob-rentao.jpg'}, {n:'Juninho',img:'equipe/mob-juninho.jpg'}],
+      equipe: [{n:'Rentão',img:'equipe/mob-rentao.jpg'}, {n:'Juninho',img:'equipe/mob-juninho.jpg'}, {n:'Thiago Avaré',img:'equipe/efb-avare.jpg',coach:true}],
     },
   },
 };

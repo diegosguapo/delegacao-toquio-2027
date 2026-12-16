@@ -55,6 +55,11 @@ ragtag_s|brecho|Tóquio|RAGTAG Shibuya|RAGTAG 渋谷|Shibuya|JR / Ginza|Brechó 
 second_sh|brecho|Tóquio|2nd Street Shibuya|セカンドストリート 渋谷|Shibuya|JR / Ginza|Segunda mão com bom preço.|
 sunshine|compras|Tóquio|Sunshine City (Aquário, Alpa)|サンシャインシティ|Higashi-Ikebukuro|Yurakucho (Y26) / JR Ikebukuro|Shopping com aquário na cobertura, Pokémon Center Mega Tokyo e lojas infantis.|Sunshine City, Tokyo
 bic_ikebukuro|compras|Tóquio|Bic Camera Ikebukuro|ビックカメラ池袋本店|Ikebukuro|JR (East Exit)|Loja principal da Bic Camera.|
+tower_sh|compras|Tóquio|Tower Records Shibuya|Tower Records Shibuya;タワーレコード 渋谷店|Shibuya|JR Yamanote / Ginza|Loja grande de discos, com vinis, CDs e merch musical.|
+diskunion_sh|compras|Tóquio|Disk Union Shibuya (Udagawa)|Disk Union Shibuya;ディスクユニオン 渋谷店|Shibuya|JR Yamanote|Vinis, CDs e fitas novos e usados, na rua Udagawa.|
+recofan_sh|compras|Tóquio|Recofan (Udagawa)|Recofan Shibuya;レコファン 渋谷|Shibuya|JR Yamanote|Vinis e CDs usados, na rua Udagawa.|
+manhattan_sh|compras|Tóquio|Manhattan Records (Udagawa)|Manhattan Records Shibuya;マンハッタンレコード 渋谷|Shibuya|JR Yamanote|Loja de discos na rua Udagawa.|
+hmv_rec_sh|compras|Tóquio|HMV record shop (Udagawa)|HMV record shop Shibuya;HMVレコードショップ渋谷|Shibuya|JR Yamanote|Discos, vinis e CDs na rua Udagawa.|
 yanaka|ponto|Tóquio|Yanaka Ginza|谷中銀座|Nippori|JR Yamanote|Rua de comércio antiga, clima de Tóquio tradicional.|Yanaka, Tokyo
 starbucks|doce|Tóquio|Starbucks Reserve Roastery|スターバックス リザーブ ロースタリー 東京|Naka-Meguro|Hibiya (H01) / Tokyu Toyoko|Cafeteria de 4 andares à beira do rio Meguro.|
 meatcheese|comida|Tóquio|Meat & Cheese Forne|ミートアンドチーズ フォルネ;Meat and Cheese Ark Forne|—|—|Restaurante da sua lista. Toque no mapa do iPhone para confirmar a unidade.|

@@ -1,0 +1,100 @@
+/* Tema CBF (base: telas-v7). Carregado depois do style.css: sobrescreve cores, fonte e tamanhos. */
+:root{
+  --bg:#001e73;--card:#0a2a85;--card2:#0c3396;--ink:#ffffff;--mut:#b9c8ec;--line:#2a4a9e;
+  --red:#ffcd00;--red-ink:#001e73;--indigo:#2f6fd6;--gold:#ffcd00;
+  --glass:rgba(0,21,90,.94);--shadow:0 10px 26px rgba(0,8,40,.35);
+  --serif:"Outfit",ui-sans-serif,system-ui,"Segoe UI",sans-serif;--r:18px;
+}
+body{font-family:"Outfit",ui-sans-serif,system-ui,"Segoe UI",sans-serif;font-weight:400;font-size:16px;background:#000b33}
+#page{background:var(--bg)}
+h1,h2,h3,b,strong{font-weight:700}
+h1,h2,h3{font-family:"Outfit",ui-sans-serif,system-ui,sans-serif;letter-spacing:-.01em}
+
+/* faixa tricolor no topo, como no v7 */
+.head{background:var(--glass);border-bottom:1px solid var(--line)}
+.head::before{content:"";position:absolute;left:0;right:0;top:0;height:5px;background:linear-gradient(90deg,#15a34a 0 33%,#ffcd00 33% 66%,#2f6fd6 66%)}
+.head h1{font-size:28px;font-weight:800}
+.head p{color:var(--mut);font-size:14px}
+
+/* cartões e botões */
+.card{border:1px solid var(--line);box-shadow:var(--shadow)}
+.btn{background:var(--card2);color:#fff;border:1px solid var(--line);min-height:48px;font-size:15px;font-weight:700;border-radius:14px}
+.btn.main{background:#ffcd00;color:#001e73;border-color:#ffcd00}
+.ic{background:rgba(255,255,255,.1);color:#ffcd00}
+.small,.mut{color:var(--mut)}
+.sec h2{font-size:22px;font-weight:800}
+.sec a{color:#ffcd00}
+
+/* início: foto do Fuji reduzida com degradê; voo e clima em destaque */
+.hero{min-height:min(40dvh,340px);padding-bottom:30px;background:linear-gradient(160deg,#0a2a85,#001e73)}
+.hero::after{background:linear-gradient(180deg,rgba(0,30,115,.1) 0%,rgba(0,30,115,.62) 58%,#001e73 100%)}
+.hero h1{font-size:clamp(42px,12vw,58px);font-weight:800}
+.hero .kana{font-size:12px;font-weight:300}
+.hero-sub{font-weight:300;font-size:14px}
+.count div{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2)}
+.count b{font-weight:800}
+.hero .hlogo{height:52px;right:16px}
+.lift .card:first-child{border:2px solid #ffcd00}
+.weather{margin:12px 0}
+.weather .card{background:linear-gradient(135deg,#0b3aa6,#0a2a85);border:2px solid #ffcd00}
+.weather i{color:#ffcd00}
+.comp-hero{border:2px solid #ffcd00}
+.comp-hero .kana{color:#ffcd00}
+
+/* explorar: blocos maiores */
+.tile{background:var(--card);border:1px solid var(--line);min-height:120px}
+.tile b{font-size:18px;font-weight:700}
+.tile small{color:var(--mut)}
+
+/* barra inferior no formato do v7 */
+#tabs{background:#00155a;border:1px solid var(--line);border-top:3px solid #ffcd00;border-radius:22px;box-shadow:0 -4px 18px rgba(0,8,40,.4)}
+#tabs a,#tabs button{color:var(--mut);font-size:12.5px;font-weight:300;min-height:56px}
+#tabs i{font-size:23px;width:30px;height:30px;border-radius:9px;background:#123a8f;display:grid;place-items:center;color:#fff}
+#tabs .on{background:transparent;color:#ffcd00;font-weight:800}
+#tabs .on i{background:#ffcd00;color:#001e73}
+
+/* competição: botões de modalidade centralizados */
+.mod{text-align:center;justify-content:center;align-items:center}
+
+/* equipe */
+.pc{background:var(--card);border:1px solid var(--line)}
+.pc figcaption b{font-weight:800}
+
+/* espaço entre a contagem e o cartão de boas-vindas */
+.count{margin-bottom:18px}
+
+/* bandeiras (imagens, para aparecer no Windows) */
+.flg{width:24px;height:16px;object-fit:cover;border-radius:3px;vertical-align:-3px;margin-right:6px;box-shadow:0 0 0 1px rgba(255,255,255,.25);display:inline-block}
+
+/* agenda: data em quadrado, dia de jogo em amarelo */
+.day{background:var(--card);border:1px solid var(--line);border-radius:18px;grid-template-columns:72px 1fr;margin:10px 0;box-shadow:none}
+.day.jogo{box-shadow:none;border-color:#ffcd00}
+.dd{background:var(--card2);color:#fff;border-right:1px solid var(--line)}
+.dd b{font-size:30px;font-weight:800}
+.dd small{font-size:11px;font-weight:300;color:var(--mut)}
+.day.jogo .dd{background:#ffcd00;color:#001e73}
+.day.jogo .dd small{color:#001e73;font-weight:700}
+.ev span{font-weight:400;color:var(--mut)}
+.ev b{font-weight:700}
+
+/* hino: versos normais, refrão em negrito, sem caixa */
+.hino .est{font-size:16px;font-weight:300;line-height:1.6;margin:0 0 14px}
+.hino .rf{font-size:16px;font-weight:800;line-height:1.6;margin:0 0 14px;background:none;box-shadow:none;border:0;border-left:0;padding:0;color:#fff}
+
+/* formato: caixas com o título e o valor */
+.fmtb{display:flex;flex-direction:column;gap:8px;margin-top:10px}
+.fst{background:var(--card);border:1px solid var(--line);border-left:6px solid var(--m,#ffcd00);border-radius:14px;padding:12px 14px;display:flex;flex-direction:column;gap:2px}
+.fst em{font-style:normal;font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--m,#ffcd00)}
+.fst b{font-size:17px;font-weight:700;color:#fff}
+
+/* cartão de competição alinhado com os demais na home */
+.comp-hero{margin:12px 0 0}
+
+/* aba Times: país recolhível com 23 vagas */
+.pais{background:var(--card);border:1px solid var(--line);border-radius:14px;margin:8px 0;padding:12px 14px}
+.pais summary{display:flex;align-items:center;gap:8px;cursor:pointer;list-style:none;font-weight:700}
+.pais summary::-webkit-details-marker{display:none}
+.pais summary small{margin-left:auto;color:var(--mut);font-weight:300}
+.jl{list-style:none;display:grid;gap:6px;margin-top:10px}
+.jl li{display:flex;align-items:center;gap:10px;font-size:14px;padding:8px 10px;border-radius:10px;background:var(--card2);color:var(--mut)}
+.jl li span{font-weight:800;color:var(--ink);min-width:24px}

@@ -13,6 +13,7 @@ export const SHOP = [
  {k:'eletro',t:'Eletrônicos',i:'camera',d:'Lojas grandes de Akihabara, Shinjuku e Ikebukuro. Confiram a voltagem e o tax-free.',ids:['yodobashi','bic_shinjuku','bic_yuraku','bic_ikebukuro','akiba'],chains:[]},
  {k:'anime',t:'Animes, mangás e games',i:'game-controller',d:'Figuras, cartas, jogos e pelúcias',ids:['nakano','superpotato','sunshine','charstreet','gundam','parco'],chains:[['Animate','アニメイト','Anime e mangá, figuras e merch oficial.'],['Mandarake','まんだらけ','Figuras, cartas e cultura pop de segunda mão.'],['Gamers','ゲーマーズ','Anime e games, sobretudo em Ikebukuro.'],['Sega','セガ','Máquinas de pelúcia e jogos de arcade.']]},
  {k:'carros',t:'Carros e acessórios',i:'car',d:'Autopeças, acessórios e revistas automotivas',ids:[],chains:[['Autobacs','オートバックス','Maior rede de acessórios e peças automotivas.'],['Yellow Hat','イエローハット','Peças, pneus e acessórios de carro.']]},
+ {k:'discos',t:'Discos e LPs',i:'disc',d:'Vinis, CDs e fitas, novos e usados',ids:['tower_sh','diskunion_sh','recofan_sh','manhattan_sh','hmv_rec_sh'],chains:[]},
  {k:'farmacia',t:'Farmácia',i:'first-aid-kit',ids:['matsukiyo'],chains:[['Matsumoto Kiyoshi','マツモトキヨシ','A rede de drogarias mais comum, costuma ter tax-free.'],['Sundrug','サンドラッグ','Preços bons em itens do dia a dia.'],['Welcia','ウエルシア','Muitas lojas, algumas 24h.']]},
  {k:'skin',t:'Skin care e maquiagem',i:'drop',ids:['cosme','loft','donki'],chains:[['Ainz & Tulpe','アインズ&トルペ','Cosméticos japoneses e coreanos.']]},
  {k:'roupas',t:'Roupas',i:'t-shirt',ids:['uniqlo_g','gu','takeshita','omotesando'],chains:[['Uniqlo','ユニクロ','Heattech para o frio.'],['GU','ジーユー','Moda barata.']]},
@@ -30,7 +31,7 @@ export const HOTEL = {
 
 // Local do evento: preencher quando o endereço for confirmado (lat/lng para a rota a pé)
 export const EVENT = {
- name:'Esports Tokyo Bay Studio', addr:'3-4-8 Ariake, Koto City, Tokyo 135-0063 (dentro do complexo Konami Creative Front Tokyo Bay)', query:'Konami Creative Front Tokyo Bay, 3-4-8 Ariake, Koto City, Tokyo 135-0063', note:'Pino aproximado: confirme a entrada no Google Maps antes de sair.', lat:35.629417, lng:139.796671, walkMin:null,
+ name:'esports TOKYO BAY studio', addr:'3-chome-4-10 Ariake, Koto City, Tokyo 135-0063', query:'esports TOKYO BAY studio, 3-chome-4-10 Ariake, Koto City, Tokyo 135-0063', note:'Local conferido no Google Maps. Confirme a entrada antes de sair.', lat:35.6306893, lng:139.7885263, walkMin:9,
  steps:[],
 };
 

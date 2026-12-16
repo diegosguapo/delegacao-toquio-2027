@@ -2018,5 +2018,35 @@
   "lat": 35.231049,
   "lng": 139.102493,
   "approx": true
+ },
+ "tower_sh": {
+  "lat": 35.6618899,
+  "lng": 139.7010954,
+  "osm": "Tower Records, 14, Jinnan 1, Shibuya",
+  "type": "manual (OSM)"
+ },
+ "diskunion_sh": {
+  "lat": 35.6612178,
+  "lng": 139.6970256,
+  "osm": "Disk Union, Udagawachō, Shibuya",
+  "type": "manual (OSM)"
+ },
+ "recofan_sh": {
+  "lat": 35.6614387,
+  "lng": 139.6976534,
+  "osm": "Recofan, Udagawachō, Shibuya",
+  "type": "manual (OSM)"
+ },
+ "manhattan_sh": {
+  "lat": 35.6625385,
+  "lng": 139.6969354,
+  "osm": "Manhattan Records, Udagawachō, Shibuya",
+  "type": "manual (OSM)"
+ },
+ "hmv_rec_sh": {
+  "lat": 35.6620213,
+  "lng": 139.6973395,
+  "osm": "HMV record shop, Udagawachō, Shibuya",
+  "type": "manual (OSM)"
  }
 }

@@ -30,7 +30,7 @@ export const HOTEL = {
 
 // Local do evento: preencher quando o endereço for confirmado (lat/lng para a rota a pé)
 export const EVENT = {
- name:'Esports Tokyo Bay Studio', addr:null, lat:null, lng:null, walkMin:null,
+ name:'Esports Tokyo Bay Studio', addr:'3-4-8 Ariake, Koto City, Tokyo 135-0063 (dentro do complexo Konami Creative Front Tokyo Bay)', query:'Konami Creative Front Tokyo Bay, 3-4-8 Ariake, Koto City, Tokyo 135-0063', note:'Pino aproximado: confirme a entrada no Google Maps antes de sair.', lat:35.629417, lng:139.796671, walkMin:null,
  steps:[],
 };
 

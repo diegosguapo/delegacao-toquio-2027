@@ -192,7 +192,7 @@ const PAGES = {
     if (sec === 'regras') body = `<div class="rules">${g.rules.map(([t, s, i]) => `<div class="rule"><i class="ph ph-${i}"></i><b>${esc(t)}</b><span>${esc(s)}</span></div>`).join('')}</div>`;
     if (sec === 'mapas') body = `<div class="sec"><h2>Grupos</h2></div><div class="maps">${g.maps.grupos.map(([n, img]) => `<div class="map" style="background-image:url('${img}')"><em>G</em><b>${esc(n)}</b></div>`).join('')}</div><div class="sec"><h2>Mata-mata · rotação</h2></div><div class="maps">${g.maps.mata.map(([n, img], i) => `<div class="map" style="background-image:url('${img}')"><em>${i + 1}</em><b>${esc(n)}</b></div>`).join('')}</div>`;
     if (sec === 'times') {
-      const pais = t => `<details class="pais"><summary>${fl(t)}<b>${esc(t)}</b><small>23 jogadores</small></summary><ol class="jl">${Array.from({ length: 23 }, (_, i) => { const nm = g.jogadores?.[t]?.[i]; return `<li><span>${i + 1}</span>${nm ? esc(nm) : 'Jogador em breve'}</li>`; }).join('')}</ol></details>`;
+      const pais = t => `<details class="pais"><summary>${fl(t)}<b>${esc(t)}</b><small>23 jogadores</small></summary><ol class="jl">${Array.from({ length: 23 }, (_, i) => { const nm = g.jogadores?.[t]?.[i]; return `<li${nm && i < 3 ? ' class="top"' : ''}><span>${i + 1}</span>${nm ? esc(nm) : 'Jogador em breve'}</li>`; }).join('')}</ol></details>`;
       body = (g.grupos || []).map(([G, teams]) => `<div class="sec"><h2>${G}</h2></div>${teams.map(pais).join('')}`).join('')
         + `<p class="note">Os nomes de cada país entram aqui assim que forem enviados.</p>`;
     }

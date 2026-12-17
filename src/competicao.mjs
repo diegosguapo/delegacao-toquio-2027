@@ -158,6 +158,12 @@ export const COMP = {
         'Madagascar': ['Alessandro Nesta', 'Patrick Vieira', 'Jan Koller'],
         'Japão': ['Patrick Vieira', 'Erling Haaland', 'Ruud Gullit'],
         'Jordânia': ['Alessandro Nesta', 'Ruud Gullit', 'Cristiano Ronaldo'],
+        'Polônia': ['Leonardo Bonucci', 'Ruud Gullit', 'Cristiano Ronaldo'],
+        'Itália': ['Frank Rijkaard', 'Alessandro Nesta', 'Ruud Gullit'],
+        'Indonésia': ['Frank Rijkaard', 'Patrick Vieira', 'Erling Haaland'],
+        'Marrocos': ['Frank Rijkaard', 'Ruud Gullit', 'Alessandro Del Piero'],
+        'Arábia Saudita': ['Patrick Vieira', 'Ruud Gullit', 'Cristiano Ronaldo'],
+        'Peru': ['Alessandro Nesta', 'Ruud Gullit', 'Alessandro Del Piero'],
       },
       agenda: [
         { d: '12/01', dia: 'Ter', ev: [['Chegada', 'airplane-in-flight', 'Conforme a passagem de cada pessoa']] },
@@ -198,6 +204,15 @@ export const COMP = {
       name: 'eFootball Mobile', short: 'MOB', dates: '12 a 18 jan', group: 'Grupo A', color: '#e6d22a', ink: '#1a1a1a',
       teams: ['Brasil', 'Arábia Saudita', 'México', 'Japão', 'Geórgia', 'Egito'],
       grupos: [['Grupo A', ['Brasil', 'Japão', 'México', 'Geórgia', 'Arábia Saudita', 'Egito']], ['Grupo B', ['Índia', 'Tunísia', 'Turquia', 'Argentina', 'Jordânia', 'Tailândia']]],
+      // Draft dos key players do Mobile (enviado pelo Diego). Os 3 primeiros de cada seleção aparecem em destaque.
+      jogadores: {
+        'Brasil': ['Alessandro Del Piero', 'Patrick Vieira', 'Cristiano Ronaldo'],
+        'México': ['Alessandro Nesta', 'Patrick Vieira', 'Kylian Mbappé'],
+        'Egito': ['Patrick Vieira', 'Kylian Mbappé', 'Cristiano Ronaldo'],
+        'Arábia Saudita': ['Ruud Gullit', 'Patrick Vieira', 'Frank Rijkaard'],
+        'Japão': ['Ruud Gullit', 'Patrick Vieira', 'Kylian Mbappé'],
+        'Geórgia': ['Paolo Maldini', 'Patrick Vieira', 'Cristiano Ronaldo'],
+      },
       agenda: [
         { d: '12/01', dia: 'Ter', ev: [['Chegada', 'airplane-in-flight', 'Conforme a passagem de cada pessoa']] },
         { d: '13/01', dia: 'Qua', ev: [['Aquecimento e conteúdo', 'video-camera'], ['16:30', 'megaphone', 'Briefing dos jogadores']] },

@@ -98,3 +98,5 @@ h1,h2,h3{font-family:"Outfit",ui-sans-serif,system-ui,sans-serif;letter-spacing:
 .jl{list-style:none;display:grid;gap:6px;margin-top:10px}
 .jl li{display:flex;align-items:center;gap:10px;font-size:14px;padding:8px 10px;border-radius:10px;background:var(--card2);color:var(--mut)}
 .jl li span{font-weight:800;color:var(--ink);min-width:24px}
+.jl li.top{color:var(--gold);font-weight:800}
+.jl li.top span{color:var(--ink)}

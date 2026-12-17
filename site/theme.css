@@ -100,3 +100,5 @@ h1,h2,h3{font-family:"Outfit",ui-sans-serif,system-ui,sans-serif;letter-spacing:
 .jl li span{font-weight:800;color:var(--ink);min-width:24px}
 .jl li.top{color:var(--gold);font-weight:800}
 .jl li.top span{color:var(--ink)}
+.jl li.next{color:#4ade80;font-weight:800}
+.jl li.next span{color:var(--ink)}

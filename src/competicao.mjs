@@ -150,8 +150,8 @@ export const COMP = {
       name: 'eFootball Console', short: 'CON', dates: '12 a 18 jan', group: 'Grupo B', color: '#3fc31a', ink: '#fff',
       teams: ['Brasil', 'México', 'Madagascar', 'Jordânia', 'Turquia', 'Japão'],
       grupos: [['Grupo A', ['Arábia Saudita', 'Polônia', 'Indonésia', 'Marrocos', 'Peru', 'Itália']], ['Grupo B', ['Brasil', 'Japão', 'Turquia', 'Jordânia', 'Madagascar', 'México']]],
-      // Nomes enviados pelo Diego (Grupo B). Os demais slots continuam "Jogador em breve".
-      jogadores: {
+      // Nomes originais enviados pelo Diego (amarelo). Os demais nomes ficam em verde.
+      destaque: {
         'Brasil': ['Alessandro Nesta', 'Patrick Vieira', 'Ruud Gullit'],
         'México': ['Jan Koller', 'Alessandro Nesta', 'Patrick Vieira'],
         'Turquia': ['Ruud Gullit', 'Frank Rijkaard', 'Alessandro Nesta'],
@@ -164,6 +164,21 @@ export const COMP = {
         'Marrocos': ['Frank Rijkaard', 'Ruud Gullit', 'Alessandro Del Piero'],
         'Arábia Saudita': ['Patrick Vieira', 'Ruud Gullit', 'Cristiano Ronaldo'],
         'Peru': ['Alessandro Nesta', 'Ruud Gullit', 'Alessandro Del Piero'],
+      },
+      // Elencos do draft do Console (15 de 23 por time, conforme as telas enviadas). Os demais slots continuam "Jogador em breve".
+      jogadores: {
+        'Brasil': ['Alessandro Nesta', 'Lilian Thuram', 'Dayot Upamecano', 'Lisandro Martínez', 'Virgil van Dijk', 'Patrick Vieira', 'Ronaldinho Gaúcho', 'Enzo Fernández', 'Wesley Sneijder', 'Johan Manzambi', 'Ruud Gullit', 'Alessandro Del Piero', 'Bebeto', 'Ferenc Puskás', 'Charles De Ketelaere'],
+        'México': ['Alessandro Nesta', 'Giorgio Chiellini', 'Cristian Romero', 'Patrick Vieira', 'Edgar Davids', 'Kagawa Shinji', 'Michael Olise', 'Aurélien Tchouaméni', 'Jan Koller', 'Kylian Mbappé', 'Lionel Messi', 'Luís Figo', 'Roberto Baggio', 'Romelu Lukaku', 'Cody Gakpo'],
+        'Turquia': ['Frank Rijkaard', 'Alessandro Nesta', 'Medhi Benatia', 'Watanabe Tsuyoshi', 'Giovanni Di Lorenzo', 'Jude Bellingham', 'Hasebe Makoto', 'Kaká', 'Tomáš Rosický', 'Sano Kaishu', 'Ruud Gullit', 'Romário', 'Neymar Jr', 'Julián Álvarez', 'Ruud van Nistelrooij'],
+        'Madagascar': ['Alessandro Nesta', 'Marcel Desailly', 'Cafu', 'G. van Bronckhorst', 'Taniguchi Shogo', 'Nakata Koji', 'Patrick Vieira', 'Franck Ribéry', 'David Beckham', 'Luka Modrić', 'Ito Junya', 'Ayyoub Bouaddi', 'Jan Koller', 'Harry Kane', 'Filippo Inzaghi'],
+        'Japão': ['Leonardo Bonucci', 'Ito Hiroki', 'Roberto Carlos', 'Manuel Akanji', 'Noussair Mazraoui', 'Patrick Vieira', 'Andrea Pirlo', 'Kenan Yıldız', 'Nakata Hidetoshi', 'Erling Haaland', 'Ruud Gullit', 'Ousmane Dembélé', 'Marco van Basten', 'James Rodríguez', 'Alexander Sørloth'],
+        'Jordânia': ['Alessandro Nesta', 'Paolo Maldini', 'Fabio Cannavaro', 'Merih Demiral', 'Nico O\'Reilly', 'Eden Hazard', 'Johan Cruyff', 'Pavel Nedvěd', 'Frank Lampard', 'Gennaro Gattuso', 'Paul Scholes', 'Leandro Trossard', 'Ruud Gullit', 'Cristiano Ronaldo', 'Michael Owen'],
+        'Polônia': ['Leonardo Bonucci', 'Giorgio Chiellini', 'Nico O\'Reilly', 'Merih Demiral', 'Riccardo Calafiori', 'Johan Cruyff', 'Enzo Fernández', 'Amadou Onana', 'Kenan Yıldız', 'Doan Ritsu', 'Cristiano Ronaldo', 'Ruud Gullit', 'Julián Álvarez', 'Ueda Ayase', 'Alexander Sørloth'],
+        'Itália': ['Alessandro Nesta', 'Frank Rijkaard', 'Paolo Maldini', 'Taniguchi Shogo', 'Ronaldinho Gaúcho', 'Andrea Pirlo', 'Adrien Rabiot', 'Steven Gerrard', 'Ruud Gullit', 'Romário', 'Roberto Baggio', 'Ousmane Dembélé', 'Ruud van Nistelrooij', 'Gonçalo Ramos', 'Charles De Ketelaere'],
+        'Indonésia': ['Frank Rijkaard', 'Marcel Desailly', 'Manuel Akanji', 'Giovanni Di Lorenzo', 'Patrick Vieira', 'Eden Hazard', 'Luka Modrić', 'Wesley Sneijder', 'Ayyoub Bouaddi', 'Kagawa Shinji', 'Erling Haaland', 'Marco van Basten', 'Michael Owen', 'Filippo Inzaghi', 'James Rodríguez'],
+        'Marrocos': ['Frank Rijkaard', 'Lilian Thuram', 'Cristian Romero', 'Ito Hiroki', 'Cafu', 'G. van Bronckhorst', 'Franck Ribéry', 'Pavel Nedvěd', 'Hasebe Makoto', 'Frank Lampard', 'Kaká', 'Alessandro Del Piero', 'Ruud Gullit', 'Lionel Messi', 'Cody Gakpo'],
+        'Arábia Saudita': ['Fabio Cannavaro', 'Dayot Upamecano', 'Watanabe Tsuyoshi', 'Matthijs de Ligt', 'Patrick Vieira', 'Rodrigo De Paul', 'Johan Manzambi', 'Gennaro Gattuso', 'Ito Junya', 'Mateo Kovačić', 'Cristiano Ronaldo', 'Ruud Gullit', 'Harry Kane', 'Neymar Jr', 'Ferenc Puskás'],
+        'Peru': ['Alessandro Nesta', 'Medhi Benatia', 'Lisandro Martínez', 'Virgil van Dijk', 'Jude Bellingham', 'Edgar Davids', 'Aurélien Tchouaméni', 'N\'Golo Kanté', 'Alessandro Del Piero', 'Ruud Gullit', 'Kylian Mbappé', 'Luís Figo', 'Jan Koller', 'Benjamin Šeško'],
       },
       agenda: [
         { d: '12/01', dia: 'Ter', ev: [['Chegada', 'airplane-in-flight', 'Conforme a passagem de cada pessoa']] },
@@ -206,6 +221,15 @@ export const COMP = {
       grupos: [['Grupo A', ['Brasil', 'Japão', 'México', 'Geórgia', 'Arábia Saudita', 'Egito']], ['Grupo B', ['Índia', 'Tunísia', 'Turquia', 'Argentina', 'Jordânia', 'Tailândia']]],
       // Draft dos key players do Mobile (enviado pelo Diego). Os 3 primeiros de cada seleção aparecem em destaque.
       jogadores: {
+        'Brasil': ['Alessandro Del Piero', 'Patrick Vieira', 'Cristiano Ronaldo'],
+        'México': ['Alessandro Nesta', 'Patrick Vieira', 'Kylian Mbappé'],
+        'Egito': ['Patrick Vieira', 'Kylian Mbappé', 'Cristiano Ronaldo'],
+        'Arábia Saudita': ['Ruud Gullit', 'Patrick Vieira', 'Frank Rijkaard'],
+        'Japão': ['Ruud Gullit', 'Patrick Vieira', 'Kylian Mbappé'],
+        'Geórgia': ['Paolo Maldini', 'Patrick Vieira', 'Cristiano Ronaldo'],
+      },
+      // Nomes originais enviados pelo Diego (amarelo). Os demais nomes ficam em verde.
+      destaque: {
         'Brasil': ['Alessandro Del Piero', 'Patrick Vieira', 'Cristiano Ronaldo'],
         'México': ['Alessandro Nesta', 'Patrick Vieira', 'Kylian Mbappé'],
         'Egito': ['Patrick Vieira', 'Kylian Mbappé', 'Cristiano Ronaldo'],

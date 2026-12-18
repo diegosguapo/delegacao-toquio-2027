@@ -227,6 +227,12 @@ export const COMP = {
         'Arábia Saudita': ['Frank Rijkaard', 'Fabio Cannavaro', 'Cafu', 'Nico O\'Reilly', 'Virgil van Dijk', 'Patrick Vieira', 'Gennaro Gattuso', 'Johan Manzambi', 'Luka Modrić', 'Arda Güler', 'Ruud Gullit', 'Harry Kane', 'Romário', 'Michael Owen', 'Gabriel Batistuta'],
         'Japão': ['Dayot Upamecano', 'Watanabe Tsuyoshi', 'Manuel Akanji', 'Djed Spence', 'Patrick Vieira', 'Eden Hazard', 'Sano Kaishu', 'Pavel Nedvěd', 'Kaká', 'Wesley Sneijder', 'Kylian Mbappé', 'Ruud Gullit', 'Ousmane Dembélé', 'Roberto Baggio', 'Ruud van Nistelrooij'],
         'Geórgia': ['Paolo Maldini', 'Lilian Thuram', 'Lisandro Martínez', 'Cristian Romero', 'Patrick Vieira', 'Edgar Davids', 'Ronaldinho Gaúcho', 'David Beckham', 'Kagawa Shinji', 'Ito Junya', 'Cristiano Ronaldo', 'Julián Álvarez', 'Ferenc Puskás', 'Ueda Ayase', 'Alexander Sørloth'],
+        'Turquia': ['Cristiano Ronaldo', 'Kylian Mbappé', 'Michael Owen', 'Gonçalo Ramos', 'Charles De Ketelaere', 'Eden Hazard', 'Ronaldinho Gaúcho', 'Michael Olise', 'Luka Modrić', 'Andrea Pirlo', 'Aurélien Tchouaméni', 'Noussair Mazraoui', 'Giovanni Di Lorenzo', 'Alessandro Nesta', 'Leonardo Bonucci'],
+        'Tunísia': ['Cristiano Ronaldo', 'Julián Álvarez', 'Alexander Sørloth', 'Filippo Inzaghi', 'Kaká', 'Pavel Nedvěd', 'Nakamura Keito', 'Adrien Rabiot', 'Patrick Vieira', 'Edgar Davids', 'Sano Kaishu', 'G. van Bronckhorst', 'Paolo Maldini', 'Dayot Upamecano', 'Merih Demiral'],
+        'Tailândia': ['Kylian Mbappé', 'Marco van Basten', 'Jan Koller', 'Romelu Lukaku', 'Jude Bellingham', 'Ito Junya', 'Franck Ribéry', 'Kagawa Shinji', 'David Beckham', 'Hasebe Makoto', 'Cafu', 'Marcel Desailly', 'Alessandro Nesta', 'Fabio Cannavaro', 'Taniguchi Shogo'],
+        'Argentina': ['Ruud Gullit', 'Erling Haaland', 'Lionel Messi', 'Roberto Baggio', 'Luís Figo', 'James Rodríguez', 'Wesley Sneijder', 'Kenan Yıldız', 'Steven Gerrard', 'Patrick Vieira', 'Gennaro Gattuso', 'Ferdi Kadıoğlu', 'Paolo Maldini', 'Cristian Romero', 'Lisandro Martínez'],
+        'Jordânia': ['Cristiano Ronaldo', 'Romário', 'Ferenc Puskás', 'Harry Kane', 'Ousmane Dembélé', 'Johan Manzambi', 'Kubo Takefusa', 'Nakata Hidetoshi', 'Enzo Fernández', 'Frank Lampard', 'Patrick Vieira', 'Lilian Thuram', 'Alessandro Nesta', 'Giorgio Chiellini', 'Watanabe Tsuyoshi'],
+        'Índia': ['Cristiano Ronaldo', 'Alessandro Del Piero', 'Ueda Ayase', 'Neymar Jr', 'Cody Gakpo', 'Johan Cruyff', 'Kevin De Bruyne', 'Leandro Trossard', 'Patrick Vieira', 'Ayyoub Bouaddi', 'Nico O\'Reilly', 'Virgil van Dijk', 'Frank Rijkaard', 'Medhi Benatia', 'Ito Hiroki'],
       },
       // Nomes originais enviados pelo Diego (amarelo). Os demais nomes ficam em verde.
       destaque: {
@@ -236,6 +242,12 @@ export const COMP = {
         'Arábia Saudita': ['Ruud Gullit', 'Patrick Vieira', 'Frank Rijkaard'],
         'Japão': ['Ruud Gullit', 'Patrick Vieira', 'Kylian Mbappé'],
         'Geórgia': ['Paolo Maldini', 'Patrick Vieira', 'Cristiano Ronaldo'],
+        'Turquia': ['Alessandro Nesta', 'Kylian Mbappé', 'Cristiano Ronaldo'],
+        'Tunísia': ['Paolo Maldini', 'Patrick Vieira', 'Cristiano Ronaldo'],
+        'Tailândia': ['Kylian Mbappé', 'Alessandro Nesta', 'Marcel Desailly'],
+        'Argentina': ['Ruud Gullit', 'Patrick Vieira', 'Paolo Maldini'],
+        'Jordânia': ['Alessandro Nesta', 'Patrick Vieira', 'Cristiano Ronaldo'],
+        'Índia': ['Cristiano Ronaldo', 'Virgil van Dijk', 'Patrick Vieira'],
       },
       agenda: [
         { d: '12/01', dia: 'Ter', ev: [['Chegada', 'airplane-in-flight', 'Conforme a passagem de cada pessoa']] },

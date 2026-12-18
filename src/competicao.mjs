@@ -219,14 +219,14 @@ export const COMP = {
       name: 'eFootball Mobile', short: 'MOB', dates: '12 a 18 jan', group: 'Grupo A', color: '#e6d22a', ink: '#1a1a1a',
       teams: ['Brasil', 'Arábia Saudita', 'México', 'Japão', 'Geórgia', 'Egito'],
       grupos: [['Grupo A', ['Brasil', 'Japão', 'México', 'Geórgia', 'Arábia Saudita', 'Egito']], ['Grupo B', ['Índia', 'Tunísia', 'Turquia', 'Argentina', 'Jordânia', 'Tailândia']]],
-      // Draft dos key players do Mobile (enviado pelo Diego). Os 3 primeiros de cada seleção aparecem em destaque.
+      // Elencos do draft do Mobile (15 de 23 por time, conforme as telas enviadas). Os demais slots continuam "Jogador em breve".
       jogadores: {
-        'Brasil': ['Alessandro Del Piero', 'Patrick Vieira', 'Cristiano Ronaldo'],
-        'México': ['Alessandro Nesta', 'Patrick Vieira', 'Kylian Mbappé'],
-        'Egito': ['Patrick Vieira', 'Kylian Mbappé', 'Cristiano Ronaldo'],
-        'Arábia Saudita': ['Ruud Gullit', 'Patrick Vieira', 'Frank Rijkaard'],
-        'Japão': ['Ruud Gullit', 'Patrick Vieira', 'Kylian Mbappé'],
-        'Geórgia': ['Paolo Maldini', 'Patrick Vieira', 'Cristiano Ronaldo'],
+        'Brasil': ['Leonardo Bonucci', 'Medhi Benatia', 'Giovanni Di Lorenzo', 'Roberto Carlos', 'Patrick Vieira', 'Enzo Fernández', 'Franck Ribéry', 'Tomáš Rosický', 'Steven Gerrard', 'Kenan Yıldız', 'Cristiano Ronaldo', 'Alessandro Del Piero', 'Lionel Messi', 'Fergus Tierney', 'Charles De Ketelaere'],
+        'México': ['Alessandro Nesta', 'Giorgio Chiellini', 'Noussair Mazraoui', 'Patrick Vieira', 'Andrea Pirlo', 'Michael Olise', 'Nakamura Keito', 'Hasebe Makoto', 'Kylian Mbappé', 'Erling Haaland', 'Neymar Jr', 'Luís Figo', 'Marco van Basten', 'Romelu Lukaku', 'Cody Gakpo'],
+        'Egito': ['Marcel Desailly', 'G. van Bronckhorst', 'Ito Hiroki', 'Patrick Vieira', 'Jude Bellingham', 'Johan Cruyff', 'Ayyoub Bouaddi', 'Frank Lampard', 'Leandro Trossard', 'Cristiano Ronaldo', 'Kylian Mbappé', 'Jan Koller', 'Filippo Inzaghi', 'James Rodríguez', 'Gonçalo Ramos'],
+        'Arábia Saudita': ['Frank Rijkaard', 'Fabio Cannavaro', 'Cafu', 'Nico O\'Reilly', 'Virgil van Dijk', 'Patrick Vieira', 'Gennaro Gattuso', 'Johan Manzambi', 'Luka Modrić', 'Arda Güler', 'Ruud Gullit', 'Harry Kane', 'Romário', 'Michael Owen', 'Gabriel Batistuta'],
+        'Japão': ['Dayot Upamecano', 'Watanabe Tsuyoshi', 'Manuel Akanji', 'Djed Spence', 'Patrick Vieira', 'Eden Hazard', 'Sano Kaishu', 'Pavel Nedvěd', 'Kaká', 'Wesley Sneijder', 'Kylian Mbappé', 'Ruud Gullit', 'Ousmane Dembélé', 'Roberto Baggio', 'Ruud van Nistelrooij'],
+        'Geórgia': ['Paolo Maldini', 'Lilian Thuram', 'Lisandro Martínez', 'Cristian Romero', 'Patrick Vieira', 'Edgar Davids', 'Ronaldinho Gaúcho', 'David Beckham', 'Kagawa Shinji', 'Ito Junya', 'Cristiano Ronaldo', 'Julián Álvarez', 'Ferenc Puskás', 'Ueda Ayase', 'Alexander Sørloth'],
       },
       // Nomes originais enviados pelo Diego (amarelo). Os demais nomes ficam em verde.
       destaque: {

@@ -29,6 +29,8 @@ const shared = { places, info: { depart: '2027-01-11T00:00:00+09:00', hotel: X.H
 fs.writeFileSync(new URL('../site/data.enc.json', import.meta.url), JSON.stringify({ v: 2, box: encRaw(K, Buffer.from(JSON.stringify(shared))).toString('base64') }));
 
 for (const n of ['tokyo']) fs.writeFileSync(new URL(`../site/metro-${n}.enc`, import.meta.url), encRaw(K, fs.readFileSync(new URL(`../src/metro-${n}.jpg`, import.meta.url))));
+// cartilha de terremoto (PDF fora do repositório): cifrada com K, como o metrô. Uso: CARTILHA=/caminho/cartilha.pdf
+if (process.env.CARTILHA) fs.writeFileSync(new URL('../site/cartilha.enc', import.meta.url), encRaw(K, fs.readFileSync(process.env.CARTILHA)));
 
 // acesso: uma entrada por código; a senha abre a sua entrada (PBKDF2 uma vez, depois testa cada entrada)
 const salt = crypto.randomBytes(16), iter = 600000;

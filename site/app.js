@@ -240,6 +240,9 @@ const PAGES = {
       ${passos.map(([t, d], i) => `<div class="card" style="margin-bottom:10px;display:flex;gap:12px;align-items:flex-start"><b style="font-size:20px;min-width:26px">${i + 1}</b><div><b>${t}</b><p class="small" style="margin:4px 0 0">${d}</p></div></div>`).join('')}
       <p class="note">Confira os detalhes no próprio site: ele pode mudar. Em caso de dúvida, fale com o Diego.</p></div>`;
   },
+  cartilha() {
+    return `${head('Cartilha de terremoto', 'Guia prático para a delegação')}<div class="pad"><div class="card" style="margin-top:14px;text-align:center;padding:22px 16px"><p style="margin:0 0 14px">Antes de viajar, configure os alertas e reconheça a saída do hotel. Durante o tremor, abaixe, cubra e segure-se. Salve o PDF no celular para consultar offline.</p><button class="btn" data-cart>${ic('file-pdf')} Abrir cartilha (PDF)</button><p class="mut small" id="cartMsg"></p></div></div>`;
+  },
   seguro() {
     if (!ME.sk) return `${head('Seguro viagem', 'Seu seguro ainda não está cadastrado.')}<div class="pad"><p class="note" style="margin-top:14px">Quando o seguro chegar, ele aparece aqui. Se tiver dúvida, fale com o Diego.</p></div>`;
     return `${head('Seguro viagem', 'Seu seguro, só para você')}<div class="pad"><div class="card" style="margin-top:14px;text-align:center;padding:22px 16px"><p style="margin:0 0 14px">Abra o PDF do seu seguro e salve no celular para ter sempre à mão no Japão.</p><button class="btn" data-seg>${ic('file-pdf')} Abrir seguro (PDF)</button><p class="mut small" id="segMsg"></p></div></div>`;
@@ -442,7 +445,7 @@ function sheet(id) {
     </div>`);
 }
 function menu() {
-  const items = [['competicao', 'medal', 'Competição'], ['inicio', 'house', 'Início'], ['evento', 'trophy', 'Evento'], ['viagem', 'ticket', 'Viagem'], ['seguro', 'shield-check', 'Seguro viagem'], ['visitjapan', 'qr-code', 'Visit Japan Web'], ['mapa', 'map-trifold', 'Mapa'], ['metro', 'train-simple', 'Metrô'], ['restaurantes', 'bowl-steam', 'Restaurantes'], ['compras', 'shopping-bag', 'Compras'], ['tradutor', 'translate', 'Tradutor'], ['frases', 'chats-circle', 'Frases'], ['moeda', 'currency-jpy', 'Conversor'], ['clima', 'cloud-sun', 'Tempo'], ['lugares', 'magnifying-glass', 'Buscar']];
+  const items = [['competicao', 'medal', 'Competição'], ['inicio', 'house', 'Início'], ['evento', 'trophy', 'Evento'], ['viagem', 'ticket', 'Viagem'], ['seguro', 'shield-check', 'Seguro viagem'], ['cartilha', 'warning', 'Cartilha terremoto'], ['visitjapan', 'qr-code', 'Visit Japan Web'], ['mapa', 'map-trifold', 'Mapa'], ['metro', 'train-simple', 'Metrô'], ['restaurantes', 'bowl-steam', 'Restaurantes'], ['compras', 'shopping-bag', 'Compras'], ['tradutor', 'translate', 'Tradutor'], ['frases', 'chats-circle', 'Frases'], ['moeda', 'currency-jpy', 'Conversor'], ['clima', 'cloud-sun', 'Tempo'], ['lugares', 'magnifying-glass', 'Buscar']];
   show(`<div class="body"><h2>Menu</h2><nav class="menu">${items.map(([r, i, t]) => `<a href="#/${r}" data-close><span class="ic">${ic(i, 1)}</span>${t}</a>`).join('')}</nav><div class="row"><button class="btn full" data-close>Fechar</button></div></div>`);
 }
 
@@ -492,6 +495,16 @@ document.addEventListener('click', async e => {
       const url = URL.createObjectURL(new Blob([plain], { type: 'application/pdf' }));
       if (w) w.location.href = url; else location.href = url;
     } catch { if (w) w.close(); if (msg) msg.textContent = 'Não foi possível abrir o seguro. Conecte-se à internet e tente de novo.'; }
+  }
+  else if (d.cart !== undefined) {
+    // mesmo padrão do seguro: abre a janela antes (evita bloqueio de pop-up) e decifra com a chave do conteúdo
+    const w = window.open('', '_blank'), msg = $('#cartMsg');
+    try {
+      const buf = await (await fetch('cartilha.enc')).arrayBuffer();
+      const plain = await crypto.subtle.decrypt({ name: 'AES-GCM', iv: buf.slice(0, 12) }, KEY, buf.slice(12));
+      const url = URL.createObjectURL(new Blob([plain], { type: 'application/pdf' }));
+      if (w) w.location.href = url; else location.href = url;
+    } catch { if (w) w.close(); if (msg) msg.textContent = 'Não foi possível abrir a cartilha. Conecte-se à internet e tente de novo.'; }
   }
   else if (d.cgame) { compTab = d.cgame; render(true); }
   else if (d.csec) { compSec = d.csec; render(true); }

@@ -373,6 +373,13 @@
    }
   ]
  },
+ "kenbox": {
+  "lat": 35.69122,
+  "lng": 139.70383,
+  "approx": true,
+  "osm": "Shinjuku-sanchome (centro do bairro); endereço exato 3-33-10 não geocodificado",
+  "exits": []
+ },
  "superpotato": {
   "lat": 35.699371,
   "lng": 139.770741,

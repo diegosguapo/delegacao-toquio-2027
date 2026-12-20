@@ -12,7 +12,7 @@ export const FOOD = [
 export const SHOP = [
  {k:'eletro',t:'Eletrônicos',i:'camera',d:'Lojas grandes de Akihabara, Shinjuku e Ikebukuro. Confiram a voltagem e o tax-free.',ids:['yodobashi','bic_shinjuku','bic_yuraku','bic_ikebukuro','akiba'],chains:[]},
  {k:'anime',t:'Animes, mangás e games',i:'game-controller',d:'Figuras, cartas, jogos e pelúcias',ids:['nakano','superpotato','sunshine','charstreet','gundam','parco'],chains:[['Animate','アニメイト','Anime e mangá, figuras e merch oficial.'],['Mandarake','まんだらけ','Figuras, cartas e cultura pop de segunda mão.'],['Gamers','ゲーマーズ','Anime e games, sobretudo em Ikebukuro.'],['Sega','セガ','Máquinas de pelúcia e jogos de arcade.']]},
- {k:'carros',t:'Carros e acessórios',i:'car',d:'Autopeças, acessórios e revistas automotivas',ids:[],chains:[['Autobacs','オートバックス','Maior rede de acessórios e peças automotivas.'],['Yellow Hat','イエローハット','Peças, pneus e acessórios de carro.']]},
+ {k:'carros',t:'Carros e acessórios',i:'car',d:'Autopeças, acessórios e miniaturas de carros',ids:['kenbox'],chains:[['Autobacs','オートバックス','Maior rede de acessórios e peças automotivas.'],['Yellow Hat','イエローハット','Peças, pneus e acessórios de carro.']]},
  {k:'discos',t:'Discos e LPs',i:'disc',d:'Vinis, CDs e fitas, novos e usados',ids:['tower_sh','diskunion_sh','recofan_sh','manhattan_sh','hmv_rec_sh'],chains:[]},
  {k:'farmacia',t:'Farmácia',i:'first-aid-kit',ids:['matsukiyo'],chains:[['Matsumoto Kiyoshi','マツモトキヨシ','A rede de drogarias mais comum, costuma ter tax-free.'],['Sundrug','サンドラッグ','Preços bons em itens do dia a dia.'],['Welcia','ウエルシア','Muitas lojas, algumas 24h.']]},
  {k:'skin',t:'Skin care e maquiagem',i:'drop',ids:['cosme','loft','donki'],chains:[['Ainz & Tulpe','アインズ&トルペ','Cosméticos japoneses e coreanos.']]},

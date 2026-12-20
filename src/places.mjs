@@ -18,6 +18,7 @@ shimura|compras|Tóquio|Shimura Shoten (doces)|志村商店 上野|Okachimachi|J
 akiba|compras|Tóquio|Akihabara Electric Town|秋葉原駅|Akihabara|JR Yamanote / Hibiya (H16)|Eletrônicos, games, figures e arcades.|Akihabara
 yodobashi|compras|Tóquio|Yodobashi Akiba|ヨドバシAkiba;ヨドバシカメラ マルチメディアAkiba|Akihabara|JR (saída Showa-dori) / Hibiya|Loja gigante de eletrônicos. Leve passaporte para o tax-free.|
 superpotato|compras|Tóquio|Super Potato (games retrô)|スーパーポテト 秋葉原|Akihabara|JR Yamanote|Games e consoles antigos, com fliperama no último andar.|
+kenbox|compras|Tóquio|Minicar Shop Kenbox (Shinjuku Moliere)|ミニカーショップ ケンボックス|Shinjuku-sanchome|Marunouchi (M08)|Miniaturas de carros: Tomica, MINI GT e Tarmac. B2F do Shinjuku Moliere, 3-33-10 Shinjuku.|
 hitomi|ponto|Tóquio|Hitomi Tattoo Studio|Hitomi Tattoo Studio Tokyo|—|—|Estúdio da sua lista. Agende antes e confirme o endereço com eles.|
 meiji|ponto|Tóquio|Meiji Jingu|明治神宮 本殿;明治神宮|Harajuku / Meiji-jingumae|JR Yamanote / Chiyoda (C03)|Santuário no meio de uma floresta, abre ao nascer do sol.|Meiji Shrine
 takeshita|compras|Tóquio|Takeshita Street|竹下通り|Harajuku|JR Yamanote|Rua jovem: crepes, moda kawaii e lojas de acessórios.|Takeshita Street

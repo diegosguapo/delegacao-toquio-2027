@@ -1,5 +1,5 @@
 // app: rede primeiro (atualiza quando houver internet); fotos, mapas e bibliotecas: cache primeiro
-const V = 'delegacao-v35';
+const V = 'delegacao-v36';
 const SHELL = ['./', 'index.html', 'style.css', 'app.js', 'access.json', 'data.enc.json', 'metro-tokyo.enc', 'logo-white.png', 'fuji.jpg', 'manifest.webmanifest', 'icon.png?v=3',
   'https://unpkg.com/leaflet@1.9.4/dist/leaflet.css',
   'https://unpkg.com/@phosphor-icons/web@2.1.1/src/regular/style.css', 'https://unpkg.com/@phosphor-icons/web@2.1.1/src/fill/style.css',

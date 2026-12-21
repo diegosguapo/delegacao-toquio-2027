@@ -144,7 +144,7 @@ export const COMP = {
         mata: [['Mannfield (Dusk)', 'maps/mannfield.jpg'], ['Forbidden Temple', 'maps/forbidden-temple.jpg'], ['Futura Garden (Night)', 'maps/futura-garden.jpg'], ['Utopia Coliseum (Dusk)', 'maps/utopia.jpg'], ['Sovereign Heights', 'maps/sovereign.jpg'], ['Neo Tokyo', 'maps/neo-tokyo.jpg'], ['Champions Field', 'maps/champions.jpg']] },
       rules: [['Contas', 'Steam ou Epic próprias', 'user'], ['Controle', 'Só com aprovação da FIFAe', 'game-controller'], ['Itens', 'Decalques da eSeleção. Nada de clubes', 'paint-brush'], ['Partidas', 'Árbitro e servidor LAN', 'shield-check'], ['Escalação', 'Não pode trocar', 'lock'], ['Tempo técnico', '1 por time no mata-mata (2 min)', 'timer']],
       elenco: null,
-      equipe: [{n:'Diaz',img:'equipe/rl-diaz.jpg'}, {n:'yANXNZ',img:'equipe/rl-yanxnz.jpg'}, {n:'Swiftt',img:'equipe/rl-swiftt.jpg'}, {n:'Brunovisqui',img:'equipe/rl-brunovisqui.jpg',coach:true}],
+      equipe: [{n:'Diaz',img:'equipe/rl-diaz.jpg'}, {n:'KV1',img:'equipe/rl-kv1.jpg'}, {n:'Swiftt',img:'equipe/rl-swiftt.jpg'}, {n:'Brunovisqui',img:'equipe/rl-brunovisqui.jpg',coach:true}],
     },
     console: {
       name: 'eFootball Console', short: 'CON', dates: '12 a 18 jan', group: 'Grupo B', color: '#3fc31a', ink: '#fff',

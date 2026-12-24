@@ -18,7 +18,7 @@ export const SHOP = [
  {k:'skin',t:'Skin care e maquiagem',i:'drop',ids:['cosme','loft','donki'],chains:[['Ainz & Tulpe','アインズ&トルペ','Cosméticos japoneses e coreanos.']]},
  {k:'roupas',t:'Roupas',i:'t-shirt',ids:['uniqlo_g','gu','takeshita','omotesando'],chains:[['Uniqlo','ユニクロ','Heattech para o frio.'],['GU','ジーユー','Moda barata.']]},
  {k:'brecho',t:'Brechós premium',i:'handbag',ids:['komehyo_g','komehyo_s','ragtag_h','ragtag_s','kindal_h','daikokuya','second_s','second_sh','shimokita','nyjoe'],chains:[]},
- {k:'casa',t:'Papelaria, cozinha e presentes',i:'gift',ids:['itoya','kappabashi','nakamise','loft','ameyoko','shimura'],chains:[['Daiso','ダイソー','Loja de ¥100.'],['3COINS','スリーコインズ','Acessórios fofos a preço fixo.'],['Don Quijote','ドン・キホーテ','De tudo, até tarde.']]},
+ {k:'casa',t:'Papelaria, cozinha e presentes',i:'gift',ids:['itoya','kappabashi','nakamise','loft','ameyoko','shimura'],chains:[['BEAMS JAPAN','ビームス ジャパン','Loja de moda com artigos e presentes japoneses, em Shinjuku.'],['Daiso','ダイソー','Loja de ¥100.'],['3COINS','スリーコインズ','Acessórios fofos a preço fixo.'],['Don Quijote','ドン・キホーテ','De tudo, até tarde.']]},
 ];
 
 // Hotel da delegação: vale para todos (as datas de cada pessoa estão no cadastro cifrado)

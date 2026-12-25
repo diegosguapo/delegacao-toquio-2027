@@ -373,6 +373,20 @@
    }
   ]
  },
+ "sushikin_umeda": {
+  "lat": 34.7028,
+  "lng": 135.5003,
+  "approx": true,
+  "osm": "Whity Umeda (galeria); coordenada aproximada informada pelo roteiro",
+  "exits": []
+ },
+ "sushikin_tenma": {
+  "lat": 34.7066,
+  "lng": 135.5122,
+  "approx": true,
+  "osm": "Tenjinbashi 5-7-28 (Tenma); coordenada aproximada informada pelo roteiro",
+  "exits": []
+ },
  "kenbox": {
   "lat": 35.69122,
   "lng": 139.70383,

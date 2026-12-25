@@ -2,7 +2,7 @@
 export const FOOD = [
  {k:'wagyu',t:'Wagyu e carnes',i:'cow',d:'Carne premium para o grupo',ids:['imahan','gyukatsu'],chains:[]},
  {k:'ramen',t:'Ramen e tsukemen',i:'bowl-steam',d:'Caldo quente para o inverno',ids:['ichiran','afuri','fuunji'],chains:[]},
- {k:'sushi',t:'Sushi e peixe',i:'fish',d:'Mercado e esteira',ids:['toyosu','tsukiji','midori','zanmai','hanamaru'],chains:[['Sushiro','スシロー','Sushi de esteira barato, pedido por tablet.'],['Uobei','魚べい','Sushi que chega de "trem" na sua mesa.']]},
+ {k:'sushi',t:'Sushi e peixe',i:'fish',d:'Mercado e esteira',ids:['toyosu','tsukiji','midori','zanmai','hanamaru','sushikin_umeda','sushikin_tenma'],chains:[['Sushiro','スシロー','Sushi de esteira barato, pedido por tablet.'],['Uobei','魚べい','Sushi que chega de "trem" na sua mesa.']]},
  {k:'trad',t:'Tradicional japonês',i:'bowl-food',d:'Tempura, enguia, tonkatsu, soba e mercados',ids:['tempura','tsunahachi','maisen','hatsuhana','omoide','meatcheese'],chains:[['Ootoya','大戸屋','Refeição caseira em bandeja, preço justo.'],['Yayoiken','やよい軒','Teishoku com arroz à vontade.']]},
  {k:'moti',t:'Moti e doces',i:'cookie',d:'Doces para levar',ids:['asakusamochi','milkbar','flippers'],chains:[]},
  {k:'matcha',t:'Matcha e cafés',i:'coffee',d:'Chá verde e café bom',ids:['suzukien','matcha_ginza','starbucks'],chains:[]},

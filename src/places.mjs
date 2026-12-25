@@ -84,6 +84,8 @@ hk_jinja|ponto|Hakone|Santuário de Hakone (torii no lago)|箱根神社|Moto-Hak
 midori|comida|Tóquio|Sushi no Midori (Shibuya)|渋谷マークシティ|Shibuya|JR / Ginza|Sushi farto a bom preço, no Shibuya Mark City. Fila comum.|
 zanmai|comida|Tóquio|Sushizanmai Honten (Tsukiji)|すしざんまい 本店;築地四丁目|Tsukiji|Hibiya (H11)|Rede famosa pelo atum, com cardápio de fotos.|
 hanamaru|comida|Tóquio|Nemuro Hanamaru (Ginza)|東急プラザ銀座|Ginza|Ginza / Marunouchi|Sushi de esteira com peixe de Hokkaido, no Tokyu Plaza Ginza.|
+sushikin_umeda|comida|Osaka|Sushi Kin Umeda (Whity Umeda)|梅田酒場 すし金 ホワイティうめだ店|Umeda|JR Osaka Loop / Midosuji (M16)|Sushi Kin na galeria Whity Umeda. Geralmente sem reserva; abre por volta das 11h e fecha às 22h.|
+sushikin_tenma|comida|Osaka|Sushi Kin Tenma (matriz)|天満酒場 すし金|Tenma|JR Osaka Loop|Matriz da rede Sushi Kin, em Tenma (Kita-ku). Confirmar o horário no dia.|
 tsunahachi|comida|Tóquio|Tsunahachi (tempura, Shinjuku)|つな八 総本店;新宿つな八|Shinjuku|JR / Marunouchi|Casa tradicional de tempura de peixe e camarão.|
 maisen|comida|Tóquio|Tonkatsu Maisen (Aoyama)|まい泉 青山本店;まい泉|Omotesando|Ginza / Chiyoda|Porco empanado macio, ótimo para quem não quer peixe.|
 hatsuhana|comida|Hakone|Hatsuhana (soba, Hakone-Yumoto)|はつ花;箱根町湯本635|Hakone-Yumoto|Odakyu / Tozan|Soba artesanal perto da estação.|

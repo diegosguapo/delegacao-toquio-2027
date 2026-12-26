@@ -6,6 +6,7 @@ import fs from 'node:fs'; import crypto from 'node:crypto';
 import { RAW } from '../src/places.mjs';
 import * as X from '../src/extra.mjs';
 import { COMP } from '../src/competicao.mjs';
+import { agendaComVoos } from '../src/agenda.mjs';
 
 const PEOPLE = process.env.PEOPLE; if (!PEOPLE) throw new Error('defina PEOPLE=caminho/people.json (fora do repositório)');
 const people = JSON.parse(fs.readFileSync(PEOPLE, 'utf8'));
@@ -25,7 +26,7 @@ const K = crypto.randomBytes(32);                          // chave do conteúdo
 const encRaw = (key, buf) => { const iv = crypto.randomBytes(12), c = crypto.createCipheriv('aes-256-gcm', key, iv);
   return Buffer.concat([iv, c.update(buf), c.final(), c.getAuthTag()]); };  // iv(12) + cifrado + tag
 
-const shared = { places, info: { depart: '2027-01-11T00:00:00+09:00', hotel: X.HOTEL, event: X.EVENT }, food: X.FOOD, shop: X.SHOP, transfers: X.TRANSFERS, phrases: X.PHRASES, comp: COMP };
+const shared = { places, info: { depart: '2027-01-11T00:00:00+09:00', hotel: X.HOTEL, event: X.EVENT }, food: X.FOOD, shop: X.SHOP, transfers: X.TRANSFERS, phrases: X.PHRASES, comp: COMP, agenda: { days: agendaComVoos(people) } };
 fs.writeFileSync(new URL('../site/data.enc.json', import.meta.url), JSON.stringify({ v: 2, box: encRaw(K, Buffer.from(JSON.stringify(shared))).toString('base64') }));
 
 for (const n of ['tokyo']) fs.writeFileSync(new URL(`../site/metro-${n}.enc`, import.meta.url), encRaw(K, fs.readFileSync(new URL(`../src/metro-${n}.jpg`, import.meta.url))));

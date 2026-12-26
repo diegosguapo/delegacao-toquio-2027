@@ -12,7 +12,7 @@ const CATS = {
 
 let DATA, P, KEY, ME, map, layer, meMarker, metroMap, heroTimer;
 let compTab = 'rl', compSec = 'agenda', tripTab = 'voos', tripWho = null, phraseCat = 'basico', cat = 'all', metroCity = 'tokyo';
-let rate = JSON.parse(store.get('rate') || 'null'), weather = null;
+let rate = JSON.parse(store.get('rate') || 'null'), weather = null, agendaDay = null;
 
 /* ---------- acesso: cada código abre a própria entrada ---------- */
 const deriveFrom = async (pass, acc) => {
@@ -75,19 +75,19 @@ const PAGES = {
   inicio() {
     const left = Math.max(0, new Date(DATA.info.depart) - Date.now());
     const slides = ['fuji.jpg'];
-    const tiles = [['evento', 'trophy', 'Evento', 'Local e caminho a pé', '戦', '#c13526'], ['mapa', 'map-trifold', 'Mapa', `${DATA.places.length} lugares`, '地', '#2f7d52'], ['metro', 'train-simple', 'Metrô', 'Tóquio', '駅', '#1d7fb8'], ['restaurantes', 'bowl-steam', 'Restaurantes', 'Por estilo', '食', '#c26a12'], ['compras', 'shopping-bag', 'Compras', 'Eletrônicos, anime, games, carros', '買', '#1f7391'], ['viagem', 'ticket', 'Viagem', 'Voos, hotel e traslados', '旅', '#5468b0'], ['tradutor', 'translate', 'Tradutor', 'Placas e textos', '訳', '#71459c'], ['frases', 'chats-circle', 'Frases', 'Fale japonês', '話', '#b0453c'], ['moeda', 'currency-jpy', 'Conversor', 'Iene → Real', '円', '#a9771b'], ['clima', 'cloud-sun', 'Tempo', 'Previsão da semana', '天', '#1d7fb8']];
+    const tiles = [['agenda', 'calendar-dots', 'Agenda diária', 'Dia a dia da delegação: treinos, traslados, refeições e jogos', '日', '#b8860b', 'wide'], ['evento', 'trophy', 'Evento', 'Local e caminho a pé', '戦', '#c13526'],['mapa', 'map-trifold', 'Mapa', `${DATA.places.length} lugares`, '地', '#2f7d52'], ['metro', 'train-simple', 'Metrô', 'Tóquio', '駅', '#1d7fb8'], ['restaurantes', 'bowl-steam', 'Restaurantes', 'Por estilo', '食', '#c26a12'], ['compras', 'shopping-bag', 'Compras', 'Eletrônicos, anime, games, carros', '買', '#1f7391'], ['viagem', 'ticket', 'Viagem', 'Voos, hotel e traslados', '旅', '#5468b0'], ['tradutor', 'translate', 'Tradutor', 'Placas e textos', '訳', '#71459c'], ['frases', 'chats-circle', 'Frases', 'Fale japonês', '話', '#b0453c'], ['moeda', 'currency-jpy', 'Conversor', 'Iene → Real', '円', '#a9771b'], ['clima', 'cloud-sun', 'Tempo', 'Previsão da semana', '天', '#1d7fb8']];
     const nextLeg = (ME.flights || [])[0];
     return `<div class="hero"><img class="hlogo" src="logo-white.png" alt="eSeleção">${slides.map((s, i) => `<div class="bg ${i ? '' : 'on'}" style="background-image:url('${esc(s)}')"></div>`).join('')}
         <p class="kana" lang="ja">日本の旅</p><h1>Tóquio<br>2027</h1><p class="hero-sub">FIFAe Finals 2026 · eSeleção</p>
         <div class="count">${left ? `<div><b>${Math.floor(left / 864e5)}</b><small>dias</small></div><div><b>${Math.floor(left / 36e5) % 24}</b><small>horas</small></div><div><b>${Math.floor(left / 6e4) % 60}</b><small>min</small></div>` : '<div style="padding:12px 18px"><b>Boa sorte!</b></div>'}</div></div>
       <div class="pad lift"><div class="card"><p class="kana" lang="ja">あなたの旅</p><h3>Olá, ${esc(ME.name.split(' ')[0])}</h3>
         ${nextLeg ? `<p class="small">Seu primeiro voo: <b>${esc(nextLeg.no)}</b> · ${esc(nextLeg.fc)} → ${esc(nextLeg.tc)}, ${nextLeg.dd} às ${nextLeg.dep}</p>` : `<p class="small">${esc(ME.pendente || 'Passagem em confirmação com a comissão.')}</p>`}
-        <p class="small">Refeições: café, almoço e janta são no hotel.</p>${ME.stay ? `<p class="small">Hotel: ${ME.stay.in} a ${ME.stay.out} · ${esc(DATA.info.hotel.name)}</p>` : ''}
+        <p class="small">Refeições: café no hotel. Almoço e janta no hotel, e no estúdio nos dias de competição.</p>${ME.stay ? `<p class="small">Hotel: ${ME.stay.in} a ${ME.stay.out} · ${esc(DATA.info.hotel.name)}</p>` : ''}
         <div class="row"><a class="btn main" href="#/viagem">${ic('ticket', 1)} Ver minha viagem</a><a class="btn" href="#/evento">${ic('trophy', 1)} Ir ao evento</a></div></div>
         <a class="card comp-hero" href="#/competicao"><p class="kana" lang="ja">競技</p><h3>Competição</h3>${(ME.comp || []).map(k => { const g = DATA.comp.games[k], m = g.games[0]; return `<p class="small"><b>${esc(g.name)}</b> · ${esc(g.date)}: 1º jogo vs ${esc(m.opp)} às ${m.jst} (Tóquio) · ${m.brt} (Brasília)</p>`; }).join('')}<span class="btn main">${ic('medal', 1)} Ver calendário e formato</span></a>
         <a class="weather" id="weather" href="#/clima" aria-label="Ver previsão da semana">${weatherHtml()}</a>
         <div class="sec"><h2>Explorar</h2></div>
-        <div class="tiles">${tiles.map(t => `<a class="tile" href="#/${t[0]}" data-k="${t[4]}" style="--c:${t[5]}"><span class="ic">${ic(t[1], 1)}</span><span><b>${t[2]}</b><small>${t[3]}</small></span></a>`).join('')}</div>
+        <div class="tiles">${tiles.map(t => `<a class="tile${t[6] ? ' ' + t[6] : ''}" href="#/${t[0]}" data-k="${t[4]}" style="--c:${t[5]}"><span class="ic">${ic(t[1], 1)}</span><span><b>${t[2]}</b><small>${t[3]}</small></span></a>`).join('')}</div>
         <div class="sec"><h2>Games, animes e carros</h2><a href="#/compras">Ver tudo</a></div>
         <div class="scroll">${['gundam', 'parco', 'akiba', 'nakano', 'superpotato', 'yodobashi'].map(i => P[i] && poster(P[i])).filter(Boolean).join('')}</div>
         <div class="sec"><h2>Experiências</h2><a href="#/lugares">Ver tudo</a></div>
@@ -161,6 +161,27 @@ const PAGES = {
         <div class="card"><h3>Emergência</h3><div class="row"><a class="btn main" href="tel:110">${ic('siren', 1)} Polícia 110</a><a class="btn main" href="tel:119">${ic('first-aid', 1)} Ambulância 119</a></div></div>
         <div class="card"><h3>No iPhone</h3><p class="small">No Safari: Compartilhar → “Adicionar à Tela de Início”.</p><div class="row"><button class="btn" data-logout>Sair deste aparelho</button></div></div>`;
     return `${head('Viagem', ME.name, `<div class="chips" style="margin:0 -18px -12px">${tabs.map(([k, t]) => `<button data-trip="${k}" class="${tripTab === k ? 'on' : ''}">${t}</button>`).join('')}</div>`)}<div class="pad">${body}</div>`;
+  },
+
+  agenda() {
+    const days = DATA.agenda?.days || [];
+    if (!days.length) return `${head('Agenda diária', '')}<div class="pad"><div class="card"><p class="small">Agenda em preparação.</p></div></div>`;
+    const hoje = new Date(Date.now() + 9 * 36e5).toISOString().slice(0, 10);   // data em Tóquio
+    agendaDay ||= (days.find(x => hoje === '2027-01-' + x.num) || days[0]).num;
+    const d = days.find(x => x.num === agendaDay) || days[0];
+    const row = it => {
+      const hora = /\d/.test(it.t || '') && !it.pending;
+      const tt = it.pending ? 'A confirmar' : hora ? esc(it.t).replace(/\s*[–·]\s*/g, '<br>') : esc(it.t);
+      return `<div class="ag-row k-${esc(it.k)}${it.pending ? ' pend' : ''}"><div class="ag-t${hora ? '' : ' txt'}">${tt}</div><div><div class="ag-ti">${esc(it.title)}${it.prop ? '<span class="ag-pp">proposta</span>' : ''}</div>${it.sub ? `<div class="ag-su">${esc(it.sub)}</div>` : ''}${it.where ? `<div class="ag-w">${esc(it.where)}</div>` : ''}</div></div>`;
+    };
+    const chips = days.map(x => `<button data-aday="${esc(x.num)}" class="${x.num === d.num ? 'on' : ''}">${esc(x.dow.slice(0, 3))} ${esc(x.num)}</button>`).join('');
+    return `${head('Agenda diária', 'Tóquio · 8 a 18 de janeiro de 2027', `<div class="chips" style="margin:0 -18px -12px">${chips}</div>`)}
+      <div class="pad">
+        <div class="ag-hero"><div class="ag-num">${esc(d.num)}</div><div><span class="ag-tag">${esc(d.tag)}</span><div class="ag-dow">${esc(d.dow)}, ${esc(d.date)}</div></div></div>
+        <h2 class="ag-title">${esc(d.title)}</h2><p class="ag-lead">${esc(d.lead)}</p>
+        <div class="ag-list">${d.items.map(row).join('')}</div>
+        <p class="note">Horários em Tóquio (JST). Brasília = JST − 12 h. Itens marcados como proposta serão confirmados.</p>
+      </div>`;
   },
 
   competicao() {
@@ -447,7 +468,7 @@ function sheet(id) {
     </div>`);
 }
 function menu() {
-  const items = [['competicao', 'medal', 'Competição'], ['inicio', 'house', 'Início'], ['evento', 'trophy', 'Evento'], ['viagem', 'ticket', 'Viagem'], ['seguro', 'shield-check', 'Seguro viagem'], ['cartilha', 'warning', 'Cartilha terremoto'], ['visitjapan', 'qr-code', 'Visit Japan Web'], ['mapa', 'map-trifold', 'Mapa'], ['metro', 'train-simple', 'Metrô'], ['restaurantes', 'bowl-steam', 'Restaurantes'], ['compras', 'shopping-bag', 'Compras'], ['tradutor', 'translate', 'Tradutor'], ['frases', 'chats-circle', 'Frases'], ['moeda', 'currency-jpy', 'Conversor'], ['clima', 'cloud-sun', 'Tempo'], ['lugares', 'magnifying-glass', 'Buscar']];
+  const items = [['agenda', 'calendar-dots', 'Agenda diária'], ['competicao', 'medal', 'Competição'],['inicio', 'house', 'Início'], ['evento', 'trophy', 'Evento'], ['viagem', 'ticket', 'Viagem'], ['seguro', 'shield-check', 'Seguro viagem'], ['cartilha', 'warning', 'Cartilha terremoto'], ['visitjapan', 'qr-code', 'Visit Japan Web'], ['mapa', 'map-trifold', 'Mapa'], ['metro', 'train-simple', 'Metrô'], ['restaurantes', 'bowl-steam', 'Restaurantes'], ['compras', 'shopping-bag', 'Compras'], ['tradutor', 'translate', 'Tradutor'], ['frases', 'chats-circle', 'Frases'], ['moeda', 'currency-jpy', 'Conversor'], ['clima', 'cloud-sun', 'Tempo'], ['lugares', 'magnifying-glass', 'Buscar']];
   show(`<div class="body"><h2>Menu</h2><nav class="menu">${items.map(([r, i, t]) => `<a href="#/${r}" data-close><span class="ic">${ic(i, 1)}</span>${t}</a>`).join('')}</nav><div class="row"><button class="btn full" data-close>Fechar</button></div></div>`);
 }
 
@@ -645,6 +666,7 @@ document.addEventListener('click', async e => {
       if (w) w.location.href = url; else location.href = url;
     } catch { if (w) w.close(); if (msg) msg.textContent = 'Não foi possível abrir a cartilha. Conecte-se à internet e tente de novo.'; }
   }
+  else if (d.aday) { agendaDay = d.aday; render(true); }
   else if (d.cgame) { compTab = d.cgame; render(true); }
   else if (d.csec) { compSec = d.csec; render(true); }
   else if (d.trip) { tripTab = d.trip; render(); }

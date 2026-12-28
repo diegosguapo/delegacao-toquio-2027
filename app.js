@@ -133,7 +133,7 @@ const PAGES = {
       <div class="route"><div><strong>${esc(s.from)}</strong><b>${s.dep}</b><small>${s.dd} · ${esc(s.fc)}</small></div>
       <div class="mid">${ic('airplane-in-flight', 1)}</div>
       <div><strong>${esc(s.to)}</strong><b>${s.arr}</b><small>${s.ad} · ${esc(s.tc)}</small></div></div>
-      <div class="stub"><span>Companhia<b>${esc(s.op)}</b></span></div>${s.conferir ? '<p class="note">Confiram este horário no bilhete.</p>' : ''}</article>`;
+      <div class="stub"><span>Companhia<b>${esc(s.op)}</b></span><span>Acompanhar<b><a href="https://www.flightradar24.com/data/flights/${encodeURIComponent(s.no.replace(/\(.*?\)/g, '').trim().replace(/\s+/g, '').toLowerCase())}" target="_blank" rel="noopener">FlightRadar24 ↗</a></b></span></div>${s.conferir ? '<p class="note">Confiram este horário no bilhete.</p>' : ''}</article>`;
     const pn = (arr) => (arr || []).map(h => `<div class="stub" style="margin:12px 0 0"><span>Pernoite em ${esc(h.cidade)}<b>${esc(h.hotel)}</b></span><span>Check-in<b>${h.in}</b></span><span>Check-out<b>${h.out}</b></span></div>`).join('');
     let body = '';
     if (tripTab === 'voos') {

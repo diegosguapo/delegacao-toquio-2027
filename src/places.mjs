@@ -14,7 +14,7 @@ tnm|ponto|Tóquio|Museu Nacional de Tóquio|東京国立博物館|Ueno|JR Yamano
 uenopark|parque|Tóquio|Parque de Ueno|上野恩賜公園|Ueno|JR Yamanote / Ginza / Hibiya|Museus, templos e lago no mesmo parque.|Ueno Park
 uenozoo|parque|Tóquio|Zoológico de Ueno|恩賜上野動物園|Ueno|JR Ueno (Park Gate)|Fecha às segundas. Chegue na abertura.|Ueno Zoo
 ameyoko|compras|Tóquio|Ameyoko|アメ横商店街|Ueno / Okachimachi|JR Yamanote|Mercado de rua: tênis, cosméticos, doces e comida barata.|Ameya-Yokochō
-shimura|compras|Tóquio|Shimura Shoten (doces)|志村商店 上野|Okachimachi|JR Yamanote|Famosa pelos pacotes de chocolate vendidos aos gritos na Ameyoko.|
+shimura|compras|Tóquio|Shimura Shoten (doces)|志村商店 上野|Okachimachi|JR Yamanote|Famosa pelos sacolões de chocolates e doces a ¥1.000, vendidos aos gritos. Fica na rua Ameyoko, sob os trilhos da JR, a uns 4 min a pé da saída Shinobazu da JR Ueno. Leve dinheiro (um guia diz que não aceita cartão). Horário varia conforme a fonte (9h–19h ou 10h–17h30).|
 akiba|compras|Tóquio|Akihabara Electric Town|秋葉原駅|Akihabara|JR Yamanote / Hibiya (H16)|Eletrônicos, games, figures e arcades.|Akihabara
 yodobashi|compras|Tóquio|Yodobashi Akiba|ヨドバシAkiba;ヨドバシカメラ マルチメディアAkiba|Akihabara|JR (saída Showa-dori) / Hibiya|Loja gigante de eletrônicos. Leve passaporte para o tax-free.|
 superpotato|compras|Tóquio|Super Potato (games retrô)|スーパーポテト 秋葉原|Akihabara|JR Yamanote|Games e consoles antigos, com fliperama no último andar.|
